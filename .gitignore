@@ -1,0 +1,6 @@
+# Enfusion Workbench local / temporary files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
