@@ -1,8 +1,7 @@
-// 82nd Medical (MED82_Medical) - derived from / extending ACE Anvil
 // Copyright (C) 2024 acemod
-// Copyright (C) 2026 82nd Medical mod authors
-// Modified by the 82nd Medical mod authors, 2026: Extends ACE_Medical_ConsumableMedication to require established MED82 IV/IO vascular access before administration.
-// Licensed under the GNU General Public License v2.0 or later (see LICENSE).
+// Modified by 82nd Medical mod authors, 2026
+// Licensed under the GNU GPL v2 or later; see LICENSE.
+// ABSOLUTELY NO WARRANTY; see LICENSE for details.
 
 [BaseContainerProps()]
 sealed class MED82_ConsumableIVMedication : ACE_Medical_ConsumableMedication

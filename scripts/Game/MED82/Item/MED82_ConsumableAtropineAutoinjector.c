@@ -1,6 +1,6 @@
-// 82nd Medical (MED82_Medical)
 // Copyright (C) 2026 82nd Medical mod authors
-// Licensed under the GNU General Public License v2.0 or later (see LICENSE).
+// Licensed under the GNU GPL v2 or later; see LICENSE.
+// ABSOLUTELY NO WARRANTY; see LICENSE for details.
 
 [BaseContainerProps()]
 sealed class MED82_ConsumableAtropineAutoinjector : SCR_ConsumableEffectHealthItems

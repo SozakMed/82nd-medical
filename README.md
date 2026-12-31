@@ -1,47 +1,42 @@
-# 82nd Medical (`MED82_Medical`)
+# 82nd Medical (MED82_Medical)
 
-**82nd Medical** is an expanded tactical medical realism mod for **Arma Reforger** built on top of **ACE Anvil**. It adds advanced pre-hospital trauma care, cardiac defibrillation (AED Defibrillator with visible chest pads and audio), surgical wound closure (Surgical Kit), vascular access (IV/IO), expanded pharmacology, deployable litter/stretcher transport, and an interactive Medical Menu & Patient Monitor.
+82nd Medical is a medical mod for Arma Reforger, built on ACE Anvil. It adds an AED with chest pads, a surgical kit, IV and IO access, extra drugs, a stretcher, and a medical menu with a patient monitor.
 
-> **Notice:** 82nd Medical is an independent community modification and is **not** an official ACE Anvil or acemod release.
-
----
+82nd Medical is an independent community mod. It is not an official ACE Anvil or acemod release.
 
 ## Dependencies
 
-Load in the following order (configured in `addon.gproj`):
+Load these in order. The order is set in `addon.gproj`.
 
-| # | Mod / Dependency | GUID |
+| # | Mod | GUID |
 |---|---|---|
-| 0 | Arma Reforger (Base Game) | `58D0FB3206B6F859` |
+| 0 | Arma Reforger (base game) | `58D0FB3206B6F859` |
 | 1 | ACE Core Dev | `65AD7D0D9941A380` |
 | 2 | ACE Medical Core Dev | `6586079789278413` |
 | 3 | ACE Medical Circulation Dev | `65AD7D4F994EA327` |
 | 4 | ACE Medical Breathing Dev | `671F73D99978B4F2` |
 
-**Addon ID:** `MED82_Medical`  
-**Addon GUID:** `6EF54BF0C38490F7`
+Addon ID: `MED82_Medical`
+Addon GUID: `6EF54BF0C38490F7`
 
----
+## What it adds
 
-## Key Features
+- AED and cardiac arrest. Shockable and non-shockable rhythms, charge and shock sounds, and chest pads that stay on the patient.
+- Surgical kit. Black pouch with pull-out, open, and suture animations for closing bandaged wounds.
+- Vascular access and fluids. 16G and 20G IV catheters, sternal IO, blood bags, plasma bags, and saline.
+- Drugs. TXA, fentanyl, amiodarone, lidocaine, norepinephrine, ondansetron, atropine autoinjector, and naloxone nasal spray.
+- Stretcher. Foldable litter that can be carried, with patient securing and vehicle loading.
+- Medical menu, patient monitor, and Game Master casualty presets.
 
-- **AED Defibrillator & Cardiac Arrest:** Shockable vs. non-shockable rhythm detection, charging/ready/shock audio, visible chest pads that track character movement and vest depth, and Medical Menu state readout.
-- **Surgical Kit:** Realistic matte-black tactical pouch with custom pull-out, open, and suturing animation sequence for closing bandaged wounds.
-- **Vascular Access & Fluids:** 16G/20G IV catheters, Sternal IO, blood bags, plasma bags, and saline integration.
-- **Expanded Pharmacology:** TXA, Fentanyl, Amiodarone, Lidocaine, Norepinephrine, Ondansetron, Atropine Autoinjector, and Naloxone Nasal Spray.
-- **Litter / Stretcher Transport:** Foldable, deployable, and carriable stretcher with patient securing and vehicle loading.
-- **Medical Menu, Patient Monitor & GM Tools:** Dedicated treatment menu, vitals monitor, and Game Master casualty presets.
+## License and source
 
----
+82nd Medical is licensed under the GNU General Public License, version 2, or (at your option) any later version (GPL-2.0-or-later). Copyright (C) 2026 82nd Medical mod authors. See [COPYING](COPYING) and the unmodified FSF GPL v2 text in [LICENSE](LICENSE).
 
-## License & Source Code
+Credits for ACE Anvil, Bohemia Interactive, and the Freesound audio are in [NOTICE.md](NOTICE.md) and [CREDITS.md](CREDITS.md).
 
-- **License:** **GNU General Public License, Version 2, or (at your option) any later version** (GPL-2.0-or-later), `Copyright (C) 2026 82nd Medical mod authors`. See [COPYING](COPYING) and the unmodified FSF GPL v2 text in [LICENSE](LICENSE).
-- **Credits & Attributions:** See [NOTICE.md](NOTICE.md) and [CREDITS.md](CREDITS.md) for full ACE Anvil, Bohemia Interactive, and Freesound audio attributions.
-- **Modifications vs. ACE Anvil:** See [CHANGES.md](CHANGES.md) for the GPL v2 Section 2(a) summary of changes.
-- **Source Code:** This repository contains the complete source code and source assets for 82nd Medical.
+Changes from ACE Anvil are listed in [CHANGES.md](CHANGES.md).
 
----
+This repository has the source code and source assets for 82nd Medical.
 
 ## Bohemia Interactive Disclaimer
 

@@ -1,60 +1,52 @@
-# 82nd Medical (MED82_Medical) — Summary of Modifications vs. ACE Anvil
+# Changes from ACE Anvil
 
-Per **GNU General Public License Version 2, Section 2(a)**, this document summarizes all modifications and extensions made by the **82nd Medical mod authors (2026)** to **ACE Anvil** (`https://github.com/acemod/ACE-Anvil`, `Copyright (C) 2024 acemod`).
+82nd Medical (Copyright (C) 2026 82nd Medical mod authors) modifies and extends ACE Anvil (https://github.com/acemod/ACE-Anvil, Copyright (C) 2024 acemod). This file lists those changes, as required by the GNU General Public License version 2, Section 2(a).
 
-Every script file under `scripts/Game/MED82/` also carries an inline GPL v2+ copyright header, and every ACE-derived/modding/extending script carries a file-level `Modified by the 82nd Medical mod authors, 2026` notice.
+Dates are 2026.
 
----
+## Modified ACE scripts
 
-## 1. Modified / Extended ACE Anvil Script Files (17 files)
+- 2026: `scripts/Game/MED82/Editor/MED82_CardiacComponent_GM.c` hooks `ACE_Medical_CardiacArrestState` OnEnter and OnExit so cardiac rhythms stay in sync with Game Master.
+- 2026: `scripts/Game/MED82/Helpers/ACE_AnimationHelperConfig.c` adds a shim for the singular `ACE_AnimationHelperConfig` root class used by the animation helper configs.
+- 2026: `scripts/Game/MED82/Helpers/ACE_EAnimationHelperID.c` adds helper IDs for the AED pads, surgical kit, sternal IO, and arm reset.
+- 2026: `scripts/Game/MED82/Helpers/MED82_TimedAnimationHelperCompartment.c` adds timed duration, prop placement, and exit handling to `ACE_AnimationHelperCompartment`.
+- 2026: `scripts/Game/MED82/Medical/Blood/ACE_Medical_BloodLossDamageEffect.c` applies the TXA clotting reduction to blood loss.
+- 2026: `scripts/Game/MED82/Medical/Cardiac/ACE_Medical_ReviveTransition.c` blocks spontaneous revive when cardiac arrest or a shockable rhythm needs defibrillation.
+- 2026: `scripts/Game/MED82/Medical/Cardiac/ACE_Medical_VitalsComponent.c` ties cardiac arrest, CPR, and drug bradycardia into ACE vitals.
+- 2026: `scripts/Game/MED82/Medical/Pharma/ACE_Medical_ConsumableAmmoniumCarbonate.c` adds cardiac and unconsciousness checks to ammonium carbonate.
+- 2026: `scripts/Game/MED82/Medical/Pharma/ACE_Medical_EDrugType.c` adds TXA, fentanyl, amiodarone, lidocaine, norepinephrine, ondansetron, atropine, and naloxone.
+- 2026: `scripts/Game/MED82/Medical/Pharma/ACE_Medical_IVitalState.c` adds vasopressor and blood volume effects to mean arterial pressure.
+- 2026: `scripts/Game/MED82/Medical/Pharma/ACE_Medical_MedicationComponent.c` adds opioid reversal dose removal and medication tracking.
+- 2026: `scripts/Game/MED82/Medical/Pharma/ACE_Medical_Medication_Settings.c` registers the new medication configs.
+- 2026: `scripts/Game/MED82/Medical/Pharma/ACE_Medical_VomitJob.c` stops vomiting while ondansetron is active.
+- 2026: `scripts/Game/MED82/Medical/Pharma/MED82_ClottingDrugEffect.c` adds the TXA clotting effect, based on `ACE_Medical_HillDrugEffectConfig`.
+- 2026: `scripts/Game/MED82/Medical/Pharma/MED82_ConsumableIVMedication.c` requires IV or IO access before an IV drug can be given.
+- 2026: `scripts/Game/MED82/Network/ACE_Medical_NetworkComponent.c` sends patient state notification data over ACE medical networking.
+- 2026: `scripts/Game/MED82/UserActions/MED82_OpenMedicalMenuUserAction.c` adds radial menu entries for the medical menu and patient monitor.
 
-| File | ACE Base Class / Enum | Modification Summary (2026) |
-|---|---|---|
-| `scripts/Game/MED82/Editor/MED82_CardiacComponent_GM.c` | `modded class ACE_Medical_CardiacArrestState` | Hooks `OnEnter`/`OnExit` to synchronize MED82 cardiac rhythms and arrest state with Game Master tools. |
-| `scripts/Game/MED82/Helpers/ACE_AnimationHelperConfig.c` | `class ACE_AnimationHelperConfig : ACE_AnimationHelpersConfig` | Adds compatibility shim for singular `ACE_AnimationHelperConfig` root class in patched animation helper configs. |
-| `scripts/Game/MED82/Helpers/ACE_EAnimationHelperID.c` | `modded enum ACE_EAnimationHelperID` | Extends helper ID enum with MED82 procedure animation helpers (AED pads, Surgical Kit, Sternal IO, Arm/Bone Reset). |
-| `scripts/Game/MED82/Helpers/MED82_TimedAnimationHelperCompartment.c` | `extends ACE_AnimationHelperCompartment` | Adds timed duration control, hand/ground prop staging, settle-to-still exit handling, and completion callbacks. |
-| `scripts/Game/MED82/Medical/Blood/ACE_Medical_BloodLossDamageEffect.c` | `modded class ACE_Medical_BloodLossDamageEffect` | Applies MED82 TXA antifibrinolytic clotting reduction to effective blood loss rate. |
-| `scripts/Game/MED82/Medical/Cardiac/ACE_Medical_ReviveTransition.c` | `modded class ACE_Medical_ReviveTransition` | Gates spontaneous revive transitions when MED82 cardiac arrest or shockable rhythms require defibrillation. |
-| `scripts/Game/MED82/Medical/Cardiac/ACE_Medical_VitalsComponent.c` | `modded class ACE_Medical_VitalsComponent` | Integrates MED82 cardiac arrest state, CPR tracking, and drug-induced bradycardia into ACE vitals. |
-| `scripts/Game/MED82/Medical/Pharma/ACE_Medical_ConsumableAmmoniumCarbonate.c` | `modded class ACE_Medical_ConsumableAmmoniumCarbonate` | Integrates MED82 cardiac/unconsciousness eligibility checks with ACE ammonium carbonate behavior. |
-| `scripts/Game/MED82/Medical/Pharma/ACE_Medical_EDrugType.c` | `modded enum ACE_Medical_EDrugType` | Adds MED82 drug types (TXA, Fentanyl, Amiodarone, Lidocaine, Norepinephrine, Ondansetron, Atropine, Naloxone). |
-| `scripts/Game/MED82/Medical/Pharma/ACE_Medical_IVitalState.c` | `modded class ACE_Medical_IVitalState` | Incorporates MED82 vasopressor and blood volume effects into Mean Arterial Pressure computation. |
-| `scripts/Game/MED82/Medical/Pharma/ACE_Medical_MedicationComponent.c` | `modded class ACE_Medical_MedicationComponent` | Adds opioid reversal single-dose removal and MED82 medication tracking hooks. |
-| `scripts/Game/MED82/Medical/Pharma/ACE_Medical_Medication_Settings.c` | `modded class ACE_Medical_Medication_Settings` | Registers pharmacokinetics and pharmacodynamics configs for all MED82 medications. |
-| `scripts/Game/MED82/Medical/Pharma/ACE_Medical_VomitJob.c` | `modded class ACE_Medical_VomitJob` | Suppresses vomiting while MED82 ondansetron antiemetic effect is active. |
-| `scripts/Game/MED82/Medical/Pharma/MED82_ClottingDrugEffect.c` | `extends ACE_Medical_HillDrugEffectConfig` | Implements MED82 antifibrinolytic clotting drug effect curve for TXA. |
-| `scripts/Game/MED82/Medical/Pharma/MED82_ConsumableIVMedication.c` | `extends ACE_Medical_ConsumableMedication` | Requires established MED82 IV or IO vascular access before IV medication administration. |
-| `scripts/Game/MED82/Network/ACE_Medical_NetworkComponent.c` | `modded class ACE_Medical_NetworkComponent` | Surfaces MED82 patient state notification data over ACE medical networking. |
-| `scripts/Game/MED82/UserActions/MED82_OpenMedicalMenuUserAction.c` | `extends ACE_SelectionMenuEntry` | Adds ACE radial menu entries to open the MED82 Medical Menu and Patient Monitor. |
+## Modified ACE configs and prefabs
 
----
+- 2026: `Configs/ACE/ACE_AnimationHelpers.conf` (`49EB6E775F6E8519`) registers 9 animation helper compartments.
+- 2026: `Configs/EntityCatalog/ACE_InventoryItems_EntityCatalog_Medical.conf` (`A5E3827C546B8210`) adds the new medical items to the ACE medical catalog.
+- 2026: `Prefabs/Items/Medicine/NaloxoneInjection/ACE_Medical_NaloxoneInjection.et` (`02DD34077F51F65E`) updates the ACE naloxone item for opioid reversal.
 
-## 2. Modified ACE Anvil Config & Prefab Overrides (3 files)
+## Base game overrides
 
-- `Configs/ACE/ACE_AnimationHelpers.conf` (`49EB6E775F6E8519`) — registers 9 MED82 animation helper compartments.
-- `Configs/EntityCatalog/ACE_InventoryItems_EntityCatalog_Medical.conf` (`A5E3827C546B8210`) — adds MED82 medical items to the ACE medical catalog for Arsenal/supply availability.
-- `Prefabs/Items/Medicine/NaloxoneInjection/ACE_Medical_NaloxoneInjection.et` (`02DD34077F51F65E`) — updates ACE Naloxone item integration for MED82 opioid reversal.
+These files keep the vanilla resource GUIDs. ACE Anvil also patches them.
 
----
+- 2026: `Configs/Editor/ActionLists/Context/TempEdit.conf` adds Game Master casualty actions.
+- 2026: `Configs/Notifications/Notifications.conf` adds medical notifications.
+- 2026: `Configs/System/chimeraInputCommon.conf` and `keyBindingMenu.conf` add the medical menu keybinding.
+- 2026: `Configs/System/chimeraMenus.conf` registers the medical menu and patient monitor layouts.
+- 2026: `Configs/Systems/ChimeraSystemsConfig.conf` registers the infusion and surgery systems.
+- 2026: `Prefabs/Characters/Core/Character_Base.et` attaches the medical components and user actions.
+- 2026: `Prefabs/Characters/Core/DefaultPlayerController.et` attaches the feedback display and input component.
 
-## 3. Bohemia Vanilla Overrides (8 files, also patched by ACE Anvil)
+## New systems
 
-- `Configs/Editor/ActionLists/Context/TempEdit.conf` — registers MED82 Game Master casualty context actions.
-- `Configs/Notifications/Notifications.conf` — registers MED82 medical notifications.
-- `Configs/System/chimeraInputCommon.conf` & `keyBindingMenu.conf` — registers MED82 Medical Menu keybinding.
-- `Configs/System/chimeraMenus.conf` — registers `MED82_MedicalMenu` and `MED82_PatientMonitor` UI layouts.
-- `Configs/Systems/ChimeraSystemsConfig.conf` — registers MED82 infusion and surgery systems.
-- `Prefabs/Characters/Core/Character_Base.et` — attaches MED82 medical components (Access, Blood, Cardiac, Surgery, MonitorSync) and user actions.
-- `Prefabs/Characters/Core/DefaultPlayerController.et` — attaches MED82 feedback display and input component.
-
----
-
-## 4. Major New 82nd Medical Subsystems (Original Code & Assets)
-
-- **AED Defibrillator & Cardiac Arrest System:** Rhythm analysis, charging/charged/shock state machine, 3D AED Defibrillator closed/open models, visible chest pads with clothing-aware bone attachment (`AUTO_TRANSFORM`), synchronized 3D audio, and Medical Menu status display.
-- **Surgical Kit & Suturing System:** Tactical camo Surgical Kit 3D model (closed, open with needles/thread/forceps, and needle prop), custom pull-out/open/suture animation sequence, and wound closure logic.
-- **Vascular Access & Infusion System:** 16G/20G IV catheters, Sternal IO with visual port, blood/plasma bags, and multi-infusion tracking.
-- **Expanded Pharmacology:** TXA, Fentanyl, Amiodarone, Lidocaine, Norepinephrine, Ondansetron, Atropine Autoinjector, and Naloxone Nasal Spray.
-- **Stretcher / Litter Transport:** Deployable, foldable, carriable stretcher with patient securing and vehicle loading/unloading.
-- **Medical Menu & Patient Monitor UI:** Full interactive medical treatment menu, live vitals/ECG monitor, and Game Master trauma presets.
+- 2026: AED and cardiac arrest, including rhythm analysis, charge and shock, the AED models, chest pads, and AED audio.
+- 2026: Surgical kit and suturing, including the kit model, animations, and wound closure.
+- 2026: Vascular access and infusion, including IV catheters, sternal IO, blood bags, and plasma bags.
+- 2026: Extra drugs listed above.
+- 2026: Stretcher transport, including deploy, carry, patient securing, and vehicle loading.
+- 2026: Medical menu, patient monitor, and Game Master trauma presets.
