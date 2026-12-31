@@ -26,7 +26,7 @@ Load in the following order (configured in `addon.gproj`):
 ## Key Features
 
 - **AED Defibrillator & Cardiac Arrest:** Shockable vs. non-shockable rhythm detection, charging/ready/shock audio, visible chest pads that track character movement and vest depth, and Medical Menu state readout.
-- **Surgical Kit:** Realistic tactical camo pouch with custom pull-out, open, and suturing animation sequence for closing bandaged wounds.
+- **Surgical Kit:** Realistic matte-black tactical pouch with custom pull-out, open, and suturing animation sequence for closing bandaged wounds.
 - **Vascular Access & Fluids:** 16G/20G IV catheters, Sternal IO, blood bags, plasma bags, and saline integration.
 - **Expanded Pharmacology:** TXA, Fentanyl, Amiodarone, Lidocaine, Norepinephrine, Ondansetron, Atropine Autoinjector, and Naloxone Nasal Spray.
 - **Litter / Stretcher Transport:** Foldable, deployable, and carriable stretcher with patient securing and vehicle loading.
@@ -36,7 +36,7 @@ Load in the following order (configured in `addon.gproj`):
 
 ## License & Source Code
 
-- **License:** **GNU General Public License, Version 2, or (at your option) any later version** (GPL-2.0-or-later). See [LICENSE](LICENSE).
+- **License:** **GNU General Public License, Version 2, or (at your option) any later version** (GPL-2.0-or-later), `Copyright (C) 2026 82nd Medical mod authors`. See [COPYING](COPYING) and the unmodified FSF GPL v2 text in [LICENSE](LICENSE).
 - **Credits & Attributions:** See [NOTICE.md](NOTICE.md) and [CREDITS.md](CREDITS.md) for full ACE Anvil, Bohemia Interactive, and Freesound audio attributions.
 - **Modifications vs. ACE Anvil:** See [CHANGES.md](CHANGES.md) for the GPL v2 Section 2(a) summary of changes.
 - **Source Code:** This repository contains the complete source code and source assets for 82nd Medical.

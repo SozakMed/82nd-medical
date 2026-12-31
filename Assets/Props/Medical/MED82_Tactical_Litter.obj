@@ -1,6 +1,6 @@
-mtllib MED82_Talon_Litter.mtl
-o MED82_Talon_Litter_LOD0
-usemtl MED82_Talon_Litter_Mat
+mtllib MED82_Tactical_Litter.mtl
+o MED82_Tactical_Litter_LOD0
+usemtl MED82_Tactical_Litter_Mat
 v -0.890000 0.112000 -0.264291
 v -0.890000 0.110706 -0.257875
 v 0.890000 0.110706 -0.257875

@@ -2,7 +2,7 @@
 
 ## 1. License
 
-**82nd Medical** (`MED82_Medical`, GUID `6EF54BF0C38490F7`) is licensed under the **GNU General Public License, Version 2, or (at your option) any later version** (GPL-2.0-or-later). See [LICENSE](LICENSE) for the full, unmodified text of the GNU General Public License Version 2.
+**82nd Medical** (`MED82_Medical`, GUID `6EF54BF0C38490F7`), `Copyright (C) 2026 82nd Medical mod authors`, is licensed under the **GNU General Public License, Version 2, or (at your option) any later version** (GPL-2.0-or-later). See [COPYING](COPYING) for the mod's copyright notice and [LICENSE](LICENSE) for the full, unmodified FSF GNU General Public License Version 2 text.
 
 82nd Medical is an independent community modification built on top of **ACE Anvil**. It is **not** an official ACE Anvil or acemod release.
 

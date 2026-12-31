@@ -68,7 +68,7 @@ ImageSetClass {
    Size 256 256
    Flags 0 0
   }
-  ImageSetDefClass King_LT_UI {
+  ImageSetDefClass Laryngeal_Tube_UI {
    Pos 256 512
    Size 256 256
    Flags 0 0

@@ -1,8 +1,8 @@
-newmtl MED82_Talon_Litter_Mat
+newmtl MED82_Tactical_Litter_Mat
 Ka 0.15 0.15 0.15
 Kd 1.00 1.00 1.00
 Ks 0.18 0.18 0.18
 Ns 48.0
 d 1.0
 illum 2
-map_Kd MED82_Talon_Litter_BCR.png
+map_Kd MED82_Tactical_Litter_BCR.png
