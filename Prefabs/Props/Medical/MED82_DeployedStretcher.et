@@ -157,6 +157,10 @@ GenericEntity {
     }
    }
   }
+  SCR_AIVehicleUsageComponent "{6EF5C10000000310}" {
+   m_eVehicleType GROUND_VEHICLE_WHEELED
+   m_bCanBePiloted 0
+  }
   VehicleAnimationComponent "{6F8A00000000000A}" {
    AnimGraph "{30A78C04E5385196}Assets/Helpers/Workspace/ACE_AnimationHelperCompartment.agr"
    AnimInstance "{A0A5BCBD5629BADB}Assets/Helpers/Workspace/ACE_AnimationHelperCompartment.asi"

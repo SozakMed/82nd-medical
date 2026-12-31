@@ -1342,6 +1342,11 @@ sealed class MED82_MedicalMenu : ChimeraMenuBase
 		bool padsAttached = snap && snap.AreAEDPadsAttached();
 		bool aedDeploying = snap && snap.IsAEDDeploying();
 		bool hasAED = MED82_AEDComponent.HasAEDInInventory(medic);
+		RplId targetId = RplId.Invalid();
+		if (m_TargetPatient)
+			targetId = Replication.FindItemId(m_TargetPatient);
+		bool hasAvailableAED = MED82_AEDComponent.HasAvailableAEDInInventory(medic, targetId);
+		bool aedInUseElsewhere = (snap && snap.IsAEDInUseElsewhere()) || (hasAED && !hasAvailableAED);
 		bool shockable = snap && MED82_MonitorSnapshot.IsShockableRhythm(snap.m_iCardiacRhythm);
 		bool aedCharging = snap && snap.IsAEDCharging();
 		bool aedCharged = snap && snap.IsAEDCharged();
@@ -1350,8 +1355,10 @@ sealed class MED82_MedicalMenu : ChimeraMenuBase
 			SetActionSlot(0, "AED: Remove Pads", MED82_EMenuActionType.AED_DETACH_PADS, true);
 		else if (aedDeploying)
 			SetActionSlot(0, "AED: Attaching Pads...", MED82_EMenuActionType.AED_ATTACH_PADS, false, true);
-		else if (hasAED)
+		else if (hasAvailableAED && !aedInUseElsewhere)
 			SetActionSlot(0, "AED: Attach Pads", MED82_EMenuActionType.AED_ATTACH_PADS, true);
+		else if (aedInUseElsewhere)
+			SetActionSlot(0, "AED in use on another patient - remove pads first", MED82_EMenuActionType.AED_ATTACH_PADS, false);
 		else
 			SetActionSlot(0, "AED: Attach Pads [No AED]", MED82_EMenuActionType.AED_ATTACH_PADS, false);
 

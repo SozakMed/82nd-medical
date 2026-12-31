@@ -40,7 +40,9 @@ sealed class MED82_AttachAEDPadsUserAction : ScriptedUserAction
 		if (!Replication.IsServer())
 			return;
 
-		if (!MED82_AEDComponent.HasAEDInInventory(pUserEntity))
+		RplId patientId = Replication.FindItemId(pOwnerEntity);
+		MED82_AEDComponent aedComp = MED82_AEDComponent.FindAvailableAEDInInventory(pUserEntity, patientId);
+		if (!aedComp)
 			return;
 
 		if (!pUserEntity || !pOwnerEntity || pUserEntity == pOwnerEntity)
@@ -72,6 +74,9 @@ sealed class MED82_AttachAEDPadsUserAction : ScriptedUserAction
 		MED82_CardiacComponent cardiacComp = MED82_CardiacComponent.Cast(pOwnerEntity.FindComponent(MED82_CardiacComponent));
 		if (!cardiacComp || cardiacComp.AreAEDPadsAttached() || cardiacComp.IsAEDDeployedOnly() || !cardiacComp.SetAEDPadsAttached(true))
 			return;
+
+		aedComp.BindToPatient(patientId);
+		cardiacComp.SetBoundAED(aedComp);
 
 		int medicPlayerId = 0;
 		PlayerManager playerMgr = GetGame().GetPlayerManager();
@@ -108,6 +113,13 @@ sealed class MED82_AttachAEDPadsUserAction : ScriptedUserAction
 		SCR_CharacterControllerComponent patientCtrl = SCR_CharacterControllerComponent.Cast(patient.GetCharacterController());
 		if (patientCtrl && patientCtrl.GetLifeState() == ECharacterLifeState.DEAD)
 			return false;
+
+		RplId patientId = Replication.FindItemId(patient);
+		if (!MED82_AEDComponent.HasAvailableAEDInInventory(userChar, patientId))
+		{
+			SetCannotPerformReason("AED in use on another patient - remove pads first");
+			return false;
+		}
 
 		return true;
 	}

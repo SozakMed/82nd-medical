@@ -31,6 +31,7 @@ sealed class MED82_CardiacComponent : ScriptComponent
 
 	protected IEntity m_pAEDPadsVisual;
 	protected IEntity m_pAEDDeployedVisual;
+	protected RplId m_BoundAEDId = RplId.Invalid();
 
 	protected static const ResourceName AED_AUDIO_PROJECT = "{6EF5D30000000010}Sounds/Medical/MED82_AED.acp";
 	protected static const float AED_CHARGE_DURATION_SECONDS = 2.35;
@@ -88,6 +89,8 @@ sealed class MED82_CardiacComponent : ScriptComponent
 
 	override protected void OnDelete(IEntity owner)
 	{
+		if (Replication.IsServer())
+			ReleaseBoundAED();
 		DestroyAEDPadsVisual();
 		StopAEDChargeSoundLocal();
 
@@ -624,6 +627,52 @@ sealed class MED82_CardiacComponent : ScriptComponent
 		}
 	}
 
+	void SetBoundAED(MED82_AEDComponent aedComp)
+	{
+		if (!Replication.IsServer())
+			return;
+
+		if (!aedComp)
+		{
+			m_BoundAEDId = RplId.Invalid();
+			return;
+		}
+
+		IEntity aedEntity = aedComp.GetOwner();
+		if (!aedEntity)
+			return;
+
+		RplComponent rpl = RplComponent.Cast(aedEntity.FindComponent(RplComponent));
+		if (rpl)
+			m_BoundAEDId = rpl.Id();
+		else
+			m_BoundAEDId = Replication.FindItemId(aedEntity);
+	}
+
+	void ReleaseBoundAED()
+	{
+		if (!Replication.IsServer() || !m_BoundAEDId.IsValid())
+			return;
+
+		RplId aedId = m_BoundAEDId;
+		m_BoundAEDId = RplId.Invalid();
+
+		Managed item = Replication.FindItem(aedId);
+		IEntity aedEntity = null;
+		RplComponent rpl = RplComponent.Cast(item);
+		if (rpl)
+			aedEntity = rpl.GetEntity();
+		else
+			aedEntity = IEntity.Cast(item);
+
+		if (!aedEntity || aedEntity.IsDeleted())
+			return;
+
+		MED82_AEDComponent aedComp = MED82_AEDComponent.Cast(aedEntity.FindComponent(MED82_AEDComponent));
+		if (aedComp)
+			aedComp.ClearBoundPatient();
+	}
+
 	void SetAEDDeployedOnly(bool deployed)
 	{
 		if (!Replication.IsServer())
@@ -636,6 +685,8 @@ sealed class MED82_CardiacComponent : ScriptComponent
 			return;
 
 		m_bAEDDeployedOnly = deployed;
+		if (!deployed && !m_bAEDPadsAttached)
+			ReleaseBoundAED();
 		Replication.BumpMe();
 		Rpc(RpcDo_SyncAEDDeployedOnly, deployed);
 		SyncAEDPadsVisual();
@@ -656,7 +707,10 @@ sealed class MED82_CardiacComponent : ScriptComponent
 		m_bAEDPadsAttached = attached;
 		m_bAEDDeployedOnly = false;
 		if (!attached)
+		{
 			CancelAEDCharging();
+			ReleaseBoundAED();
+		}
 		Replication.BumpMe();
 		Rpc(RpcDo_SyncAEDPadsAttached, attached);
 		SyncAEDPadsVisual();
@@ -1043,6 +1097,7 @@ sealed class MED82_CardiacComponent : ScriptComponent
 		m_fLastShockWorldTime = -999999.0;
 		m_bShockOnCooldown = false;
 		CancelAEDCharging();
+		ReleaseBoundAED();
 		if (GetGame())
 		{
 			ScriptCallQueue callQueue = GetGame().GetCallqueue();

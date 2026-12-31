@@ -33,10 +33,10 @@ enum MED82_EMenuActionType
 	TOURNIQUET_REMOVE = 28,
 	CPR = 29,
 	SUTURE_SEVERE = 32,
-	AED_CHARGE = 33,
 	RESET_BROKEN_BONE = 33,
 	CHEST_SEAL = 34,
-	NCD = 35
+	NCD = 35,
+	AED_CHARGE = 36
 }
 
 enum MED82_ETourniquetBit
@@ -95,6 +95,7 @@ sealed class MED82_MonitorSnapshot : Managed
 	static const int FLAG_AED_CHARGING = 1 << 6;
 	static const int FLAG_AED_CHARGED = 1 << 7;
 	static const int FLAG_AED_DEPLOYING = 1 << 0;
+	static const int FLAG_AED_IN_USE_ELSEWHERE = 1 << 1;
 
 	bool HasTensionPneumothorax()
 	{
@@ -124,6 +125,11 @@ sealed class MED82_MonitorSnapshot : Managed
 	bool IsAEDDeploying()
 	{
 		return (m_iStatusFlags & FLAG_AED_DEPLOYING) != 0;
+	}
+
+	bool IsAEDInUseElsewhere()
+	{
+		return (m_iStatusFlags & FLAG_AED_IN_USE_ELSEWHERE) != 0;
 	}
 
 	bool IsIVPausedInArrest()

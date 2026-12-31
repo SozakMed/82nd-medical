@@ -412,6 +412,11 @@ sealed class MED82_MonitorSyncComponent : ScriptComponent
 				statusFlags |= MED82_MonitorSnapshot.FLAG_AED_CHARGED;
 			if (cardiacComp.IsAEDDeployedOnly())
 				statusFlags |= MED82_MonitorSnapshot.FLAG_AED_DEPLOYING;
+			if (!cardiacComp.AreAEDPadsAttached() && !cardiacComp.IsAEDDeployedOnly() && medicEntity)
+			{
+				if (MED82_AEDComponent.HasAEDInInventory(medicEntity) && !MED82_AEDComponent.HasAvailableAEDInInventory(medicEntity, m_SubscribedPatientId))
+					statusFlags |= MED82_MonitorSnapshot.FLAG_AED_IN_USE_ELSEWHERE;
+			}
 		}
 
 		int rhythm = DeriveCardiacRhythm(patient, vitalState, hr);
@@ -1195,7 +1200,7 @@ sealed class MED82_MonitorSyncComponent : ScriptComponent
 
 		if (actionType == MED82_EMenuActionType.AED_ATTACH_PADS)
 		{
-			if (!MED82_AEDComponent.HasAEDInInventory(medicEntity))
+			if (!MED82_AEDComponent.HasAvailableAEDInInventory(medicEntity, patientId))
 			{
 				ClearAEDDeployedOnlyOnPatient(patientId);
 				return;
@@ -1289,7 +1294,7 @@ sealed class MED82_MonitorSyncComponent : ScriptComponent
 
 		if (actionType == MED82_EMenuActionType.AED_ATTACH_PADS)
 		{
-			if (!MED82_AEDComponent.HasAEDInInventory(medicEntity))
+			if (!MED82_AEDComponent.HasAvailableAEDInInventory(medicEntity, patientId))
 			{
 				ClearAEDDeployedOnlyOnPatient(patientId);
 				return;
@@ -2690,8 +2695,9 @@ sealed class MED82_MonitorSyncComponent : ScriptComponent
 		if (m_iTimedActionType != -1 || m_iPendingActionType != -1)
 			return;
 
+		RplId patientId = Replication.FindItemId(patient);
 		MED82_CardiacComponent cardiacComp = MED82_CardiacComponent.Cast(patient.FindComponent(MED82_CardiacComponent));
-		if (!cardiacComp || cardiacComp.AreAEDPadsAttached() || cardiacComp.IsAEDDeployedOnly() || !MED82_AEDComponent.HasAEDInInventory(medicEntity))
+		if (!cardiacComp || cardiacComp.AreAEDPadsAttached() || cardiacComp.IsAEDDeployedOnly() || !MED82_AEDComponent.HasAvailableAEDInInventory(medicEntity, patientId))
 			return;
 
 		ACE_EAnimationHelperID helperId = ACE_EAnimationHelperID.MED82_AED_PADS;
@@ -2716,15 +2722,24 @@ sealed class MED82_MonitorSyncComponent : ScriptComponent
 
 	protected void CompleteAEDAttachPadsServer(notnull SCR_ChimeraCharacter patient, IEntity medicEntity, int authorId)
 	{
+		RplId patientId = Replication.FindItemId(patient);
 		MED82_CardiacComponent cardiacComp = MED82_CardiacComponent.Cast(patient.FindComponent(MED82_CardiacComponent));
-		if (!cardiacComp || cardiacComp.AreAEDPadsAttached() || !MED82_AEDComponent.HasAEDInInventory(medicEntity))
+		MED82_AEDComponent aedComp = MED82_AEDComponent.FindAvailableAEDInInventory(medicEntity, patientId);
+		if (!cardiacComp || cardiacComp.AreAEDPadsAttached() || !aedComp)
+		{
+			if (cardiacComp && !cardiacComp.AreAEDPadsAttached())
+				cardiacComp.SetAEDDeployedOnly(false);
 			return;
+		}
 
 		if (!cardiacComp.SetAEDPadsAttached(true))
 		{
 			cardiacComp.SetAEDDeployedOnly(false);
 			return;
 		}
+
+		aedComp.BindToPatient(patientId);
+		cardiacComp.SetBoundAED(aedComp);
 
 		if (authorId > 0)
 			SCR_NotificationsComponent.SendToPlayer(authorId, ENotification.MED82_AED_PADS_ATTACHED);
@@ -2738,12 +2753,13 @@ sealed class MED82_MonitorSyncComponent : ScriptComponent
 
 	protected void StartAEDBandagePhaseServer(notnull SCR_ChimeraCharacter patient, notnull IEntity medicEntity, int authorId)
 	{
+		RplId patientId = Replication.FindItemId(patient);
 		MED82_CardiacComponent cardiacComp = MED82_CardiacComponent.Cast(patient.FindComponent(MED82_CardiacComponent));
-		if (!cardiacComp || cardiacComp.AreAEDPadsAttached() || cardiacComp.IsAEDDeployedOnly() || !MED82_AEDComponent.HasAEDInInventory(medicEntity))
+		MED82_AEDComponent aedComp = MED82_AEDComponent.FindAvailableAEDInInventory(medicEntity, patientId);
+		if (!cardiacComp || cardiacComp.AreAEDPadsAttached() || cardiacComp.IsAEDDeployedOnly() || !aedComp)
 			return;
 
 		SCR_CharacterControllerComponent medicCtrl = SCR_CharacterControllerComponent.Cast(medicEntity.FindComponent(SCR_CharacterControllerComponent));
-		RplId patientId = Replication.FindItemId(patient);
 		if (!medicCtrl || !patientId.IsValid())
 		{
 			CompleteAEDAttachPadsServer(patient, medicEntity, authorId);
@@ -2755,6 +2771,8 @@ sealed class MED82_MonitorSyncComponent : ScriptComponent
 
 		// Keep the open AED visible on the ground beside the patient across Phase 1 exit -> Phase 2 bandage anim
 		cardiacComp.SetAEDDeployedOnly(true);
+		aedComp.BindToPatient(patientId);
+		cardiacComp.SetBoundAED(aedComp);
 
 		m_PendingPatientId = patientId;
 		m_PendingItemId = RplId.Invalid();
