@@ -1,0 +1,40 @@
+GenericEntity : "{8AF07D321C44DDC4}Prefabs/Items/Medicine/SalineBag_01/SalineBag_USSR_01_base.et" {
+ ID "508AB2013EEE1E00"
+ components {
+  InventoryItemComponent "{5222EB4D0C73006B}" {
+   Attributes SCR_ItemAttributeCollection "{5222EB4D0A2B466B}" {
+    ItemDisplayName SCR_InventoryUIInfo "{5222EB4D07D865FA}" {
+     Name "#MED82-Item_PlasmaBag_Name"
+     Description "#MED82-Item_PlasmaBag_Description"
+     m_aItemHints {
+      SCR_InventoryItemHintUIInfo "{6E11A4C8210B4F11}" {
+       Name "#MED82-InfoWidget_PlasmaBag"
+       Icon "{6F82A10000000003}UI/Textures/Icons/MED82_Icons.imageset"
+       IconSetName "Plasma_Bag_UI"
+      }
+     }
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0.02
+    }
+   }
+  }
+  MeshObject "{59CEE5702DCA6A31}" {
+   Materials {
+    MaterialAssignClass "{6F89000000002102}" {
+     SourceMaterial "SalineBag_USSR_01"
+     AssignedMaterial "{6F89000000002002}Assets/Items/Medicine/Materials/MED82_Mat_PlasmaBag.emat"
+    }
+   }
+  }
+  SCR_ConsumableItemComponent "{59E68C4DC131E9FC}" {
+   m_ConsumableEffect MED82_ConsumableFluidBag "{6E11A4C8210B4F12}" {
+    m_fApplyToSelfDuration 5
+    m_fApplyToOtherDuration 5
+    m_eBagConsumableType MED82_PLASMA_BAG
+    m_eFluidType PLASMA
+    m_fVolumeML 500
+   }
+  }
+ }
+}

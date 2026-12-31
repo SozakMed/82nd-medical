@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "6EF5C10000000402"
+ components {
+  Hierarchy "{6EF5C10000000405}" {
+  }
+  MeshObject "{6EF5C10000000404}" {
+   Object "{89E037755936CC16}Assets/Items/Medicine/AED/MED82_AEDPads.xob"
+  }
+ }
+}

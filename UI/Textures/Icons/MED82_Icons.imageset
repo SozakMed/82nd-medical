@@ -1,0 +1,117 @@
+ImageSetClass {
+ RefSize 2048 2048
+ Textures {
+  ImageSetTextureClass "{6F9A2104E8B34C10}" {
+   screenSize FHD
+   size 2048 2048
+   path "{6F9A2104E8B34C11}UI/Textures/Icons/MED82_Icons.edds"
+  }
+ }
+ Images {
+  ImageSetDefClass IV_Catheter_UI {
+   Pos 0 0
+   Size 256 256
+   Flags 0 0
+  }
+  ImageSetDefClass IO_Needle_UI {
+   Pos 256 0
+   Size 256 256
+   Flags 0 0
+  }
+  ImageSetDefClass AED_UI {
+   Pos 512 0
+   Size 256 256
+   Flags 0 0
+  }
+  ImageSetDefClass Blood_Bag_UI {
+   Pos 768 0
+   Size 256 256
+   Flags 0 0
+  }
+  ImageSetDefClass Plasma_Bag_UI {
+   Pos 1792 0
+   Size 256 256
+   Flags 0 0
+  }
+  ImageSetDefClass TXA_UI {
+   Pos 0 256
+   Size 256 256
+   Flags 0 0
+  }
+  ImageSetDefClass Naloxone_UI {
+   Pos 256 256
+   Size 256 256
+   Flags 0 0
+  }
+  ImageSetDefClass Pressor_UI {
+   Pos 512 256
+   Size 256 256
+   Flags 0 0
+  }
+  ImageSetDefClass Hypertonic_Saline_UI {
+   Pos 768 256
+   Size 256 256
+   Flags 0 0
+  }
+  ImageSetDefClass Amiodarone_UI {
+   Pos 1024 256
+   Size 256 256
+   Flags 0 0
+  }
+  ImageSetDefClass Fentanyl_UI {
+   Pos 1280 256
+   Size 256 256
+   Flags 0 0
+  }
+  ImageSetDefClass NPA_UI {
+   Pos 0 512
+   Size 256 256
+   Flags 0 0
+  }
+  ImageSetDefClass King_LT_UI {
+   Pos 256 512
+   Size 256 256
+   Flags 0 0
+  }
+  ImageSetDefClass Cric_Kit_UI {
+   Pos 512 512
+   Size 256 256
+   Flags 0 0
+  }
+  ImageSetDefClass Chest_Decompression_UI {
+   Pos 768 512
+   Size 256 256
+   Flags 0 0
+  }
+  ImageSetDefClass Chest_Tube_UI {
+   Pos 1024 512
+   Size 256 256
+   Flags 0 0
+  }
+  ImageSetDefClass Surgical_Kit_UI {
+   Pos 1024 768
+   Size 256 256
+   Flags 0 0
+  }
+  ImageSetDefClass Pericardial_Tap_UI {
+   Pos 1536 768
+   Size 256 256
+   Flags 0 0
+  }
+  ImageSetDefClass Saline_Flush_UI {
+   Pos 256 1024
+   Size 256 256
+   Flags 0 0
+  }
+  ImageSetDefClass Atropine_UI {
+   Pos 512 1024
+   Size 256 256
+   Flags 0 0
+  }
+  ImageSetDefClass Stretcher_UI {
+   Pos 1536 1024
+   Size 256 256
+   Flags 0 0
+  }
+ }
+}

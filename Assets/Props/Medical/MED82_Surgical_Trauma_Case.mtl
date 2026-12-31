@@ -1,0 +1,8 @@
+newmtl MED82_Surgical_Trauma_Case_Mat
+Ka 0.15 0.15 0.15
+Kd 1.00 1.00 1.00
+Ks 0.18 0.18 0.18
+Ns 48.0
+d 1.0
+illum 2
+map_Kd MED82_Surgical_Trauma_Case_BCR.png

@@ -1,0 +1,48 @@
+SCR_PlayerController {
+ ID "1A9BA6BEFA06E3B1"
+ components {
+  MED82_MonitorSyncComponent "{6F82C10000000001}" {
+  }
+  MED82_MenuInputComponent "{6F82C10000000002}" {
+  }
+  ACE_RadialMenuComponent "{654944904311E33E}" {
+   m_aRadialMenuControllers {
+    ACE_RadialMenuController "{65494490457B367E}" {
+     m_Data SCR_SelectionMenuData "{654944919C4B07CF}" {
+      m_aEntries {
+       ACE_Medical_ExamineCasualtyRadialMenuCategoryEntry "{654944954316FDE9}" {
+        m_aEntries {
+         MED82_OpenMedicalMenuRadialEntry "{6F82C10000000010}" {
+          Name "#MED82-Action_OpenMedicalMenu"
+          Icon "{3262679C50EF4F01}UI/Textures/Icons/icons_wrapperUI.imageset"
+          IconSetName "search"
+          m_bTargetSelf 0
+         }
+         MED82_OpenMedicalMenuRadialEntry "{6F82C10000000011}" {
+          Name "#MED82-Action_OpenSelfMedicalMenu"
+          Icon "{3262679C50EF4F01}UI/Textures/Icons/icons_wrapperUI.imageset"
+          IconSetName "search"
+          m_bTargetSelf 1
+         }
+         MED82_OpenPatientMonitorRadialEntry "{6F82C10000000012}" {
+          Name "#MED82-Action_OpenPatientMonitor"
+          Icon "{B9199157B90D6216}UI/Textures/InventoryIcons/Medical/Medical-icons.imageset"
+          IconSetName "Unconscious_UI"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  SCR_HUDManagerComponent "{2FDC275D9EBCDB8B}" {
+   InfoDisplays {
+    MED82_FeedbackDisplay "{6F70C20000000001}" {
+     m_LayoutPath "{6F70A10000000000}UI/layouts/MED82/MED82_FeedbackOverlay.layout"
+     m_eLayer BACKGROUND
+    }
+   }
+  }
+ }
+}

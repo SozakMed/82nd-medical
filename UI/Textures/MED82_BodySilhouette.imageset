@@ -1,0 +1,82 @@
+ImageSetClass {
+ RefSize 1024 1024
+ Textures {
+  ImageSetTextureClass "{6F82D0A000000003}" {
+   screenSize FHD
+   size 1024 1024
+   path "{1241B740B49ADA9B}UI/Textures/MED82_BodySilhouette.edds"
+  }
+ }
+ Images {
+  ImageSetDefClass Body_Head {
+   Pos 4 4
+   Size 115 152
+   Flags 0 0
+  }
+  ImageSetDefClass Body_Torso {
+   Pos 125 4
+   Size 187 338
+   Flags 0 0
+  }
+  ImageSetDefClass Body_RightArm {
+   Pos 318 4
+   Size 105 403
+   Flags 0 0
+  }
+  ImageSetDefClass Body_LeftArm {
+   Pos 429 4
+   Size 115 403
+   Flags 0 0
+  }
+  ImageSetDefClass Body_RightLeg {
+   Pos 550 4
+   Size 124 485
+   Flags 0 0
+  }
+  ImageSetDefClass Body_LeftLeg {
+   Pos 680 4
+   Size 124 485
+   Flags 0 0
+  }
+  ImageSetDefClass Bone_RightArm {
+   Pos 4 516
+   Size 105 403
+   Flags 0 0
+  }
+  ImageSetDefClass Bone_LeftArm {
+   Pos 115 516
+   Size 115 403
+   Flags 0 0
+  }
+  ImageSetDefClass Bone_RightLeg {
+   Pos 236 516
+   Size 124 485
+   Flags 0 0
+  }
+  ImageSetDefClass Bone_LeftLeg {
+   Pos 366 516
+   Size 124 485
+   Flags 0 0
+  }
+  ImageSetDefClass TQ_RightArm {
+   Pos 496 516
+   Size 105 403
+   Flags 0 0
+  }
+  ImageSetDefClass TQ_LeftArm {
+   Pos 607 516
+   Size 115 403
+   Flags 0 0
+  }
+  ImageSetDefClass TQ_RightLeg {
+   Pos 728 516
+   Size 124 485
+   Flags 0 0
+  }
+  ImageSetDefClass TQ_LeftLeg {
+   Pos 858 516
+   Size 124 485
+   Flags 0 0
+  }
+ }
+}

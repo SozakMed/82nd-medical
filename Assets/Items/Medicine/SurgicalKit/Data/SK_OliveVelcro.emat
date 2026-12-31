@@ -1,0 +1,7 @@
+MatPBRBasic {
+ Color 1 1 1 1
+ RoughnessScale 1
+ MetalnessScale 0
+ BCRMap "{057F4FB29DE89475}Assets/Items/Medicine/SurgicalKit/Data/MED82_SK_Velcro_BCR.edds"
+ NMOMap "{3DA7F420449FC6EB}Assets/Items/Medicine/SurgicalKit/Data/MED82_SK_Velcro_NMO.edds"
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{8F32F51757C1836D}Assets/Items/Medicine/Stretcher/Data/MED82_Mat_Stretcher_Handles.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

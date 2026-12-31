@@ -1,0 +1,17 @@
+GenericEntity {
+ ID "6EF5C10000000412"
+ components {
+  MeshObject "{6EF5C10000000413}" {
+   Object "{A32B1603BA463299}Assets/Items/Medicine/NCDKit/ACE_Medical_NCDKit_Needle.xob"
+   Materials {
+    MaterialAssignClass "{6EF5C10000000414}" {
+     SourceMaterial "ACE_Medical_NCDKit_Casing"
+     AssignedMaterial "{6F84000000000981}Assets/Items/Medicine/Materials/MED82_Mat_IO_FAST1.emat"
+    }
+   }
+  }
+ }
+ coords 0 0.055 0.14
+ angles 90 0 0
+ scale 0.85
+}

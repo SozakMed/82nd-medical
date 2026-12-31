@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{6F8400000000243B}Assets/Items/Medicine/Materials/MED82_Mat_Stretcher_Buckles.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+ }
+}

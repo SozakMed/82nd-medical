@@ -1,0 +1,14 @@
+AnimSetInstanceSource "{6EF5C10000000111}" {
+ Template "{2255EA04D2FD8565}Assets/Helpers/Workspace/ACE_AnimationHelperCompartment.ast"
+ Lines {
+  AnimSetInstanceSource_Line "Animation.Default.In" {
+   Resource "{57580A077694023B}anims/anm/player/locomotion/rifles/IdleTurns/p_rfl_erc_idle_low_breath.anm"
+  }
+  AnimSetInstanceSource_Line "Animation.Default.Loop" {
+   Resource "{D619FDD3EBF8C825}Assets/Items/Medicine/KingLT/Workspaces/p_erc_kinglt_healOther.anm"
+  }
+  AnimSetInstanceSource_Line "Animation.Default.Out" {
+   Resource "{57580A077694023B}anims/anm/player/locomotion/rifles/IdleTurns/p_rfl_erc_idle_low_breath.anm"
+  }
+ }
+}

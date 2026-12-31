@@ -1,0 +1,111 @@
+// 82nd Medical (MED82_Medical)
+// Copyright (C) 2026 82nd Medical mod authors
+// Licensed under the GNU General Public License v2.0 or later (see LICENSE).
+
+sealed class MED82_DetachAEDPadsUserAction : ScriptedUserAction
+{
+	override bool CanBeShownScript(IEntity user)
+	{
+		if (!super.CanBeShownScript(user))
+			return false;
+
+		SCR_ChimeraCharacter userChar = SCR_ChimeraCharacter.Cast(user);
+		if (!userChar || userChar.IsInVehicle())
+			return false;
+
+		CharacterControllerComponent userController = userChar.GetCharacterController();
+		if (!userController || userController.IsSwimming() || userController.IsFalling())
+			return false;
+
+		SCR_ChimeraCharacter ownerChar = SCR_ChimeraCharacter.Cast(GetOwner());
+		if (!ownerChar || ownerChar.IsInVehicle())
+			return false;
+
+		SCR_CharacterControllerComponent patientCtrl = SCR_CharacterControllerComponent.Cast(ownerChar.GetCharacterController());
+		if (patientCtrl && patientCtrl.GetLifeState() == ECharacterLifeState.DEAD)
+			return false;
+
+		MED82_CardiacComponent cardiacComp = MED82_CardiacComponent.Cast(ownerChar.FindComponent(MED82_CardiacComponent));
+		return cardiacComp && cardiacComp.AreAEDPadsAttached();
+	}
+
+	override void PerformAction(IEntity pOwnerEntity, IEntity pUserEntity)
+	{
+		if (!Replication.IsServer())
+			return;
+
+		if (!pUserEntity || !pOwnerEntity || pUserEntity == pOwnerEntity)
+			return;
+
+		SCR_ChimeraCharacter userChar = SCR_ChimeraCharacter.Cast(pUserEntity);
+		if (!userChar || userChar.IsInVehicle())
+			return;
+
+		CharacterControllerComponent userController = userChar.GetCharacterController();
+		if (!userController || userController.GetLifeState() != ECharacterLifeState.ALIVE)
+			return;
+
+		SCR_ChimeraCharacter patient = SCR_ChimeraCharacter.Cast(pOwnerEntity);
+		if (!patient || patient.IsInVehicle())
+			return;
+
+		SCR_CharacterControllerComponent patientCtrl = SCR_CharacterControllerComponent.Cast(patient.GetCharacterController());
+		if (patientCtrl && patientCtrl.GetLifeState() == ECharacterLifeState.DEAD)
+			return;
+
+		MED82_MonitorSyncComponent syncComp = MED82_MonitorSyncComponent.GetInstanceForMedic(pUserEntity);
+		if (syncComp)
+		{
+			syncComp.StartAEDDetachPadsFromWorldAction(patient, pUserEntity);
+			return;
+		}
+
+		MED82_CardiacComponent cardiacComp = MED82_CardiacComponent.Cast(pOwnerEntity.FindComponent(MED82_CardiacComponent));
+		if (!cardiacComp || !cardiacComp.SetAEDPadsAttached(false))
+			return;
+
+		int medicPlayerId = 0;
+		PlayerManager playerMgr = GetGame().GetPlayerManager();
+		if (playerMgr)
+			medicPlayerId = playerMgr.GetPlayerIdFromControlledEntity(pUserEntity);
+		if (medicPlayerId > 0)
+			SCR_NotificationsComponent.SendToPlayer(medicPlayerId, ENotification.MED82_AED_PADS_DETACHED);
+	}
+
+	override bool CanBePerformedScript(IEntity user)
+	{
+		if (!super.CanBePerformedScript(user))
+			return false;
+
+		if (!user || user == GetOwner())
+			return false;
+
+		SCR_ChimeraCharacter userChar = SCR_ChimeraCharacter.Cast(user);
+		if (!userChar || userChar.IsInVehicle())
+			return false;
+
+		CharacterControllerComponent userController = userChar.GetCharacterController();
+		if (!userController || userController.GetLifeState() != ECharacterLifeState.ALIVE)
+			return false;
+
+		SCR_ChimeraCharacter patient = SCR_ChimeraCharacter.Cast(GetOwner());
+		if (!patient || patient.IsInVehicle())
+			return false;
+
+		SCR_CharacterControllerComponent patientCtrl = SCR_CharacterControllerComponent.Cast(patient.GetCharacterController());
+		if (patientCtrl && patientCtrl.GetLifeState() == ECharacterLifeState.DEAD)
+			return false;
+
+		return true;
+	}
+
+	override bool HasLocalEffectOnlyScript()
+	{
+		return false;
+	}
+
+	override bool CanBroadcastScript()
+	{
+		return false;
+	}
+}

@@ -1,0 +1,8 @@
+GenericEntity {
+ ID "6EF5C10000000432"
+ components {
+  MeshObject "{6EF5C10000000433}" {
+   Object "{C23182950A91E094}Assets/Items/Medicine/AED/MED82_AED_Open.xob"
+  }
+ }
+}

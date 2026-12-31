@@ -1,0 +1,313 @@
+AudioClass {
+ sounds {
+  SoundClass {
+   id 2001
+   name "SOUND_MED82_AED_CHARGE"
+   version 5
+   tl 200 -220
+   ins {
+    ConnectionsClass connections {
+     id 64
+     links {
+      ConnectionClass connection {
+       id 5001
+       port 65
+      }
+     }
+    }
+   }
+   volume_dB -4
+   outState 1035
+   outStatePort 12295
+  }
+  SoundClass {
+   id 2002
+   name "SOUND_MED82_AED_CHARGED"
+   version 5
+   tl 200 0
+   ins {
+    ConnectionsClass connections {
+     id 64
+     links {
+      ConnectionClass connection {
+       id 5002
+       port 65
+      }
+     }
+    }
+   }
+   volume_dB -4
+   outState 1035
+   outStatePort 12295
+  }
+  SoundClass {
+   id 2003
+   name "SOUND_MED82_AED_SHOCK"
+   version 5
+   tl 200 220
+   ins {
+    ConnectionsClass connections {
+     id 64
+     links {
+      ConnectionClass connection {
+       id 5003
+       port 65
+      }
+     }
+    }
+   }
+   volume_dB -3
+   outState 1035
+   outStatePort 12295
+  }
+ }
+ mixers {
+  MixerClass {
+   id 1035
+   name "OutputState"
+   version 4
+   tl 460 0
+   res "{B764D803219C775E}Sounds/FinalMix.afm"
+   ins {
+    ConnectionsClass connections {
+     id 12295
+     links {
+      ConnectionClass connection {
+       id 2001
+       port 65
+      }
+      ConnectionClass connection {
+       id 2002
+       port 65
+      }
+      ConnectionClass connection {
+       id 2003
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    16 0
+   }
+   path "{B764D803219C775E}Sounds/FinalMix.afm"
+   inputs {
+    "WPN_Handling" "WPN_Shots" "WPN_Explosions" "WNP_BulletHits" "CHAR" "ENV_AMB_2D" "VEH_Animations" "Impacts" "Dialog" "Music" "ENV_Doors" "VEH_Engine" "VEH_Tires" "VON" "SFX" "SFX_Reverb" "VON_Reverb" "Dialog_Reverb" "Impacts_EXT" "ENV_AMB_3D" "WPN_SonicCracks" "CHAR_Gear" "PA" "SFX_Reverb_Exterior" "UI" "ENV_AMB_3D_Reverb_Exterior" "SFX_Direct" "SFX_Reverb_Small" "SFX_Reverb_Medium" "SFX_Reverb_Large" "WPN_Shots_Player" "Dialog_Reverb_Small" "Dialog_Reverb_Medium" "Dialog_Reverb_Large" "WPN_TravelingProjectile" "Dialog_Delay_Exterior" "SFX_Reverb_InCabin"
+   }
+  }
+ }
+ shaders {
+  ShaderClass {
+   id 5001
+   name "Shader_AED_Charge"
+   version 5
+   tl -60 -220
+   ins {
+    ConnectionsClass connections {
+     id 0
+     links {
+      ConnectionClass connection {
+       id 8220
+       port 65
+      }
+     }
+    }
+    ConnectionsClass connections {
+     id 1
+     links {
+      ConnectionClass connection {
+       id 7187
+       port 65
+      }
+     }
+    }
+    ConnectionsClass connections {
+     id 2
+     links {
+      ConnectionClass connection {
+       id 6165
+       port 65
+      }
+     }
+    }
+    ConnectionsClass connections {
+     id 64
+     links {
+      ConnectionClass connection {
+       id 3001
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    7 0
+   }
+  }
+  ShaderClass {
+   id 5002
+   name "Shader_AED_Charged"
+   version 5
+   tl -60 0
+   ins {
+    ConnectionsClass connections {
+     id 0
+     links {
+      ConnectionClass connection {
+       id 8220
+       port 65
+      }
+     }
+    }
+    ConnectionsClass connections {
+     id 1
+     links {
+      ConnectionClass connection {
+       id 7187
+       port 65
+      }
+     }
+    }
+    ConnectionsClass connections {
+     id 2
+     links {
+      ConnectionClass connection {
+       id 6165
+       port 65
+      }
+     }
+    }
+    ConnectionsClass connections {
+     id 64
+     links {
+      ConnectionClass connection {
+       id 3002
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    7 0
+   }
+  }
+  ShaderClass {
+   id 5003
+   name "Shader_AED_Shock"
+   version 5
+   tl -60 220
+   ins {
+    ConnectionsClass connections {
+     id 0
+     links {
+      ConnectionClass connection {
+       id 8220
+       port 65
+      }
+     }
+    }
+    ConnectionsClass connections {
+     id 1
+     links {
+      ConnectionClass connection {
+       id 7187
+       port 65
+      }
+     }
+    }
+    ConnectionsClass connections {
+     id 2
+     links {
+      ConnectionClass connection {
+       id 6165
+       port 65
+      }
+     }
+    }
+    ConnectionsClass connections {
+     id 64
+     links {
+      ConnectionClass connection {
+       id 3003
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    7 0
+   }
+  }
+ }
+ amplitudes {
+  AmplitudeClass : "{B8DF212957DF97E8}Sounds/_SharedData/Configs/Amplitude/_SharedData/Amplitude_-50LUFS_to_-45LUFS.conf" {
+   id 7187
+   name "Amplitude"
+   version 5
+   tl -280 -410
+   parent "{B8DF212957DF97E8}Sounds/_SharedData/Configs/Amplitude/_SharedData/Amplitude_-50LUFS_to_-45LUFS.conf"
+  }
+ }
+ frequency {
+  FrequencyClass : "{CA912C59A9267045}Sounds/_SharedData/Configs/Frequency/_SharedData/Frequency_Base.conf" {
+   id 6165
+   name "Frequency"
+   version 5
+   tl -280 -310
+   parent "{CA912C59A9267045}Sounds/_SharedData/Configs/Frequency/_SharedData/Frequency_Base.conf"
+  }
+ }
+ banks_local {
+  BankLocalClass {
+   id 3001
+   name "Bank_AED_Charge"
+   version 7
+   tl -340 -220
+   Volume -4
+   Loop 1
+   "Fade in" 50
+   "Fade out" 80
+   Samples {
+    AudioBankSampleClass Sample {
+     Filename "{6EF5D30000000001}Sounds/Medical/MED82_AED_Charge.wav"
+    }
+   }
+  }
+  BankLocalClass {
+   id 3002
+   name "Bank_AED_Charged"
+   version 7
+   tl -340 0
+   Volume -4
+   Loop 0
+   Samples {
+    AudioBankSampleClass Sample {
+     Filename "{6EF5D30000000002}Sounds/Medical/MED82_AED_Charged.wav"
+    }
+   }
+  }
+  BankLocalClass {
+   id 3003
+   name "Bank_AED_Shock"
+   version 7
+   tl -340 220
+   Volume -3
+   Loop 0
+   Samples {
+    AudioBankSampleClass Sample {
+     Filename "{6EF5D30000000003}Sounds/Medical/MED82_AED_Shock.wav"
+    }
+   }
+  }
+ }
+ spatialities {
+  SpatialityClass {
+   id 8220
+   name "Spatiality"
+   version 5
+   tl -280 -510
+   spatialFactor 1
+  }
+ }
+ version 1
+}

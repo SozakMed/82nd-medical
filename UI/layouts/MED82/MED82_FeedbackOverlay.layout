@@ -1,0 +1,97 @@
+FrameWidgetClass {
+ Name "FeedbackRoot"
+ Slot FrameWidgetSlot "{6F70A10000000001}" {
+  Anchor 0 0 1 1
+  PositionX 0
+  PositionY 0
+  OffsetRight 0
+  OffsetBottom 0
+ }
+ "Ignore Cursor" 1
+ {
+  ImageWidgetClass "{6F70A10000000010}" {
+   Name "BloodLossVignette"
+   Slot FrameWidgetSlot "{6F70A10000000011}" {
+    Anchor 0 0 1 1
+    PositionX 0
+    PositionY 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   "Is Enabled" 0
+   "Is Visible" 0
+   "Ignore Cursor" 1
+   Opacity 0
+   Color 0.08 0.02 0.02 1
+   Size 1920 1080
+   Mask "{CA1F7652B536AA21}UI/Textures/ScreenEffects/Suppression/supressionVignette4.edds"
+   "Transition width" 0.45
+   Progress 0
+  }
+  ImageWidgetClass "{6F70A10000000020}" {
+   Name "HypoxiaVignette"
+   Slot FrameWidgetSlot "{6F70A10000000021}" {
+    Anchor 0 0 1 1
+    PositionX 0
+    PositionY 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   "Is Enabled" 0
+   "Is Visible" 0
+   "Ignore Cursor" 1
+   Opacity 0
+   Color 0.06 0.16 0.32 1
+   Size 1920 1080
+   Mask "{CA1F7652B536AA21}UI/Textures/ScreenEffects/Suppression/supressionVignette4.edds"
+   "Transition width" 0.42
+   Progress 0
+  }
+  FrameWidgetClass "{6F70A10000000070}" {
+   Name "StatusBannerFrame"
+   Slot FrameWidgetSlot "{6F70A10000000071}" {
+    Anchor 0.5 0.88 0.5 0.88
+    PositionX -210
+    PositionY -18
+    OffsetLeft -210
+    OffsetTop -18
+    OffsetRight -210
+    OffsetBottom -18
+    SizeX 420
+    SizeY 36
+   }
+   "Is Visible" 0
+   "Ignore Cursor" 1
+   {
+    ImageWidgetClass "{6F70A10000000072}" {
+     Name "StatusCueBg"
+     Slot FrameWidgetSlot "{6F70A10000000073}" {
+      Anchor 0 0 1 1
+      PositionX 0
+      PositionY 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     "Ignore Cursor" 1
+     Color 0.04 0.06 0.09 0.72
+    }
+    TextWidgetClass "{6F70A10000000074}" {
+     Name "StatusCueText"
+     Slot FrameWidgetSlot "{6F70A10000000075}" {
+      Anchor 0 0 1 1
+      PositionX 8
+      PositionY 4
+      OffsetRight -8
+      OffsetBottom -4
+     }
+     "Ignore Cursor" 1
+     Color 0.94 0.96 0.98 0.95
+     Text ""
+     "Font Size" 18
+     "Horizontal Alignment" 1
+     "Vertical Alignment" 1
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,37 @@
+GenericEntity : "{3238FC0BDB67AA78}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01_base.et" {
+ ID "508AB2013EEE1E00"
+ components {
+  InventoryItemComponent "{5222EB4D0C73006B}" {
+   Attributes SCR_ItemAttributeCollection "{5222EB4D0A2B466B}" {
+    ItemDisplayName SCR_InventoryUIInfo "{5222EB4D07D865FA}" {
+     Name "#MED82-Item_AtropineAutoinjector_Name"
+     Description "#MED82-Item_AtropineAutoinjector_Description"
+     m_aItemHints {
+      SCR_InventoryItemHintUIInfo "{6E11A80800001001}" {
+       Name "#MED82-InfoWidget_AtropineAutoinjector"
+       Icon "{6F82A10000000003}UI/Textures/Icons/MED82_Icons.imageset"
+       IconSetName "Atropine_UI"
+      }
+     }
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0.02
+    }
+   }
+  }
+  MeshObject "{59CE87DB17B6B1C5}" {
+   Materials {
+    MaterialAssignClass "{6F84000000002B85}" {
+     SourceMaterial "MorphineInjection_01"
+     AssignedMaterial "{6F84000000000713}Assets/Items/Medicine/Materials/MED82_Mat_Atropine.emat"
+    }
+   }
+  }
+  SCR_ConsumableItemComponent "{59E68C74C5CEE74F}" {
+   m_ConsumableEffect MED82_ConsumableAtropineAutoinjector "{6E11A80800001002}" {
+    m_fApplyToSelfDuration 2.5
+    m_fApplyToOtherDuration 2.5
+   }
+  }
+ }
+}

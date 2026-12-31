@@ -1,0 +1,2736 @@
+FrameWidgetClass {
+ Name "MED82_MedicalMenuRoot"
+ {
+  OverlayWidgetClass "{6F82D0A0000002A6}" {
+   Name "MenuBackdrop"
+   Slot FrameWidgetSlot "{6F82D0A0000002A7}" {
+    Anchor 0 0 1 1
+   }
+   {
+    ImageWidgetClass "{6F82D0A0000002A4}" {
+     Name "Dimmer"
+     Slot OverlayWidgetSlot "{6F82D0A0000002A5}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     "Ignore Cursor" 1
+     Color 0.02 0.02 0.03 0.35
+    }
+    SizeLayoutWidgetClass "{6F82D0A0000002A2}" {
+     Name "MainWindow"
+     Slot OverlayWidgetSlot "{6F82D0A0000002A3}" {
+      HorizontalAlign 1
+      VerticalAlign 1
+     }
+     AllowWidthOverride 1
+     WidthOverride 940
+     AllowHeightOverride 1
+     HeightOverride 840
+     {
+      OverlayWidgetClass "{6F82D0A0000002A0}" {
+       Name "WindowOverlay"
+       Slot AlignableSlot "{6F82D0A0000002A1}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       {
+        VerticalLayoutWidgetClass "{6F82D0A00000029E}" {
+         Name "WindowVBox"
+         Slot OverlayWidgetSlot "{6F82D0A00000029F}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         {
+          OverlayWidgetClass "{6F82D0A000000234}" {
+           Name "UpperPanel"
+           Slot LayoutSlot "{6F82D0A000000235}" {
+            SizeMode Fill
+            FillWeight 0.62
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           {
+            ImageWidgetClass "{6F82D0A00000022E}" {
+             Name "ImgUpperBg"
+             Slot OverlayWidgetSlot "{6F82D0A00000022F}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             "Ignore Cursor" 1
+             Color 0.08 0.08 0.09 0.74
+            }
+            VerticalLayoutWidgetClass "{6F82D0A000000232}" {
+             Name "UpperVBox"
+             Slot OverlayWidgetSlot "{6F82D0A000000233}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              OverlayWidgetClass "{6F82D0A00000022C}" {
+               Name "HeaderBar"
+               Slot LayoutSlot "{6F82D0A00000022D}" {
+                HorizontalAlign 3
+               }
+               {
+                ImageWidgetClass "{6F82D0A000000228}" {
+                 Name "ImgHeaderBg"
+                 Slot OverlayWidgetSlot "{6F82D0A000000229}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 "Ignore Cursor" 1
+                 Color 0.78 0.55 0.14 0.92
+                }
+                TextWidgetClass "{6F82D0A00000022A}" {
+                 Name "TxtMenuTitle"
+                 Slot OverlayWidgetSlot "{6F82D0A00000022B}" {
+                  HorizontalAlign 0
+                  VerticalAlign 1
+                  Padding 16 6 0 6
+                 }
+                 Color 1 1 1 1
+                 Text "Medical Menu"
+                 "Font Size" 23
+                }
+               }
+              }
+              HorizontalLayoutWidgetClass "{6F82D0A000000226}" {
+               Name "SubHeaderRow"
+               Slot LayoutSlot "{6F82D0A000000227}" {
+                HorizontalAlign 3
+                Padding 0 8 0 6
+               }
+               {
+                TextWidgetClass "{6F82D0A000000220}" {
+                 Name "TxtTreatmentHeader"
+                 Slot LayoutSlot "{6F82D0A000000221}" {
+                  SizeMode Fill
+                  FillWeight 0.32
+                  HorizontalAlign 3
+                  Padding 4 0 4 0
+                 }
+                 Color 1 1 1 1
+                 Text "EXAMINE & TREATMENT"
+                 "Font Size" 18
+                 "Horizontal Alignment" CENTER
+                }
+                TextWidgetClass "{6F82D0A000000222}" {
+                 Name "TxtPatientName"
+                 Slot LayoutSlot "{6F82D0A000000223}" {
+                  SizeMode Fill
+                  FillWeight 0.36
+                  HorizontalAlign 3
+                  Padding 4 0 4 0
+                 }
+                 Color 1 1 1 1
+                 Text "Casualty"
+                 "Font Size" 19
+                 "Horizontal Alignment" CENTER
+                }
+                TextWidgetClass "{6F82D0A000000224}" {
+                 Name "TxtOverviewHeader"
+                 Slot LayoutSlot "{6F82D0A000000225}" {
+                  SizeMode Fill
+                  FillWeight 0.32
+                  HorizontalAlign 3
+                  Padding 4 0 4 0
+                 }
+                 Color 1 1 1 1
+                 Text "OVERVIEW"
+                 "Font Size" 18
+                 "Horizontal Alignment" CENTER
+                }
+               }
+              }
+              ImageWidgetClass "{6F82D0A000000230}" {
+               Name "ImgSubHeaderRule"
+               Slot LayoutSlot "{6F82D0A000000231}" {
+                HorizontalAlign 3
+                Padding 12 0 12 0
+               }
+               "Ignore Cursor" 1
+               Color 1 1 1 0.18
+               Size 1 1
+              }
+              HorizontalLayoutWidgetClass "{6F82D0A00000021E}" {
+               Name "ThreeColumnBody"
+               Slot LayoutSlot "{6F82D0A00000021F}" {
+                SizeMode Fill
+                FillWeight 1
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               {
+                VerticalLayoutWidgetClass "{6F82D0A000000202}" {
+                 Name "LeftPanel_Treatment"
+                 Slot LayoutSlot "{6F82D0A000000203}" {
+                  SizeMode Fill
+                  FillWeight 0.32
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                  Padding 12 8 8 10
+                 }
+                 {
+                  HorizontalLayoutWidgetClass "{6F82D0A00000019C}" {
+                   Name "ActionTabBar"
+                   Slot LayoutSlot "{6F82D0A00000019D}" {
+                    HorizontalAlign 3
+                    Padding 0 0 0 8
+                   }
+                   {
+                    ButtonWidgetClass "{6F82D0A000000172}" {
+                     Name "BtnTabAccess"
+                     Slot LayoutSlot "{6F82D0A000000173}" {
+                      SizeMode Fill
+                      FillWeight 1
+                      HorizontalAlign 3
+                      Padding 1 0 1 0
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass "{6F82D0A000000170}" {
+                       Name "BtnTabAccess_Overlay"
+                       Slot ButtonWidgetSlot "{6F82D0A000000171}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass "{6F82D0A00000016A}" {
+                         Name "BtnTabAccess_Bg"
+                         Slot OverlayWidgetSlot "{6F82D0A00000016B}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         "Ignore Cursor" 1
+                         Color 0.14 0.15 0.17 0.9
+                        }
+                        TextWidgetClass "{6F82D0A00000016C}" {
+                         Name "BtnTabAccess_Txt"
+                         Slot OverlayWidgetSlot "{6F82D0A00000016D}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 1 8 1 8
+                         }
+                         Color 0.06 0.06 0.07 1
+                         Text "Access"
+                         "Font Size" 13
+                         "Horizontal Alignment" CENTER
+                         "Vertical Alignment" CENTER
+                         "Ignore Cursor" 1
+                        }
+                        ImageWidgetClass "{6F82D0A00000016E}" {
+                         Name "BtnTabAccess_Focus"
+                         Slot OverlayWidgetSlot "{6F82D0A00000016F}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         "Ignore Cursor" 1
+                         Color 1 0.84 0.30 0.42
+                         Opacity 0
+                        }
+                       }
+                      }
+                     }
+                    }
+                    ButtonWidgetClass "{6F82D0A00000017C}" {
+                     Name "BtnTabFluids"
+                     Slot LayoutSlot "{6F82D0A00000017D}" {
+                      SizeMode Fill
+                      FillWeight 1
+                      HorizontalAlign 3
+                      Padding 1 0 1 0
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass "{6F82D0A00000017A}" {
+                       Name "BtnTabFluids_Overlay"
+                       Slot ButtonWidgetSlot "{6F82D0A00000017B}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass "{6F82D0A000000174}" {
+                         Name "BtnTabFluids_Bg"
+                         Slot OverlayWidgetSlot "{6F82D0A000000175}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         "Ignore Cursor" 1
+                         Color 0.14 0.15 0.17 0.9
+                        }
+                        TextWidgetClass "{6F82D0A000000176}" {
+                         Name "BtnTabFluids_Txt"
+                         Slot OverlayWidgetSlot "{6F82D0A000000177}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 1 8 1 8
+                         }
+                         Color 0.72 0.74 0.78 1
+                         Text "Fluids"
+                         "Font Size" 13
+                         "Horizontal Alignment" CENTER
+                         "Vertical Alignment" CENTER
+                         "Ignore Cursor" 1
+                        }
+                        ImageWidgetClass "{6F82D0A000000178}" {
+                         Name "BtnTabFluids_Focus"
+                         Slot OverlayWidgetSlot "{6F82D0A000000179}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         "Ignore Cursor" 1
+                         Color 1 0.84 0.30 0.42
+                         Opacity 0
+                        }
+                       }
+                      }
+                     }
+                    }
+                    ButtonWidgetClass "{6F82D0A000000186}" {
+                     Name "BtnTabIVMeds"
+                     Slot LayoutSlot "{6F82D0A000000187}" {
+                      SizeMode Fill
+                      FillWeight 1.4
+                      HorizontalAlign 3
+                      Padding 1 0 1 0
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass "{6F82D0A000000184}" {
+                       Name "BtnTabIVMeds_Overlay"
+                       Slot ButtonWidgetSlot "{6F82D0A000000185}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass "{6F82D0A00000017E}" {
+                         Name "BtnTabIVMeds_Bg"
+                         Slot OverlayWidgetSlot "{6F82D0A00000017F}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         "Ignore Cursor" 1
+                         Color 0.14 0.15 0.17 0.9
+                        }
+                        TextWidgetClass "{6F82D0A000000180}" {
+                         Name "BtnTabIVMeds_Txt"
+                         Slot OverlayWidgetSlot "{6F82D0A000000181}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 1 8 1 8
+                         }
+                         Color 0.72 0.74 0.78 1
+                         Text "IV Meds"
+                         "Font Size" 13
+                         "Horizontal Alignment" CENTER
+                         "Vertical Alignment" CENTER
+                         "Ignore Cursor" 1
+                        }
+                        ImageWidgetClass "{6F82D0A000000182}" {
+                         Name "BtnTabIVMeds_Focus"
+                         Slot OverlayWidgetSlot "{6F82D0A000000183}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         "Ignore Cursor" 1
+                         Color 1 0.84 0.30 0.42
+                         Opacity 0
+                        }
+                       }
+                      }
+                     }
+                    }
+                    ButtonWidgetClass "{6F82D0A000000190}" {
+                     Name "BtnTabMeds"
+                     Slot LayoutSlot "{6F82D0A000000191}" {
+                      SizeMode Fill
+                      FillWeight 1
+                      HorizontalAlign 3
+                      Padding 1 0 1 0
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass "{6F82D0A00000018E}" {
+                       Name "BtnTabMeds_Overlay"
+                       Slot ButtonWidgetSlot "{6F82D0A00000018F}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass "{6F82D0A000000188}" {
+                         Name "BtnTabMeds_Bg"
+                         Slot OverlayWidgetSlot "{6F82D0A000000189}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         "Ignore Cursor" 1
+                         Color 0.14 0.15 0.17 0.9
+                        }
+                        TextWidgetClass "{6F82D0A00000018A}" {
+                         Name "BtnTabMeds_Txt"
+                         Slot OverlayWidgetSlot "{6F82D0A00000018B}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 1 8 1 8
+                         }
+                         Color 0.72 0.74 0.78 1
+                         Text "Meds"
+                         "Font Size" 13
+                         "Horizontal Alignment" CENTER
+                         "Vertical Alignment" CENTER
+                         "Ignore Cursor" 1
+                        }
+                        ImageWidgetClass "{6F82D0A00000018C}" {
+                         Name "BtnTabMeds_Focus"
+                         Slot OverlayWidgetSlot "{6F82D0A00000018D}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         "Ignore Cursor" 1
+                         Color 1 0.84 0.30 0.42
+                         Opacity 0
+                        }
+                       }
+                      }
+                     }
+                    }
+                    ButtonWidgetClass "{6F82D0A00000019A}" {
+                     Name "BtnTabAED"
+                     Slot LayoutSlot "{6F82D0A00000019B}" {
+                      SizeMode Fill
+                      FillWeight 1
+                      HorizontalAlign 3
+                      Padding 1 0 1 0
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass "{6F82D0A000000198}" {
+                       Name "BtnTabAED_Overlay"
+                       Slot ButtonWidgetSlot "{6F82D0A000000199}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass "{6F82D0A000000192}" {
+                         Name "BtnTabAED_Bg"
+                         Slot OverlayWidgetSlot "{6F82D0A000000193}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         "Ignore Cursor" 1
+                         Color 0.14 0.15 0.17 0.9
+                        }
+                        TextWidgetClass "{6F82D0A000000194}" {
+                         Name "BtnTabAED_Txt"
+                         Slot OverlayWidgetSlot "{6F82D0A000000195}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 1 8 1 8
+                         }
+                         Color 0.72 0.74 0.78 1
+                         Text "AED"
+                         "Font Size" 13
+                         "Horizontal Alignment" CENTER
+                         "Vertical Alignment" CENTER
+                         "Ignore Cursor" 1
+                        }
+                        ImageWidgetClass "{6F82D0A000000196}" {
+                         Name "BtnTabAED_Focus"
+                         Slot OverlayWidgetSlot "{6F82D0A000000197}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         "Ignore Cursor" 1
+                         Color 1 0.84 0.30 0.42
+                         Opacity 0
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  OverlayWidgetClass "{6F82D0A000000200}" {
+                   Name "ActionListPanel"
+                   Slot LayoutSlot "{6F82D0A000000201}" {
+                    SizeMode Fill
+                    FillWeight 1
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   {
+                    ImageWidgetClass "{6F82D0A0000001FE}" {
+                     Name "ImgActionListBg"
+                     Slot OverlayWidgetSlot "{6F82D0A0000001FF}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     "Ignore Cursor" 1
+                     Color 0.04 0.04 0.05 0.56
+                    }
+                    VerticalLayoutWidgetClass "{6F82D0A0000001FC}" {
+                     Name "ActionList"
+                     Slot LayoutSlot "{6F82D0A0000001FD}" {
+                      SizeMode Fill
+                      FillWeight 1
+                      HorizontalAlign 3
+                      VerticalAlign 0
+                      Padding 8 8 8 8
+                     }
+                     {
+                      ButtonWidgetClass "{6F82D0A0000001A8}" {
+                       Name "BtnAction1"
+                       Slot LayoutSlot "{6F82D0A0000001A9}" {
+                        HorizontalAlign 3
+                        Padding 0 3 0 3
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass "{6F82D0A0000001A6}" {
+                         Name "BtnAction1_Overlay"
+                         Slot ButtonWidgetSlot "{6F82D0A0000001A7}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass "{6F82D0A0000001A4}" {
+                           Name "BtnAction1_FocusBorder"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001A5}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           "Ignore Cursor" 1
+                           Color 0.78 0.55 0.14 1
+                           Opacity 0
+                          }
+                          ImageWidgetClass "{6F82D0A00000019E}" {
+                           Name "BtnAction1_Bg"
+                           Slot OverlayWidgetSlot "{6F82D0A00000019F}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           "Ignore Cursor" 1
+                           Color 0.118 0.133 0.161 0.9
+                          }
+                          ImageWidgetClass "{6F82D0A0000001A0}" {
+                           Name "BtnAction1_Focus"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001A1}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           "Ignore Cursor" 1
+                           Color 0.85 0.85 0.87 0.96
+                           Opacity 0
+                          }
+                          TextWidgetClass "{6F82D0A0000001A2}" {
+                           Name "TxtAction1"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001A3}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 10 8 10 8
+                           }
+                           Color 0.96 0.97 0.98 1
+                           Text "Action 1"
+                           "Font Size" 16
+                           "Horizontal Alignment" CENTER
+                           "Vertical Alignment" CENTER
+                           "Ignore Cursor" 1
+                          }
+                         }
+                        }
+                       }
+                      }
+                      ButtonWidgetClass "{6F82D0A0000001B4}" {
+                       Name "BtnAction2"
+                       Slot LayoutSlot "{6F82D0A0000001B5}" {
+                        HorizontalAlign 3
+                        Padding 0 3 0 3
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass "{6F82D0A0000001B2}" {
+                         Name "BtnAction2_Overlay"
+                         Slot ButtonWidgetSlot "{6F82D0A0000001B3}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass "{6F82D0A0000001B0}" {
+                           Name "BtnAction2_FocusBorder"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001B1}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           "Ignore Cursor" 1
+                           Color 0.78 0.55 0.14 1
+                           Opacity 0
+                          }
+                          ImageWidgetClass "{6F82D0A0000001AA}" {
+                           Name "BtnAction2_Bg"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001AB}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           "Ignore Cursor" 1
+                           Color 0.118 0.133 0.161 0.9
+                          }
+                          ImageWidgetClass "{6F82D0A0000001AC}" {
+                           Name "BtnAction2_Focus"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001AD}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           "Ignore Cursor" 1
+                           Color 0.85 0.85 0.87 0.96
+                           Opacity 0
+                          }
+                          TextWidgetClass "{6F82D0A0000001AE}" {
+                           Name "TxtAction2"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001AF}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 10 8 10 8
+                           }
+                           Color 0.96 0.97 0.98 1
+                           Text "Action 2"
+                           "Font Size" 16
+                           "Horizontal Alignment" CENTER
+                           "Vertical Alignment" CENTER
+                           "Ignore Cursor" 1
+                          }
+                         }
+                        }
+                       }
+                      }
+                      ButtonWidgetClass "{6F82D0A0000001C0}" {
+                       Name "BtnAction3"
+                       Slot LayoutSlot "{6F82D0A0000001C1}" {
+                        HorizontalAlign 3
+                        Padding 0 3 0 3
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass "{6F82D0A0000001BE}" {
+                         Name "BtnAction3_Overlay"
+                         Slot ButtonWidgetSlot "{6F82D0A0000001BF}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass "{6F82D0A0000001BC}" {
+                           Name "BtnAction3_FocusBorder"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001BD}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           "Ignore Cursor" 1
+                           Color 0.78 0.55 0.14 1
+                           Opacity 0
+                          }
+                          ImageWidgetClass "{6F82D0A0000001B6}" {
+                           Name "BtnAction3_Bg"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001B7}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           "Ignore Cursor" 1
+                           Color 0.118 0.133 0.161 0.9
+                          }
+                          ImageWidgetClass "{6F82D0A0000001B8}" {
+                           Name "BtnAction3_Focus"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001B9}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           "Ignore Cursor" 1
+                           Color 0.85 0.85 0.87 0.96
+                           Opacity 0
+                          }
+                          TextWidgetClass "{6F82D0A0000001BA}" {
+                           Name "TxtAction3"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001BB}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 10 8 10 8
+                           }
+                           Color 0.96 0.97 0.98 1
+                           Text "Action 3"
+                           "Font Size" 16
+                           "Horizontal Alignment" CENTER
+                           "Vertical Alignment" CENTER
+                           "Ignore Cursor" 1
+                          }
+                         }
+                        }
+                       }
+                      }
+                      ButtonWidgetClass "{6F82D0A0000001CC}" {
+                       Name "BtnAction4"
+                       Slot LayoutSlot "{6F82D0A0000001CD}" {
+                        HorizontalAlign 3
+                        Padding 0 3 0 3
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass "{6F82D0A0000001CA}" {
+                         Name "BtnAction4_Overlay"
+                         Slot ButtonWidgetSlot "{6F82D0A0000001CB}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass "{6F82D0A0000001C8}" {
+                           Name "BtnAction4_FocusBorder"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001C9}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           "Ignore Cursor" 1
+                           Color 0.78 0.55 0.14 1
+                           Opacity 0
+                          }
+                          ImageWidgetClass "{6F82D0A0000001C2}" {
+                           Name "BtnAction4_Bg"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001C3}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           "Ignore Cursor" 1
+                           Color 0.118 0.133 0.161 0.9
+                          }
+                          ImageWidgetClass "{6F82D0A0000001C4}" {
+                           Name "BtnAction4_Focus"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001C5}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           "Ignore Cursor" 1
+                           Color 0.85 0.85 0.87 0.96
+                           Opacity 0
+                          }
+                          TextWidgetClass "{6F82D0A0000001C6}" {
+                           Name "TxtAction4"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001C7}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 10 8 10 8
+                           }
+                           Color 0.96 0.97 0.98 1
+                           Text "Action 4"
+                           "Font Size" 16
+                           "Horizontal Alignment" CENTER
+                           "Vertical Alignment" CENTER
+                           "Ignore Cursor" 1
+                          }
+                         }
+                        }
+                       }
+                      }
+                      ButtonWidgetClass "{6F82D0A0000001D8}" {
+                       Name "BtnAction5"
+                       Slot LayoutSlot "{6F82D0A0000001D9}" {
+                        HorizontalAlign 3
+                        Padding 0 3 0 3
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass "{6F82D0A0000001D6}" {
+                         Name "BtnAction5_Overlay"
+                         Slot ButtonWidgetSlot "{6F82D0A0000001D7}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass "{6F82D0A0000001D4}" {
+                           Name "BtnAction5_FocusBorder"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001D5}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           "Ignore Cursor" 1
+                           Color 0.78 0.55 0.14 1
+                           Opacity 0
+                          }
+                          ImageWidgetClass "{6F82D0A0000001CE}" {
+                           Name "BtnAction5_Bg"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001CF}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           "Ignore Cursor" 1
+                           Color 0.118 0.133 0.161 0.9
+                          }
+                          ImageWidgetClass "{6F82D0A0000001D0}" {
+                           Name "BtnAction5_Focus"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001D1}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           "Ignore Cursor" 1
+                           Color 0.85 0.85 0.87 0.96
+                           Opacity 0
+                          }
+                          TextWidgetClass "{6F82D0A0000001D2}" {
+                           Name "TxtAction5"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001D3}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 10 8 10 8
+                           }
+                           Color 0.96 0.97 0.98 1
+                           Text "Action 5"
+                           "Font Size" 16
+                           "Horizontal Alignment" CENTER
+                           "Vertical Alignment" CENTER
+                           "Ignore Cursor" 1
+                          }
+                         }
+                        }
+                       }
+                      }
+                      ButtonWidgetClass "{6F82D0A0000001E4}" {
+                       Name "BtnAction6"
+                       Slot LayoutSlot "{6F82D0A0000001E5}" {
+                        HorizontalAlign 3
+                        Padding 0 3 0 3
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass "{6F82D0A0000001E2}" {
+                         Name "BtnAction6_Overlay"
+                         Slot ButtonWidgetSlot "{6F82D0A0000001E3}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass "{6F82D0A0000001E0}" {
+                           Name "BtnAction6_FocusBorder"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001E1}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           "Ignore Cursor" 1
+                           Color 0.78 0.55 0.14 1
+                           Opacity 0
+                          }
+                          ImageWidgetClass "{6F82D0A0000001DA}" {
+                           Name "BtnAction6_Bg"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001DB}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           "Ignore Cursor" 1
+                           Color 0.118 0.133 0.161 0.9
+                          }
+                          ImageWidgetClass "{6F82D0A0000001DC}" {
+                           Name "BtnAction6_Focus"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001DD}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           "Ignore Cursor" 1
+                           Color 0.85 0.85 0.87 0.96
+                           Opacity 0
+                          }
+                          TextWidgetClass "{6F82D0A0000001DE}" {
+                           Name "TxtAction6"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001DF}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 10 8 10 8
+                           }
+                           Color 0.96 0.97 0.98 1
+                           Text "Action 6"
+                           "Font Size" 16
+                           "Horizontal Alignment" CENTER
+                           "Vertical Alignment" CENTER
+                           "Ignore Cursor" 1
+                          }
+                         }
+                        }
+                       }
+                      }
+                      ButtonWidgetClass "{6F82D0A0000001F0}" {
+                       Name "BtnAction7"
+                       Slot LayoutSlot "{6F82D0A0000001F1}" {
+                        HorizontalAlign 3
+                        Padding 0 3 0 3
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass "{6F82D0A0000001EE}" {
+                         Name "BtnAction7_Overlay"
+                         Slot ButtonWidgetSlot "{6F82D0A0000001EF}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass "{6F82D0A0000001EC}" {
+                           Name "BtnAction7_FocusBorder"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001ED}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           "Ignore Cursor" 1
+                           Color 0.78 0.55 0.14 1
+                           Opacity 0
+                          }
+                          ImageWidgetClass "{6F82D0A0000001E6}" {
+                           Name "BtnAction7_Bg"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001E7}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           "Ignore Cursor" 1
+                           Color 0.118 0.133 0.161 0.9
+                          }
+                          ImageWidgetClass "{6F82D0A0000001E8}" {
+                           Name "BtnAction7_Focus"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001E9}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           "Ignore Cursor" 1
+                           Color 0.85 0.85 0.87 0.96
+                           Opacity 0
+                          }
+                          TextWidgetClass "{6F82D0A0000001EA}" {
+                           Name "TxtAction7"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001EB}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 10 8 10 8
+                           }
+                           Color 0.96 0.97 0.98 1
+                           Text "Action 7"
+                           "Font Size" 16
+                           "Horizontal Alignment" CENTER
+                           "Vertical Alignment" CENTER
+                           "Ignore Cursor" 1
+                          }
+                         }
+                        }
+                       }
+                      }
+                      OverlayWidgetClass "{6F82D0A0000001FA}" {
+                       Name "InventoryCountBox"
+                       Slot LayoutSlot "{6F82D0A0000001FB}" {
+                        HorizontalAlign 3
+                        Padding 0 6 0 0
+                       }
+                       {
+                        ImageWidgetClass "{6F82D0A0000001F2}" {
+                         Name "ImgInventoryCountBorder"
+                         Slot OverlayWidgetSlot "{6F82D0A0000001F3}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         "Ignore Cursor" 1
+                         Color 0.70 0.72 0.76 0.7
+                        }
+                        OverlayWidgetClass "{6F82D0A0000001F8}" {
+                         Name "InventoryCountInner"
+                         Slot OverlayWidgetSlot "{6F82D0A0000001F9}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 1 1 1 1
+                         }
+                         {
+                          ImageWidgetClass "{6F82D0A0000001F4}" {
+                           Name "ImgInventoryCountBg"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001F5}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           "Ignore Cursor" 1
+                           Color 0.03 0.03 0.04 0.92
+                          }
+                          TextWidgetClass "{6F82D0A0000001F6}" {
+                           Name "TxtInventoryCount"
+                           Slot OverlayWidgetSlot "{6F82D0A0000001F7}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 8 6 8 6
+                           }
+                           Color 0.90 0.91 0.93 1
+                           Text "Select a treatment to see your inventory"
+                           "Font Size" 14
+                           "Horizontal Alignment" CENTER
+                           "Vertical Alignment" CENTER
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+                VerticalLayoutWidgetClass "{6F82D0A000000168}" {
+                 Name "CenterPanel_Silhouette"
+                 Slot LayoutSlot "{6F82D0A000000169}" {
+                  SizeMode Fill
+                  FillWeight 0.36
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                  Padding 8 8 8 8
+                 }
+                 {
+                  OverlayWidgetClass "{6F82D0A00000015E}" {
+                   Name "SilhouetteStage"
+                   Slot LayoutSlot "{6F82D0A00000015F}" {
+                    SizeMode Fill
+                    FillWeight 1
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   {
+                    SizeLayoutWidgetClass "{6F82D0A000000461}" {
+                     Name "SilhouetteCanvasSize"
+                     Slot OverlayWidgetSlot "{6F82D0A000000462}" {
+                      HorizontalAlign 1
+                      VerticalAlign 1
+                     }
+                     AllowWidthOverride 1
+                     WidthOverride 262
+                     AllowHeightOverride 1
+                     HeightOverride 400
+                     {
+                      FrameWidgetClass "{6F82D0A00000015C}" {
+                       Name "SilhouetteCanvas"
+                       Slot AlignableSlot "{6F82D0A00000015D}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass "{6F82D0A000000100}" {
+                         Name "IndHead"
+                         Slot FrameWidgetSlot "{6F82D0A000000101}" {
+                          Anchor 0 0 0 0
+                          PositionX 105.9
+                          OffsetLeft 105.9
+                          PositionY 4
+                          OffsetTop 4
+                          SizeX 46.2
+                          OffsetRight -152.1
+                          SizeY 61.3
+                          OffsetBottom -65.3
+                          Alignment 0 0
+                         }
+                         "Ignore Cursor" 1
+                         Texture "{6F82D0A000000001}UI/Textures/MED82_BodySilhouette.imageset"
+                         Image "Body_Head"
+                         Color 0.93 0.93 0.95 1
+                        }
+                        ImageWidgetClass "{6F82D0A00000010A}" {
+                         Name "IndChest"
+                         Slot FrameWidgetSlot "{6F82D0A00000010B}" {
+                          Anchor 0 0 0 0
+                          PositionX 91.3
+                          OffsetLeft 91.3
+                          PositionY 64.4
+                          OffsetTop 64.4
+                          SizeX 75.4
+                          OffsetRight -166.7
+                          SizeY 136.3
+                          OffsetBottom -200.7
+                          Alignment 0 0
+                         }
+                         "Ignore Cursor" 1
+                         Texture "{6F82D0A000000001}UI/Textures/MED82_BodySilhouette.imageset"
+                         Image "Body_Torso"
+                         Color 0.93 0.93 0.95 1
+                        }
+                        ImageWidgetClass "{6F82D0A000000114}" {
+                         Name "IndRightArm"
+                         Slot FrameWidgetSlot "{6F82D0A000000115}" {
+                          Anchor 0 0 0 0
+                          PositionX 54.5
+                          OffsetLeft 54.5
+                          PositionY 66.1
+                          OffsetTop 66.1
+                          SizeX 42.2
+                          OffsetRight -96.7
+                          SizeY 162.3
+                          OffsetBottom -228.4
+                          Alignment 0 0
+                         }
+                         "Ignore Cursor" 1
+                         Texture "{6F82D0A000000001}UI/Textures/MED82_BodySilhouette.imageset"
+                         Image "Body_RightArm"
+                         Color 0.93 0.93 0.95 1
+                        }
+                        ImageWidgetClass "{6F82D0A00000011E}" {
+                         Name "IndLeftArm"
+                         Slot FrameWidgetSlot "{6F82D0A00000011F}" {
+                          Anchor 0 0 0 0
+                          PositionX 161.3
+                          OffsetLeft 161.3
+                          PositionY 66.1
+                          OffsetTop 66.1
+                          SizeX 46.2
+                          OffsetRight -207.5
+                          SizeY 162.3
+                          OffsetBottom -228.4
+                          Alignment 0 0
+                         }
+                         "Ignore Cursor" 1
+                         Texture "{6F82D0A000000001}UI/Textures/MED82_BodySilhouette.imageset"
+                         Image "Body_LeftArm"
+                         Color 0.93 0.93 0.95 1
+                        }
+                        ImageWidgetClass "{6F82D0A000000128}" {
+                         Name "IndRightLeg"
+                         Slot FrameWidgetSlot "{6F82D0A000000129}" {
+                          Anchor 0 0 0 0
+                          PositionX 78.9
+                          OffsetLeft 78.9
+                          PositionY 200.6
+                          OffsetTop 200.6
+                          SizeX 50.1
+                          OffsetRight -129
+                          SizeY 195.4
+                          OffsetBottom -396
+                          Alignment 0 0
+                         }
+                         "Ignore Cursor" 1
+                         Texture "{6F82D0A000000001}UI/Textures/MED82_BodySilhouette.imageset"
+                         Image "Body_RightLeg"
+                         Color 0.93 0.93 0.95 1
+                        }
+                        ImageWidgetClass "{6F82D0A000000132}" {
+                         Name "IndLeftLeg"
+                         Slot FrameWidgetSlot "{6F82D0A000000133}" {
+                          Anchor 0 0 0 0
+                          PositionX 129
+                          OffsetLeft 129
+                          PositionY 200.6
+                          OffsetTop 200.6
+                          SizeX 50.1
+                          OffsetRight -179.1
+                          SizeY 195.4
+                          OffsetBottom -396
+                          Alignment 0 0
+                         }
+                         "Ignore Cursor" 1
+                         Texture "{6F82D0A000000001}UI/Textures/MED82_BodySilhouette.imageset"
+                         Image "Body_LeftLeg"
+                         Color 0.93 0.93 0.95 1
+                        }
+                        ButtonWidgetClass "{6F82D0A000000108}" {
+                         Name "BtnPartHead"
+                         Slot FrameWidgetSlot "{6F82D0A000000109}" {
+                          Anchor 0 0 0 0
+                          PositionX 105.9
+                          OffsetLeft 105.9
+                          PositionY 4
+                          OffsetTop 4
+                          SizeX 46.2
+                          OffsetRight -152.1
+                          SizeY 60.4
+                          OffsetBottom -64.4
+                          Alignment 0 0
+                         }
+                         style blank
+                         {
+                          OverlayWidgetClass "{6F82D0A000000106}" {
+                           Name "BtnPartHead_Overlay"
+                           Slot ButtonWidgetSlot "{6F82D0A000000107}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           {
+                            TextWidgetClass "{6F82D0A000000102}" {
+                             Name "BtnPartHead_Label"
+                             Slot OverlayWidgetSlot "{6F82D0A000000103}" {
+                              HorizontalAlign 3
+                              VerticalAlign 3
+                             }
+                             "Ignore Cursor" 1
+                             Opacity 0
+                             Color 0.97 0.98 1 1
+                             Text "Head"
+                             "Font Size" 12
+                            }
+                            ImageWidgetClass "{6F82D0A000000104}" {
+                             Name "BtnPartHead_Focus"
+                             Slot OverlayWidgetSlot "{6F82D0A000000105}" {
+                              HorizontalAlign 3
+                              VerticalAlign 3
+                             }
+                             "Ignore Cursor" 1
+                             Color 1 0.84 0.30 0.08
+                             Opacity 0
+                            }
+                            OverlayWidgetClass "{6F82D0A000000400}" {
+                             Name "BtnPartHead_FocusBorder"
+                             Slot OverlayWidgetSlot "{6F82D0A000000401}" {
+                              HorizontalAlign 3
+                              VerticalAlign 3
+                             }
+                             "Ignore Cursor" 1
+                             Opacity 0
+                             {
+                              ImageWidgetClass "{6F82D0A000000402}" {
+                               Name "BtnPartHead_FocusBorder_Top"
+                               Slot OverlayWidgetSlot "{6F82D0A000000403}" {
+                                HorizontalAlign 3
+                                VerticalAlign 0
+                               }
+                               "Ignore Cursor" 1
+                               Color 1 0.84 0.25 1
+                               Size 1 2
+                              }
+                              ImageWidgetClass "{6F82D0A000000404}" {
+                               Name "BtnPartHead_FocusBorder_Bottom"
+                               Slot OverlayWidgetSlot "{6F82D0A000000405}" {
+                                HorizontalAlign 3
+                                VerticalAlign 2
+                               }
+                               "Ignore Cursor" 1
+                               Color 1 0.84 0.25 1
+                               Size 1 2
+                              }
+                              ImageWidgetClass "{6F82D0A000000406}" {
+                               Name "BtnPartHead_FocusBorder_Left"
+                               Slot OverlayWidgetSlot "{6F82D0A000000407}" {
+                                HorizontalAlign 0
+                                VerticalAlign 3
+                               }
+                               "Ignore Cursor" 1
+                               Color 1 0.84 0.25 1
+                               Size 2 1
+                              }
+                              ImageWidgetClass "{6F82D0A000000408}" {
+                               Name "BtnPartHead_FocusBorder_Right"
+                               Slot OverlayWidgetSlot "{6F82D0A000000409}" {
+                                HorizontalAlign 2
+                                VerticalAlign 3
+                               }
+                               "Ignore Cursor" 1
+                               Color 1 0.84 0.25 1
+                               Size 2 1
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                        ButtonWidgetClass "{6F82D0A000000112}" {
+                         Name "BtnPartChest"
+                         Slot FrameWidgetSlot "{6F82D0A000000113}" {
+                          Anchor 0 0 0 0
+                          PositionX 92
+                          OffsetLeft 92
+                          PositionY 64.4
+                          OffsetTop 64.4
+                          SizeX 74
+                          OffsetRight -166
+                          SizeY 136.2
+                          OffsetBottom -200.6
+                          Alignment 0 0
+                         }
+                         style blank
+                         {
+                          OverlayWidgetClass "{6F82D0A000000110}" {
+                           Name "BtnPartChest_Overlay"
+                           Slot ButtonWidgetSlot "{6F82D0A000000111}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           {
+                            TextWidgetClass "{6F82D0A00000010C}" {
+                             Name "BtnPartChest_Label"
+                             Slot OverlayWidgetSlot "{6F82D0A00000010D}" {
+                              HorizontalAlign 3
+                              VerticalAlign 3
+                             }
+                             "Ignore Cursor" 1
+                             Opacity 0
+                             Color 0.97 0.98 1 1
+                             Text "Chest"
+                             "Font Size" 12
+                            }
+                            ImageWidgetClass "{6F82D0A00000010E}" {
+                             Name "BtnPartChest_Focus"
+                             Slot OverlayWidgetSlot "{6F82D0A00000010F}" {
+                              HorizontalAlign 3
+                              VerticalAlign 3
+                             }
+                             "Ignore Cursor" 1
+                             Color 1 0.84 0.30 0.08
+                             Opacity 0
+                            }
+                            OverlayWidgetClass "{6F82D0A000000410}" {
+                             Name "BtnPartChest_FocusBorder"
+                             Slot OverlayWidgetSlot "{6F82D0A000000411}" {
+                              HorizontalAlign 3
+                              VerticalAlign 3
+                             }
+                             "Ignore Cursor" 1
+                             Opacity 0
+                             {
+                              ImageWidgetClass "{6F82D0A000000412}" {
+                               Name "BtnPartChest_FocusBorder_Top"
+                               Slot OverlayWidgetSlot "{6F82D0A000000413}" {
+                                HorizontalAlign 3
+                                VerticalAlign 0
+                               }
+                               "Ignore Cursor" 1
+                               Color 1 0.84 0.25 1
+                               Size 1 2
+                              }
+                              ImageWidgetClass "{6F82D0A000000414}" {
+                               Name "BtnPartChest_FocusBorder_Bottom"
+                               Slot OverlayWidgetSlot "{6F82D0A000000415}" {
+                                HorizontalAlign 3
+                                VerticalAlign 2
+                               }
+                               "Ignore Cursor" 1
+                               Color 1 0.84 0.25 1
+                               Size 1 2
+                              }
+                              ImageWidgetClass "{6F82D0A000000416}" {
+                               Name "BtnPartChest_FocusBorder_Left"
+                               Slot OverlayWidgetSlot "{6F82D0A000000417}" {
+                                HorizontalAlign 0
+                                VerticalAlign 3
+                               }
+                               "Ignore Cursor" 1
+                               Color 1 0.84 0.25 1
+                               Size 2 1
+                              }
+                              ImageWidgetClass "{6F82D0A000000418}" {
+                               Name "BtnPartChest_FocusBorder_Right"
+                               Slot OverlayWidgetSlot "{6F82D0A000000419}" {
+                                HorizontalAlign 2
+                                VerticalAlign 3
+                               }
+                               "Ignore Cursor" 1
+                               Color 1 0.84 0.25 1
+                               Size 2 1
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                        ButtonWidgetClass "{6F82D0A00000011C}" {
+                         Name "BtnPartRightArm"
+                         Slot FrameWidgetSlot "{6F82D0A00000011D}" {
+                          Anchor 0 0 0 0
+                          PositionX 54.5
+                          OffsetLeft 54.5
+                          PositionY 66.1
+                          OffsetTop 66.1
+                          SizeX 37.5
+                          OffsetRight -92
+                          SizeY 134.5
+                          OffsetBottom -200.6
+                          Alignment 0 0
+                         }
+                         style blank
+                         {
+                          OverlayWidgetClass "{6F82D0A00000011A}" {
+                           Name "BtnPartRightArm_Overlay"
+                           Slot ButtonWidgetSlot "{6F82D0A00000011B}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           {
+                            TextWidgetClass "{6F82D0A000000116}" {
+                             Name "BtnPartRightArm_Label"
+                             Slot OverlayWidgetSlot "{6F82D0A000000117}" {
+                              HorizontalAlign 3
+                              VerticalAlign 3
+                             }
+                             "Ignore Cursor" 1
+                             Opacity 0
+                             Color 0.97 0.98 1 1
+                             Text "RightArm"
+                             "Font Size" 12
+                            }
+                            ImageWidgetClass "{6F82D0A000000118}" {
+                             Name "BtnPartRightArm_Focus"
+                             Slot OverlayWidgetSlot "{6F82D0A000000119}" {
+                              HorizontalAlign 3
+                              VerticalAlign 3
+                             }
+                             "Ignore Cursor" 1
+                             Color 1 0.84 0.30 0.08
+                             Opacity 0
+                            }
+                            OverlayWidgetClass "{6F82D0A000000420}" {
+                             Name "BtnPartRightArm_FocusBorder"
+                             Slot OverlayWidgetSlot "{6F82D0A000000421}" {
+                              HorizontalAlign 3
+                              VerticalAlign 3
+                             }
+                             "Ignore Cursor" 1
+                             Opacity 0
+                             {
+                              ImageWidgetClass "{6F82D0A000000422}" {
+                               Name "BtnPartRightArm_FocusBorder_Top"
+                               Slot OverlayWidgetSlot "{6F82D0A000000423}" {
+                                HorizontalAlign 3
+                                VerticalAlign 0
+                               }
+                               "Ignore Cursor" 1
+                               Color 1 0.84 0.25 1
+                               Size 1 2
+                              }
+                              ImageWidgetClass "{6F82D0A000000424}" {
+                               Name "BtnPartRightArm_FocusBorder_Bottom"
+                               Slot OverlayWidgetSlot "{6F82D0A000000425}" {
+                                HorizontalAlign 3
+                                VerticalAlign 2
+                               }
+                               "Ignore Cursor" 1
+                               Color 1 0.84 0.25 1
+                               Size 1 2
+                              }
+                              ImageWidgetClass "{6F82D0A000000426}" {
+                               Name "BtnPartRightArm_FocusBorder_Left"
+                               Slot OverlayWidgetSlot "{6F82D0A000000427}" {
+                                HorizontalAlign 0
+                                VerticalAlign 3
+                               }
+                               "Ignore Cursor" 1
+                               Color 1 0.84 0.25 1
+                               Size 2 1
+                              }
+                              ImageWidgetClass "{6F82D0A000000428}" {
+                               Name "BtnPartRightArm_FocusBorder_Right"
+                               Slot OverlayWidgetSlot "{6F82D0A000000429}" {
+                                HorizontalAlign 2
+                                VerticalAlign 3
+                               }
+                               "Ignore Cursor" 1
+                               Color 1 0.84 0.25 1
+                               Size 2 1
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                        ButtonWidgetClass "{6F82D0A000000126}" {
+                         Name "BtnPartLeftArm"
+                         Slot FrameWidgetSlot "{6F82D0A000000127}" {
+                          Anchor 0 0 0 0
+                          PositionX 166
+                          OffsetLeft 166
+                          PositionY 66.1
+                          OffsetTop 66.1
+                          SizeX 41.5
+                          OffsetRight -207.5
+                          SizeY 134.5
+                          OffsetBottom -200.6
+                          Alignment 0 0
+                         }
+                         style blank
+                         {
+                          OverlayWidgetClass "{6F82D0A000000124}" {
+                           Name "BtnPartLeftArm_Overlay"
+                           Slot ButtonWidgetSlot "{6F82D0A000000125}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           {
+                            TextWidgetClass "{6F82D0A000000120}" {
+                             Name "BtnPartLeftArm_Label"
+                             Slot OverlayWidgetSlot "{6F82D0A000000121}" {
+                              HorizontalAlign 3
+                              VerticalAlign 3
+                             }
+                             "Ignore Cursor" 1
+                             Opacity 0
+                             Color 0.97 0.98 1 1
+                             Text "LeftArm"
+                             "Font Size" 12
+                            }
+                            ImageWidgetClass "{6F82D0A000000122}" {
+                             Name "BtnPartLeftArm_Focus"
+                             Slot OverlayWidgetSlot "{6F82D0A000000123}" {
+                              HorizontalAlign 3
+                              VerticalAlign 3
+                             }
+                             "Ignore Cursor" 1
+                             Color 1 0.84 0.30 0.08
+                             Opacity 0
+                            }
+                            OverlayWidgetClass "{6F82D0A000000430}" {
+                             Name "BtnPartLeftArm_FocusBorder"
+                             Slot OverlayWidgetSlot "{6F82D0A000000431}" {
+                              HorizontalAlign 3
+                              VerticalAlign 3
+                             }
+                             "Ignore Cursor" 1
+                             Opacity 0
+                             {
+                              ImageWidgetClass "{6F82D0A000000432}" {
+                               Name "BtnPartLeftArm_FocusBorder_Top"
+                               Slot OverlayWidgetSlot "{6F82D0A000000433}" {
+                                HorizontalAlign 3
+                                VerticalAlign 0
+                               }
+                               "Ignore Cursor" 1
+                               Color 1 0.84 0.25 1
+                               Size 1 2
+                              }
+                              ImageWidgetClass "{6F82D0A000000434}" {
+                               Name "BtnPartLeftArm_FocusBorder_Bottom"
+                               Slot OverlayWidgetSlot "{6F82D0A000000435}" {
+                                HorizontalAlign 3
+                                VerticalAlign 2
+                               }
+                               "Ignore Cursor" 1
+                               Color 1 0.84 0.25 1
+                               Size 1 2
+                              }
+                              ImageWidgetClass "{6F82D0A000000436}" {
+                               Name "BtnPartLeftArm_FocusBorder_Left"
+                               Slot OverlayWidgetSlot "{6F82D0A000000437}" {
+                                HorizontalAlign 0
+                                VerticalAlign 3
+                               }
+                               "Ignore Cursor" 1
+                               Color 1 0.84 0.25 1
+                               Size 2 1
+                              }
+                              ImageWidgetClass "{6F82D0A000000438}" {
+                               Name "BtnPartLeftArm_FocusBorder_Right"
+                               Slot OverlayWidgetSlot "{6F82D0A000000439}" {
+                                HorizontalAlign 2
+                                VerticalAlign 3
+                               }
+                               "Ignore Cursor" 1
+                               Color 1 0.84 0.25 1
+                               Size 2 1
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                        ButtonWidgetClass "{6F82D0A000000130}" {
+                         Name "BtnPartRightLeg"
+                         Slot FrameWidgetSlot "{6F82D0A000000131}" {
+                          Anchor 0 0 0 0
+                          PositionX 78.9
+                          OffsetLeft 78.9
+                          PositionY 200.6
+                          OffsetTop 200.6
+                          SizeX 50.1
+                          OffsetRight -129
+                          SizeY 195.4
+                          OffsetBottom -396
+                          Alignment 0 0
+                         }
+                         style blank
+                         {
+                          OverlayWidgetClass "{6F82D0A00000012E}" {
+                           Name "BtnPartRightLeg_Overlay"
+                           Slot ButtonWidgetSlot "{6F82D0A00000012F}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           {
+                            TextWidgetClass "{6F82D0A00000012A}" {
+                             Name "BtnPartRightLeg_Label"
+                             Slot OverlayWidgetSlot "{6F82D0A00000012B}" {
+                              HorizontalAlign 3
+                              VerticalAlign 3
+                             }
+                             "Ignore Cursor" 1
+                             Opacity 0
+                             Color 0.97 0.98 1 1
+                             Text "RightLeg"
+                             "Font Size" 12
+                            }
+                            ImageWidgetClass "{6F82D0A00000012C}" {
+                             Name "BtnPartRightLeg_Focus"
+                             Slot OverlayWidgetSlot "{6F82D0A00000012D}" {
+                              HorizontalAlign 3
+                              VerticalAlign 3
+                             }
+                             "Ignore Cursor" 1
+                             Color 1 0.84 0.30 0.08
+                             Opacity 0
+                            }
+                            OverlayWidgetClass "{6F82D0A000000440}" {
+                             Name "BtnPartRightLeg_FocusBorder"
+                             Slot OverlayWidgetSlot "{6F82D0A000000441}" {
+                              HorizontalAlign 3
+                              VerticalAlign 3
+                             }
+                             "Ignore Cursor" 1
+                             Opacity 0
+                             {
+                              ImageWidgetClass "{6F82D0A000000442}" {
+                               Name "BtnPartRightLeg_FocusBorder_Top"
+                               Slot OverlayWidgetSlot "{6F82D0A000000443}" {
+                                HorizontalAlign 3
+                                VerticalAlign 0
+                               }
+                               "Ignore Cursor" 1
+                               Color 1 0.84 0.25 1
+                               Size 1 2
+                              }
+                              ImageWidgetClass "{6F82D0A000000444}" {
+                               Name "BtnPartRightLeg_FocusBorder_Bottom"
+                               Slot OverlayWidgetSlot "{6F82D0A000000445}" {
+                                HorizontalAlign 3
+                                VerticalAlign 2
+                               }
+                               "Ignore Cursor" 1
+                               Color 1 0.84 0.25 1
+                               Size 1 2
+                              }
+                              ImageWidgetClass "{6F82D0A000000446}" {
+                               Name "BtnPartRightLeg_FocusBorder_Left"
+                               Slot OverlayWidgetSlot "{6F82D0A000000447}" {
+                                HorizontalAlign 0
+                                VerticalAlign 3
+                               }
+                               "Ignore Cursor" 1
+                               Color 1 0.84 0.25 1
+                               Size 2 1
+                              }
+                              ImageWidgetClass "{6F82D0A000000448}" {
+                               Name "BtnPartRightLeg_FocusBorder_Right"
+                               Slot OverlayWidgetSlot "{6F82D0A000000449}" {
+                                HorizontalAlign 2
+                                VerticalAlign 3
+                               }
+                               "Ignore Cursor" 1
+                               Color 1 0.84 0.25 1
+                               Size 2 1
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                        ButtonWidgetClass "{6F82D0A00000013A}" {
+                         Name "BtnPartLeftLeg"
+                         Slot FrameWidgetSlot "{6F82D0A00000013B}" {
+                          Anchor 0 0 0 0
+                          PositionX 129
+                          OffsetLeft 129
+                          PositionY 200.6
+                          OffsetTop 200.6
+                          SizeX 50.1
+                          OffsetRight -179.1
+                          SizeY 195.4
+                          OffsetBottom -396
+                          Alignment 0 0
+                         }
+                         style blank
+                         {
+                          OverlayWidgetClass "{6F82D0A000000138}" {
+                           Name "BtnPartLeftLeg_Overlay"
+                           Slot ButtonWidgetSlot "{6F82D0A000000139}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           {
+                            TextWidgetClass "{6F82D0A000000134}" {
+                             Name "BtnPartLeftLeg_Label"
+                             Slot OverlayWidgetSlot "{6F82D0A000000135}" {
+                              HorizontalAlign 3
+                              VerticalAlign 3
+                             }
+                             "Ignore Cursor" 1
+                             Opacity 0
+                             Color 0.97 0.98 1 1
+                             Text "LeftLeg"
+                             "Font Size" 12
+                            }
+                            ImageWidgetClass "{6F82D0A000000136}" {
+                             Name "BtnPartLeftLeg_Focus"
+                             Slot OverlayWidgetSlot "{6F82D0A000000137}" {
+                              HorizontalAlign 3
+                              VerticalAlign 3
+                             }
+                             "Ignore Cursor" 1
+                             Color 1 0.84 0.30 0.08
+                             Opacity 0
+                            }
+                            OverlayWidgetClass "{6F82D0A000000450}" {
+                             Name "BtnPartLeftLeg_FocusBorder"
+                             Slot OverlayWidgetSlot "{6F82D0A000000451}" {
+                              HorizontalAlign 3
+                              VerticalAlign 3
+                             }
+                             "Ignore Cursor" 1
+                             Opacity 0
+                             {
+                              ImageWidgetClass "{6F82D0A000000452}" {
+                               Name "BtnPartLeftLeg_FocusBorder_Top"
+                               Slot OverlayWidgetSlot "{6F82D0A000000453}" {
+                                HorizontalAlign 3
+                                VerticalAlign 0
+                               }
+                               "Ignore Cursor" 1
+                               Color 1 0.84 0.25 1
+                               Size 1 2
+                              }
+                              ImageWidgetClass "{6F82D0A000000454}" {
+                               Name "BtnPartLeftLeg_FocusBorder_Bottom"
+                               Slot OverlayWidgetSlot "{6F82D0A000000455}" {
+                                HorizontalAlign 3
+                                VerticalAlign 2
+                               }
+                               "Ignore Cursor" 1
+                               Color 1 0.84 0.25 1
+                               Size 1 2
+                              }
+                              ImageWidgetClass "{6F82D0A000000456}" {
+                               Name "BtnPartLeftLeg_FocusBorder_Left"
+                               Slot OverlayWidgetSlot "{6F82D0A000000457}" {
+                                HorizontalAlign 0
+                                VerticalAlign 3
+                               }
+                               "Ignore Cursor" 1
+                               Color 1 0.84 0.25 1
+                               Size 2 1
+                              }
+                              ImageWidgetClass "{6F82D0A000000458}" {
+                               Name "BtnPartLeftLeg_FocusBorder_Right"
+                               Slot OverlayWidgetSlot "{6F82D0A000000459}" {
+                                HorizontalAlign 2
+                                VerticalAlign 3
+                               }
+                               "Ignore Cursor" 1
+                               Color 1 0.84 0.25 1
+                               Size 2 1
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                        ImageWidgetClass "{6F82D0A00000013C}" {
+                         Name "OvlTourniquetRightArm"
+                         Slot FrameWidgetSlot "{6F82D0A00000013D}" {
+                          Anchor 0 0 0 0
+                          PositionX 54.5
+                          OffsetLeft 54.5
+                          PositionY 66.1
+                          OffsetTop 66.1
+                          SizeX 42.2
+                          OffsetRight -96.7
+                          SizeY 162.3
+                          OffsetBottom -228.4
+                          Alignment 0 0
+                         }
+                         "Ignore Cursor" 1
+                         Texture "{6F82D0A000000001}UI/Textures/MED82_BodySilhouette.imageset"
+                         Image "TQ_RightArm"
+                         Color 0.118 0.204 0.847 1
+                         Opacity 0
+                        }
+                        ImageWidgetClass "{6F82D0A00000013E}" {
+                         Name "OvlTourniquetLeftArm"
+                         Slot FrameWidgetSlot "{6F82D0A00000013F}" {
+                          Anchor 0 0 0 0
+                          PositionX 161.3
+                          OffsetLeft 161.3
+                          PositionY 66.1
+                          OffsetTop 66.1
+                          SizeX 46.2
+                          OffsetRight -207.5
+                          SizeY 162.3
+                          OffsetBottom -228.4
+                          Alignment 0 0
+                         }
+                         "Ignore Cursor" 1
+                         Texture "{6F82D0A000000001}UI/Textures/MED82_BodySilhouette.imageset"
+                         Image "TQ_LeftArm"
+                         Color 0.118 0.204 0.847 1
+                         Opacity 0
+                        }
+                        ImageWidgetClass "{6F82D0A000000140}" {
+                         Name "OvlTourniquetRightLeg"
+                         Slot FrameWidgetSlot "{6F82D0A000000141}" {
+                          Anchor 0 0 0 0
+                          PositionX 78.9
+                          OffsetLeft 78.9
+                          PositionY 200.6
+                          OffsetTop 200.6
+                          SizeX 50.1
+                          OffsetRight -129
+                          SizeY 195.4
+                          OffsetBottom -396
+                          Alignment 0 0
+                         }
+                         "Ignore Cursor" 1
+                         Texture "{6F82D0A000000001}UI/Textures/MED82_BodySilhouette.imageset"
+                         Image "TQ_RightLeg"
+                         Color 0.118 0.204 0.847 1
+                         Opacity 0
+                        }
+                        ImageWidgetClass "{6F82D0A000000142}" {
+                         Name "OvlTourniquetLeftLeg"
+                         Slot FrameWidgetSlot "{6F82D0A000000143}" {
+                          Anchor 0 0 0 0
+                          PositionX 129
+                          OffsetLeft 129
+                          PositionY 200.6
+                          OffsetTop 200.6
+                          SizeX 50.1
+                          OffsetRight -179.1
+                          SizeY 195.4
+                          OffsetBottom -396
+                          Alignment 0 0
+                         }
+                         "Ignore Cursor" 1
+                         Texture "{6F82D0A000000001}UI/Textures/MED82_BodySilhouette.imageset"
+                         Image "TQ_LeftLeg"
+                         Color 0.118 0.204 0.847 1
+                         Opacity 0
+                        }
+                        ImageWidgetClass "{6F82D0A000000144}" {
+                         Name "OvlBoneRightArm"
+                         Slot FrameWidgetSlot "{6F82D0A000000145}" {
+                          Anchor 0 0 0 0
+                          PositionX 54.5
+                          OffsetLeft 54.5
+                          PositionY 66.1
+                          OffsetTop 66.1
+                          SizeX 42.2
+                          OffsetRight -96.7
+                          SizeY 162.3
+                          OffsetBottom -228.4
+                          Alignment 0 0
+                         }
+                         "Ignore Cursor" 1
+                         Texture "{6F82D0A000000001}UI/Textures/MED82_BodySilhouette.imageset"
+                         Image "Bone_RightArm"
+                         Color 0.902 0.110 0.110 1
+                         Opacity 0
+                        }
+                        ImageWidgetClass "{6F82D0A000000146}" {
+                         Name "OvlBoneLeftArm"
+                         Slot FrameWidgetSlot "{6F82D0A000000147}" {
+                          Anchor 0 0 0 0
+                          PositionX 161.3
+                          OffsetLeft 161.3
+                          PositionY 66.1
+                          OffsetTop 66.1
+                          SizeX 46.2
+                          OffsetRight -207.5
+                          SizeY 162.3
+                          OffsetBottom -228.4
+                          Alignment 0 0
+                         }
+                         "Ignore Cursor" 1
+                         Texture "{6F82D0A000000001}UI/Textures/MED82_BodySilhouette.imageset"
+                         Image "Bone_LeftArm"
+                         Color 0.902 0.110 0.110 1
+                         Opacity 0
+                        }
+                        ImageWidgetClass "{6F82D0A000000148}" {
+                         Name "OvlBoneRightLeg"
+                         Slot FrameWidgetSlot "{6F82D0A000000149}" {
+                          Anchor 0 0 0 0
+                          PositionX 78.9
+                          OffsetLeft 78.9
+                          PositionY 200.6
+                          OffsetTop 200.6
+                          SizeX 50.1
+                          OffsetRight -129
+                          SizeY 195.4
+                          OffsetBottom -396
+                          Alignment 0 0
+                         }
+                         "Ignore Cursor" 1
+                         Texture "{6F82D0A000000001}UI/Textures/MED82_BodySilhouette.imageset"
+                         Image "Bone_RightLeg"
+                         Color 0.902 0.110 0.110 1
+                         Opacity 0
+                        }
+                        ImageWidgetClass "{6F82D0A00000014A}" {
+                         Name "OvlBoneLeftLeg"
+                         Slot FrameWidgetSlot "{6F82D0A00000014B}" {
+                          Anchor 0 0 0 0
+                          PositionX 129
+                          OffsetLeft 129
+                          PositionY 200.6
+                          OffsetTop 200.6
+                          SizeX 50.1
+                          OffsetRight -179.1
+                          SizeY 195.4
+                          OffsetBottom -396
+                          Alignment 0 0
+                         }
+                         "Ignore Cursor" 1
+                         Texture "{6F82D0A000000001}UI/Textures/MED82_BodySilhouette.imageset"
+                         Image "Bone_LeftLeg"
+                         Color 0.902 0.110 0.110 1
+                         Opacity 0
+                        }
+                        ImageWidgetClass "{6F82D0A00000014C}" {
+                         Name "OvlIVRightArm"
+                         Slot FrameWidgetSlot "{6F82D0A00000014D}" {
+                          Anchor 0 0 0 0
+                          PositionX 76.1
+                          OffsetLeft 76.1
+                          PositionY 148.1
+                          OffsetTop 148.1
+                          SizeX 5.4
+                          OffsetRight -81.5
+                          SizeY 16.9
+                          OffsetBottom -165
+                          Alignment 0 0
+                         }
+                         "Ignore Cursor" 1
+                         Color 0.149 0.722 0.278 1
+                         Opacity 0
+                        }
+                        ImageWidgetClass "{6F82D0A00000014E}" {
+                         Name "OvlIVLeftArm"
+                         Slot FrameWidgetSlot "{6F82D0A00000014F}" {
+                          Anchor 0 0 0 0
+                          PositionX 176.4
+                          OffsetLeft 176.4
+                          PositionY 148.1
+                          OffsetTop 148.1
+                          SizeX 5.4
+                          OffsetRight -181.8
+                          SizeY 16.9
+                          OffsetBottom -165
+                          Alignment 0 0
+                         }
+                         "Ignore Cursor" 1
+                         Color 0.149 0.722 0.278 1
+                         Opacity 0
+                        }
+                        ImageWidgetClass "{6F82D0A000000150}" {
+                         Name "OvlIVRightLeg"
+                         Slot FrameWidgetSlot "{6F82D0A000000151}" {
+                          Anchor 0 0 0 0
+                          PositionX 106
+                          OffsetLeft 106
+                          PositionY 243.1
+                          OffsetTop 243.1
+                          SizeX 4.6
+                          OffsetRight -110.6
+                          SizeY 13.8
+                          OffsetBottom -256.9
+                          Alignment 0 0
+                         }
+                         "Ignore Cursor" 1
+                         Color 0.149 0.722 0.278 1
+                         Opacity 0
+                        }
+                        ImageWidgetClass "{6F82D0A000000152}" {
+                         Name "OvlIVLeftLeg"
+                         Slot FrameWidgetSlot "{6F82D0A000000153}" {
+                          Anchor 0 0 0 0
+                          PositionX 147.4
+                          OffsetLeft 147.4
+                          PositionY 243.1
+                          OffsetTop 243.1
+                          SizeX 4.6
+                          OffsetRight -152
+                          SizeY 13.8
+                          OffsetBottom -256.9
+                          Alignment 0 0
+                         }
+                         "Ignore Cursor" 1
+                         Color 0.149 0.722 0.278 1
+                         Opacity 0
+                        }
+                        ImageWidgetClass "{6F82D0A000000154}" {
+                         Name "OvlIOChest"
+                         Slot FrameWidgetSlot "{6F82D0A000000155}" {
+                          Anchor 0 0 0 0
+                          PositionX 124.4
+                          OffsetLeft 124.4
+                          PositionY 83.4
+                          OffsetTop 83.4
+                          SizeX 9.2
+                          OffsetRight -133.6
+                          SizeY 9.2
+                          OffsetBottom -92.6
+                          Alignment 0 0
+                         }
+                         "Ignore Cursor" 1
+                         Color 0.149 0.722 0.278 1
+                         Opacity 0
+                        }
+                        ImageWidgetClass "{6F82D0A000000156}" {
+                         Name "OvlChestMarker"
+                         Slot FrameWidgetSlot "{6F82D0A000000157}" {
+                          Anchor 0 0 0 0
+                          PositionX 107.2
+                          OffsetLeft 107.2
+                          PositionY 88.2
+                          OffsetTop 88.2
+                          SizeX 7.7
+                          OffsetRight -114.9
+                          SizeY 7.7
+                          OffsetBottom -95.9
+                          Alignment 0 0
+                         }
+                         "Ignore Cursor" 1
+                         Color 0.55 0.06 0.06 1
+                         Opacity 0
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  OverlayWidgetClass "{6F82D0A000000164}" {
+                   Name "TriageBar"
+                   Slot LayoutSlot "{6F82D0A000000165}" {
+                    HorizontalAlign 3
+                    Padding 24 6 24 0
+                   }
+                   {
+                    ImageWidgetClass "{6F82D0A000000160}" {
+                     Name "ImgVitalStateBg"
+                     Slot OverlayWidgetSlot "{6F82D0A000000161}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     "Ignore Cursor" 1
+                     Color 0.02 0.02 0.03 0.92
+                    }
+                    TextWidgetClass "{6F82D0A000000162}" {
+                     Name "TxtVitalState"
+                     Slot OverlayWidgetSlot "{6F82D0A000000163}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                      Padding 8 7 8 7
+                     }
+                     Color 1 1 1 1
+                     Text "STABLE"
+                     "Font Size" 16
+                     "Horizontal Alignment" CENTER
+                     "Vertical Alignment" CENTER
+                    }
+                   }
+                  }
+                  TextWidgetClass "{6F82D0A000000166}" {
+                   Name "TxtLegend"
+                   Slot LayoutSlot "{6F82D0A000000167}" {
+                    HorizontalAlign 3
+                    Padding 0 4 0 0
+                   }
+                   Color 0.70 0.72 0.76 1
+                   Text "RED: Bleed | AMBER: TQ/Moderate | CYAN: IV/IO"
+                   "Font Size" 12
+                   "Horizontal Alignment" CENTER
+                  }
+                 }
+                }
+                VerticalLayoutWidgetClass "{6F82D0A00000021C}" {
+                 Name "RightPanel_Overview"
+                 Slot LayoutSlot "{6F82D0A00000021D}" {
+                  SizeMode Fill
+                  FillWeight 0.32
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                  Padding 8 8 12 10
+                 }
+                 {
+                  OverlayWidgetClass "{6F82D0A00000021A}" {
+                   Name "OverviewPanel"
+                   Slot LayoutSlot "{6F82D0A00000021B}" {
+                    SizeMode Fill
+                    FillWeight 1
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   {
+                    ImageWidgetClass "{6F82D0A000000218}" {
+                     Name "ImgOverviewBg"
+                     Slot OverlayWidgetSlot "{6F82D0A000000219}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     "Ignore Cursor" 1
+                     Color 0.04 0.04 0.05 0.56
+                    }
+                    VerticalLayoutWidgetClass "{6F82D0A000000216}" {
+                     Name "OverviewList"
+                     Slot LayoutSlot "{6F82D0A000000217}" {
+                      SizeMode Fill
+                      FillWeight 1
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                      Padding 12 10 12 10
+                     }
+                     {
+                      TextWidgetClass "{6F82D0A000000204}" {
+                       Name "TxtOverviewFatal"
+                       Slot LayoutSlot "{6F82D0A000000205}" {
+                        HorizontalAlign 3
+                        Padding 0 2 0 2
+                       }
+                       Color 1 0.12 0.10 1
+                       Text ""
+                       "Font Size" 16
+                      }
+                      TextWidgetClass "{6F82D0A000000206}" {
+                       Name "TxtOverviewBleeding"
+                       Slot LayoutSlot "{6F82D0A000000207}" {
+                        HorizontalAlign 3
+                        Padding 0 2 0 2
+                       }
+                       Color 0.92 0.30 0.26 1
+                       Text "No active bleeding"
+                       "Font Size" 16
+                      }
+                      TextWidgetClass "{6F82D0A000000208}" {
+                       Name "TxtOverviewBlood"
+                       Slot LayoutSlot "{6F82D0A000000209}" {
+                        HorizontalAlign 3
+                        Padding 0 2 0 2
+                       }
+                       Color 0.95 0.72 0.22 1
+                       Text "Blood Volume: --%"
+                       "Font Size" 16
+                      }
+                      TextWidgetClass "{6F82D0A00000020A}" {
+                       Name "TxtOverviewPain"
+                       Slot LayoutSlot "{6F82D0A00000020B}" {
+                        HorizontalAlign 3
+                        Padding 0 2 0 2
+                       }
+                       Color 0.95 0.96 0.98 1
+                       Text "Pain: --"
+                       "Font Size" 16
+                      }
+                      TextWidgetClass "{6F82D0A00000020C}" {
+                       Name "ValAirwayAlerts"
+                       Slot LayoutSlot "{6F82D0A00000020D}" {
+                        HorizontalAlign 3
+                        Padding 0 2 0 2
+                       }
+                       Color 0.95 0.75 0.20 1
+                       Text "Chest Clear"
+                       "Font Size" 15
+                      }
+                      TextWidgetClass "{6F82D0A00000020E}" {
+                       Name "TxtOverviewSpacer"
+                       Slot LayoutSlot "{6F82D0A00000020F}" {
+                        HorizontalAlign 3
+                        Padding 0 2 0 2
+                       }
+                       Color 1 1 1 0
+                       Text " "
+                       "Font Size" 12
+                      }
+                      TextWidgetClass "{6F82D0A000000210}" {
+                       Name "TxtSelectedPart"
+                       Slot LayoutSlot "{6F82D0A000000211}" {
+                        HorizontalAlign 3
+                        Padding 0 4 0 4
+                       }
+                       Color 1 1 1 1
+                       Text "CHEST / STERNUM"
+                       "Font Size" 18
+                       "Horizontal Alignment" CENTER
+                      }
+                      TextWidgetClass "{6F82D0A000000214}" {
+                       Name "TxtSelectedPartStatus"
+                       Slot LayoutSlot "{6F82D0A000000215}" {
+                        HorizontalAlign 3
+                        Padding 0 2 0 2
+                       }
+                       Color 0.86 0.88 0.90 1
+                       Text "Status: Normal"
+                       "Font Size" 15
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+          ImageWidgetClass "{6F82D0A00000029C}" {
+           Name "PanelGap"
+           Slot LayoutSlot "{6F82D0A00000029D}" {
+            HorizontalAlign 3
+           }
+           "Ignore Cursor" 1
+           Color 0 0 0 0
+           Size 1 10
+          }
+          OverlayWidgetClass "{6F82D0A000000292}" {
+           Name "LowerPanel"
+           Slot LayoutSlot "{6F82D0A000000293}" {
+            SizeMode Fill
+            FillWeight 0.30
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           {
+            ImageWidgetClass "{6F82D0A00000028C}" {
+             Name "ImgLowerBg"
+             Slot OverlayWidgetSlot "{6F82D0A00000028D}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             "Ignore Cursor" 1
+             Color 0.08 0.08 0.09 0.74
+            }
+            HorizontalLayoutWidgetClass "{6F82D0A000000290}" {
+             Name "LowerHBox"
+             Slot OverlayWidgetSlot "{6F82D0A000000291}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              VerticalLayoutWidgetClass "{6F82D0A00000023C}" {
+               Name "ActivityLogPanel"
+               Slot LayoutSlot "{6F82D0A00000023D}" {
+                SizeMode Fill
+                FillWeight 1
+                HorizontalAlign 3
+                VerticalAlign 3
+                Padding 14 8 14 10
+               }
+               {
+                TextWidgetClass "{6F82D0A000000236}" {
+                 Name "TxtLogHeader"
+                 Slot LayoutSlot "{6F82D0A000000237}" {
+                  HorizontalAlign 3
+                  Padding 0 0 0 4
+                 }
+                 Color 0.56 0.66 0.92 1
+                 Text "ACTIVITY LOG"
+                 "Font Size" 17
+                 "Horizontal Alignment" CENTER
+                }
+                ImageWidgetClass "{6F82D0A000000238}" {
+                 Name "ImgLogRule"
+                 Slot LayoutSlot "{6F82D0A000000239}" {
+                  HorizontalAlign 3
+                  Padding 0 0 0 6
+                 }
+                 "Ignore Cursor" 1
+                 Color 1 1 1 0.18
+                 Size 1 1
+                }
+                RichTextWidgetClass "{6F82D0A00000023A}" {
+                 Name "TxtTreatmentLog"
+                 Slot LayoutSlot "{6F82D0A00000023B}" {
+                  SizeMode Fill
+                  FillWeight 1
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 0.86 0.88 0.92 1
+                 Text "No recent treatments recorded."
+                 "Font Size" 14
+                }
+               }
+              }
+              ImageWidgetClass "{6F82D0A00000028E}" {
+               Name "ImgLowerDivider"
+               Slot LayoutSlot "{6F82D0A00000028F}" {
+                VerticalAlign 3
+                Padding 0 10 0 10
+               }
+               "Ignore Cursor" 1
+               Color 1 1 1 0.18
+               Size 1 1
+              }
+              VerticalLayoutWidgetClass "{6F82D0A00000028A}" {
+               Name "QuickViewPanel"
+               Slot LayoutSlot "{6F82D0A00000028B}" {
+                SizeMode Fill
+                FillWeight 1
+                HorizontalAlign 3
+                VerticalAlign 3
+                Padding 14 8 14 10
+               }
+               {
+                TextWidgetClass "{6F82D0A00000023E}" {
+                 Name "TxtQuickViewHeader"
+                 Slot LayoutSlot "{6F82D0A00000023F}" {
+                  HorizontalAlign 3
+                  Padding 0 0 0 4
+                 }
+                 Color 0.56 0.66 0.92 1
+                 Text "QUICK VIEW"
+                 "Font Size" 17
+                 "Horizontal Alignment" CENTER
+                }
+                ImageWidgetClass "{6F82D0A000000240}" {
+                 Name "ImgQuickViewRule"
+                 Slot LayoutSlot "{6F82D0A000000241}" {
+                  HorizontalAlign 3
+                  Padding 0 0 0 6
+                 }
+                 "Ignore Cursor" 1
+                 Color 1 1 1 0.18
+                 Size 1 1
+                }
+                HorizontalLayoutWidgetClass "{6F82D0A000000246}" {
+                 Name "Row_ValHR"
+                 Slot LayoutSlot "{6F82D0A000000247}" {
+                  HorizontalAlign 3
+                  Padding 0 0 0 0
+                 }
+                 {
+                  TextWidgetClass "{6F82D0A000000242}" {
+                   Name "Lbl_ValHR"
+                   Slot LayoutSlot "{6F82D0A000000243}" {
+                    SizeMode Fill
+                    FillWeight 1
+                    HorizontalAlign 0
+                   }
+                   Color 0.70 0.73 0.78 1
+                   Text "Heart Rate"
+                   "Font Size" 14
+                  }
+                  TextWidgetClass "{6F82D0A000000244}" {
+                   Name "ValHR"
+                   Slot LayoutSlot "{6F82D0A000000245}" {
+                    SizeMode Fill
+                    FillWeight 1.3
+                    HorizontalAlign 2
+                   }
+                   Color 0.20 0.95 0.35 1
+                   Text "-- BPM"
+                   "Font Size" 14
+                   "Horizontal Alignment" RIGHT
+                  }
+                 }
+                }
+                HorizontalLayoutWidgetClass "{6F82D0A00000024C}" {
+                 Name "Row_ValBP"
+                 Slot LayoutSlot "{6F82D0A00000024D}" {
+                  HorizontalAlign 3
+                  Padding 0 0 0 0
+                 }
+                 {
+                  TextWidgetClass "{6F82D0A000000248}" {
+                   Name "Lbl_ValBP"
+                   Slot LayoutSlot "{6F82D0A000000249}" {
+                    SizeMode Fill
+                    FillWeight 1
+                    HorizontalAlign 0
+                   }
+                   Color 0.70 0.73 0.78 1
+                   Text "Blood Pressure"
+                   "Font Size" 14
+                  }
+                  TextWidgetClass "{6F82D0A00000024A}" {
+                   Name "ValBP"
+                   Slot LayoutSlot "{6F82D0A00000024B}" {
+                    SizeMode Fill
+                    FillWeight 1.3
+                    HorizontalAlign 2
+                   }
+                   Color 0.95 0.96 0.98 1
+                   Text "--/-- mmHg"
+                   "Font Size" 14
+                   "Horizontal Alignment" RIGHT
+                  }
+                 }
+                }
+                HorizontalLayoutWidgetClass "{6F82D0A000000252}" {
+                 Name "Row_ValSpO2"
+                 Slot LayoutSlot "{6F82D0A000000253}" {
+                  HorizontalAlign 3
+                  Padding 0 0 0 0
+                 }
+                 {
+                  TextWidgetClass "{6F82D0A00000024E}" {
+                   Name "Lbl_ValSpO2"
+                   Slot LayoutSlot "{6F82D0A00000024F}" {
+                    SizeMode Fill
+                    FillWeight 1
+                    HorizontalAlign 0
+                   }
+                   Color 0.70 0.73 0.78 1
+                   Text "SpO2"
+                   "Font Size" 14
+                  }
+                  TextWidgetClass "{6F82D0A000000250}" {
+                   Name "ValSpO2"
+                   Slot LayoutSlot "{6F82D0A000000251}" {
+                    SizeMode Fill
+                    FillWeight 1.3
+                    HorizontalAlign 2
+                   }
+                   Color 0.15 0.85 1.00 1
+                   Text "--%"
+                   "Font Size" 14
+                   "Horizontal Alignment" RIGHT
+                  }
+                 }
+                }
+                HorizontalLayoutWidgetClass "{6F82D0A000000258}" {
+                 Name "Row_ValRR"
+                 Slot LayoutSlot "{6F82D0A000000259}" {
+                  HorizontalAlign 3
+                  Padding 0 0 0 0
+                 }
+                 {
+                  TextWidgetClass "{6F82D0A000000254}" {
+                   Name "Lbl_ValRR"
+                   Slot LayoutSlot "{6F82D0A000000255}" {
+                    SizeMode Fill
+                    FillWeight 1
+                    HorizontalAlign 0
+                   }
+                   Color 0.70 0.73 0.78 1
+                   Text "Resp. Rate"
+                   "Font Size" 14
+                  }
+                  TextWidgetClass "{6F82D0A000000256}" {
+                   Name "ValRR"
+                   Slot LayoutSlot "{6F82D0A000000257}" {
+                    SizeMode Fill
+                    FillWeight 1.3
+                    HorizontalAlign 2
+                   }
+                   Color 0.98 0.88 0.20 1
+                   Text "-- /min"
+                   "Font Size" 14
+                   "Horizontal Alignment" RIGHT
+                  }
+                 }
+                }
+                HorizontalLayoutWidgetClass "{6F82D0A00000025E}" {
+                 Name "Row_ValEtCO2"
+                 Slot LayoutSlot "{6F82D0A00000025F}" {
+                  HorizontalAlign 3
+                  Padding 0 0 0 0
+                 }
+                 {
+                  TextWidgetClass "{6F82D0A00000025A}" {
+                   Name "Lbl_ValEtCO2"
+                   Slot LayoutSlot "{6F82D0A00000025B}" {
+                    SizeMode Fill
+                    FillWeight 1
+                    HorizontalAlign 0
+                   }
+                   Color 0.70 0.73 0.78 1
+                   Text "EtCO2"
+                   "Font Size" 14
+                  }
+                  TextWidgetClass "{6F82D0A00000025C}" {
+                   Name "ValEtCO2"
+                   Slot LayoutSlot "{6F82D0A00000025D}" {
+                    SizeMode Fill
+                    FillWeight 1.3
+                    HorizontalAlign 2
+                   }
+                   Color 0.98 0.88 0.20 1
+                   Text "-- mmHg"
+                   "Font Size" 14
+                   "Horizontal Alignment" RIGHT
+                  }
+                 }
+                }
+                HorizontalLayoutWidgetClass "{6F82D0A000000264}" {
+                 Name "Row_ValRhythm"
+                 Slot LayoutSlot "{6F82D0A000000265}" {
+                  HorizontalAlign 3
+                  Padding 0 0 0 0
+                 }
+                 {
+                  TextWidgetClass "{6F82D0A000000260}" {
+                   Name "Lbl_ValRhythm"
+                   Slot LayoutSlot "{6F82D0A000000261}" {
+                    SizeMode Fill
+                    FillWeight 1
+                    HorizontalAlign 0
+                   }
+                   Color 0.70 0.73 0.78 1
+                   Text "Cardiac Rhythm"
+                   "Font Size" 14
+                  }
+                  TextWidgetClass "{6F82D0A000000262}" {
+                   Name "ValRhythm"
+                   Slot LayoutSlot "{6F82D0A000000263}" {
+                    SizeMode Fill
+                    FillWeight 1.3
+                    HorizontalAlign 2
+                   }
+                   Color 0.95 0.96 0.98 1
+                   Text "SINUS RHYTHM"
+                   "Font Size" 14
+                   "Horizontal Alignment" RIGHT
+                  }
+                 }
+                }
+                HorizontalLayoutWidgetClass "{6F82D0A00000026A}" {
+                 Name "Row_ValAccessSummary"
+                 Slot LayoutSlot "{6F82D0A00000026B}" {
+                  HorizontalAlign 3
+                  Padding 0 0 0 0
+                 }
+                 {
+                  TextWidgetClass "{6F82D0A000000266}" {
+                   Name "Lbl_ValAccessSummary"
+                   Slot LayoutSlot "{6F82D0A000000267}" {
+                    SizeMode Fill
+                    FillWeight 1
+                    HorizontalAlign 0
+                   }
+                   Color 0.70 0.73 0.78 1
+                   Text "Vascular Access"
+                   "Font Size" 14
+                  }
+                  TextWidgetClass "{6F82D0A000000268}" {
+                   Name "ValAccessSummary"
+                   Slot LayoutSlot "{6F82D0A000000269}" {
+                    SizeMode Fill
+                    FillWeight 1.3
+                    HorizontalAlign 2
+                   }
+                   Color 0.15 0.85 1.00 1
+                   Text "None"
+                   "Font Size" 14
+                   "Horizontal Alignment" RIGHT
+                  }
+                 }
+                }
+                HorizontalLayoutWidgetClass "{6F82D0A000000270}" {
+                 Name "Row_ValFlowRate"
+                 Slot LayoutSlot "{6F82D0A000000271}" {
+                  HorizontalAlign 3
+                  Padding 0 0 0 0
+                 }
+                 {
+                  TextWidgetClass "{6F82D0A00000026C}" {
+                   Name "Lbl_ValFlowRate"
+                   Slot LayoutSlot "{6F82D0A00000026D}" {
+                    SizeMode Fill
+                    FillWeight 1
+                    HorizontalAlign 0
+                   }
+                   Color 0.70 0.73 0.78 1
+                   Text "Flow Rate"
+                   "Font Size" 14
+                  }
+                  TextWidgetClass "{6F82D0A00000026E}" {
+                   Name "ValFlowRate"
+                   Slot LayoutSlot "{6F82D0A00000026F}" {
+                    SizeMode Fill
+                    FillWeight 1.3
+                    HorizontalAlign 2
+                   }
+                   Color 0.25 0.90 0.65 1
+                   Text "0.0x (0 mL/min)"
+                   "Font Size" 14
+                   "Horizontal Alignment" RIGHT
+                  }
+                 }
+                }
+                TextWidgetClass "{6F82D0A000000272}" {
+                 Name "TxtQuickViewAlerts"
+                 Slot LayoutSlot "{6F82D0A000000273}" {
+                  SizeMode Fill
+                  FillWeight 1
+                  HorizontalAlign 3
+                  VerticalAlign 0
+                  Padding 0 3 0 2
+                 }
+                 Color 0.95 0.40 0.30 1
+                 Text ""
+                 "Font Size" 14
+                }
+                HorizontalLayoutWidgetClass "{6F82D0A000000288}" {
+                 Name "QuickViewButtons"
+                 Slot LayoutSlot "{6F82D0A000000289}" {
+                  HorizontalAlign 3
+                 }
+                 {
+                  ButtonWidgetClass "{6F82D0A00000027C}" {
+                   Name "BtnOpenMonitor"
+                   Slot LayoutSlot "{6F82D0A00000027D}" {
+                    SizeMode Fill
+                    FillWeight 1
+                    HorizontalAlign 3
+                    Padding 3 0 3 0
+                   }
+                   style blank
+                   {
+                    OverlayWidgetClass "{6F82D0A00000027A}" {
+                     Name "BtnOpenMonitor_Overlay"
+                     Slot ButtonWidgetSlot "{6F82D0A00000027B}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     {
+                      ImageWidgetClass "{6F82D0A000000274}" {
+                       Name "BtnOpenMonitor_Bg"
+                       Slot OverlayWidgetSlot "{6F82D0A000000275}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       "Ignore Cursor" 1
+                       Color 0.12 0.42 0.34 1
+                      }
+                      TextWidgetClass "{6F82D0A000000276}" {
+                       Name "TxtOpenMonitor"
+                       Slot OverlayWidgetSlot "{6F82D0A000000277}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                        Padding 8 5 8 5
+                       }
+                       Color 0.96 0.97 0.98 1
+                       Text "Open Live Patient Monitor"
+                       "Font Size" 14
+                       "Horizontal Alignment" CENTER
+                       "Vertical Alignment" CENTER
+                       "Ignore Cursor" 1
+                      }
+                      ImageWidgetClass "{6F82D0A000000278}" {
+                       Name "BtnOpenMonitor_Focus"
+                       Slot OverlayWidgetSlot "{6F82D0A000000279}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       "Ignore Cursor" 1
+                       Color 1 0.84 0.30 0.42
+                       Opacity 0
+                      }
+                     }
+                    }
+                   }
+                  }
+                  ButtonWidgetClass "{6F82D0A000000286}" {
+                   Name "BtnClose"
+                   Slot LayoutSlot "{6F82D0A000000287}" {
+                    SizeMode Fill
+                    FillWeight 1
+                    HorizontalAlign 3
+                    Padding 3 0 3 0
+                   }
+                   style blank
+                   {
+                    OverlayWidgetClass "{6F82D0A000000284}" {
+                     Name "BtnClose_Overlay"
+                     Slot ButtonWidgetSlot "{6F82D0A000000285}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     {
+                      ImageWidgetClass "{6F82D0A00000027E}" {
+                       Name "BtnClose_Bg"
+                       Slot OverlayWidgetSlot "{6F82D0A00000027F}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       "Ignore Cursor" 1
+                       Color 0.32 0.18 0.18 1
+                      }
+                      TextWidgetClass "{6F82D0A000000280}" {
+                       Name "TxtClose"
+                       Slot OverlayWidgetSlot "{6F82D0A000000281}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                        Padding 8 5 8 5
+                       }
+                       Color 0.96 0.97 0.98 1
+                       Text "Close"
+                       "Font Size" 14
+                       "Horizontal Alignment" CENTER
+                       "Vertical Alignment" CENTER
+                       "Ignore Cursor" 1
+                      }
+                      ImageWidgetClass "{6F82D0A000000282}" {
+                       Name "BtnClose_Focus"
+                       Slot OverlayWidgetSlot "{6F82D0A000000283}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       "Ignore Cursor" 1
+                       Color 1 0.84 0.30 0.42
+                       Opacity 0
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+          OverlayWidgetClass "{6F82D0A000000298}" {
+           Name "ControllerHintBar"
+           Slot LayoutSlot "{6F82D0A000000299}" {
+            HorizontalAlign 3
+            Padding 0 6 0 0
+           }
+           {
+            ImageWidgetClass "{6F82D0A000000294}" {
+             Name "ImgHintBarBg"
+             Slot OverlayWidgetSlot "{6F82D0A000000295}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             "Ignore Cursor" 1
+             Color 0.02 0.02 0.03 0.70
+            }
+            TextWidgetClass "{6F82D0A000000296}" {
+             Name "TxtControllerHints"
+             Slot OverlayWidgetSlot "{6F82D0A000000297}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 8 4 8 4
+             }
+             Color 0.78 0.82 0.88 1
+             Text "LB / L1 - RB / R1: Switch Tab    D-Pad / Stick: Move    A / Cross: Select    B / Circle: Close"
+             "Font Size" 13
+             "Horizontal Alignment" CENTER
+             "Vertical Alignment" CENTER
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

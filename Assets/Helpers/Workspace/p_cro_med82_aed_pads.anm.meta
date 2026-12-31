@@ -1,0 +1,18 @@
+MetaFileClass {
+ Name "{3ADC2FF0CA94A093}Assets/Helpers/Workspace/p_cro_med82_aed_pads.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourceProfile "101_FullBodyABS"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

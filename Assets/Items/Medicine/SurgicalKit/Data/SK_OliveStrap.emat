@@ -1,0 +1,6 @@
+MatPBRBasic {
+ Color 0.17 0.2 0.09 1
+ RoughnessScale 0.92
+ MetalnessScale 0
+ NMOMap "{3DA7F420449FC6EB}Assets/Items/Medicine/SurgicalKit/Data/MED82_SK_Velcro_NMO.edds"
+}

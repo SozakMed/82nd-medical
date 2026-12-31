@@ -1,0 +1,6 @@
+MatPBRBasic {
+ Color 0.34 0.29 0.21 1
+ RoughnessScale 0.88
+ MetalnessScale 0
+ NMOMap "{3F35CC337BDE5E4B}Assets/Items/Medicine/SurgicalKit/Data/MED82_SK_Cordura_NMO.edds"
+}

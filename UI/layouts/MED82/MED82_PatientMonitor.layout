@@ -1,0 +1,347 @@
+FrameWidgetClass {
+ Name "MED82_PatientMonitorRoot"
+ {
+  OverlayWidgetClass "{6F820000000000C9}" {
+   Name "MonitorAnchor"
+   Slot FrameWidgetSlot "{6F820000000000CA}" {
+    Anchor 1 0 1 0
+    PositionX -24
+    OffsetLeft -24
+    PositionY 24
+    OffsetTop 24
+    SizeX 440
+    OffsetRight -416
+    SizeY 360
+    OffsetBottom -384
+    Alignment 1 0
+   }
+   {
+    ImageWidgetClass "{6F820000000000CB}" {
+     Name "MonitorFrameBg"
+     Slot OverlayWidgetSlot "{6F820000000000CC}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     Color 0.03 0.05 0.07 0.94
+    }
+    VerticalLayoutWidgetClass "{6F820000000000CD}" {
+     Name "MonitorVBox"
+     Slot OverlayWidgetSlot "{6F820000000000CE}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+      Padding 14 12 14 12
+     }
+     {
+      TextWidgetClass "{6F820000000000CF}" {
+       Name "TxtMonitorHeader"
+       Slot LayoutSlot "{6F820000000000D0}" {
+        HorizontalAlign 3
+        Padding 0 0 0 6
+       }
+       Color 0.75 0.82 0.88 1
+       Text "82ND LIVE MONITOR"
+       "Font Size" 15
+      }
+      OverlayWidgetClass "{6F820000000000D1}" {
+       Name "RhythmBanner"
+       Slot LayoutSlot "{6F820000000000D2}" {
+        HorizontalAlign 3
+        Padding 0 0 0 10
+       }
+       {
+        ImageWidgetClass "{6F820000000000D3}" {
+         Name "ImgRhythmBannerBg"
+         Slot OverlayWidgetSlot "{6F820000000000D4}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 0.10 0.45 0.22 1
+        }
+        TextWidgetClass "{6F820000000000D5}" {
+         Name "TxtRhythmBanner"
+         Slot OverlayWidgetSlot "{6F820000000000D6}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+          Padding 8 5 8 5
+         }
+         Color 1 1 1 1
+         Text "SINUS RHYTHM"
+         "Font Size" 15
+         "Horizontal Alignment" CENTER
+         "Vertical Alignment" CENTER
+        }
+       }
+      }
+      HorizontalLayoutWidgetClass "{6F820000000000D7}" {
+       Name "RowHR_SpO2"
+       Slot LayoutSlot "{6F820000000000D8}" {
+        HorizontalAlign 3
+        Padding 0 4 0 4
+       }
+       {
+        VerticalLayoutWidgetClass "{6F820000000000D9}" {
+         Name "CellHR"
+         Slot LayoutSlot "{6F820000000000DA}" {
+          SizeMode Fill
+          FillWeight 1
+          HorizontalAlign 3
+          Padding 0 0 16 0
+         }
+         {
+          TextWidgetClass "{6F820000000000DB}" {
+           Name "LblMonHR"
+           Slot LayoutSlot "{6F820000000000DC}" {
+            HorizontalAlign 0
+           }
+           Color 0.20 0.95 0.35 1
+           Text "HR (BPM)"
+           "Font Size" 13
+          }
+          TextWidgetClass "{6F820000000000DD}" {
+           Name "ValMonHR"
+           Slot LayoutSlot "{6F820000000000DE}" {
+            HorizontalAlign 0
+           }
+           Color 0.20 0.95 0.35 1
+           Text "--"
+           "Font Size" 36
+          }
+         }
+        }
+        VerticalLayoutWidgetClass "{6F820000000000DF}" {
+         Name "CellSpO2"
+         Slot LayoutSlot "{6F820000000000E0}" {
+          SizeMode Fill
+          FillWeight 1
+          HorizontalAlign 3
+         }
+         {
+          TextWidgetClass "{6F820000000000E1}" {
+           Name "LblMonSpO2"
+           Slot LayoutSlot "{6F820000000000E2}" {
+            HorizontalAlign 0
+           }
+           Color 0.15 0.85 1.00 1
+           Text "SpO2 (%)"
+           "Font Size" 13
+          }
+          TextWidgetClass "{6F820000000000E3}" {
+           Name "ValMonSpO2"
+           Slot LayoutSlot "{6F820000000000E4}" {
+            HorizontalAlign 0
+           }
+           Color 0.15 0.85 1.00 1
+           Text "--%"
+           "Font Size" 36
+          }
+         }
+        }
+       }
+      }
+      HorizontalLayoutWidgetClass "{6F820000000000E5}" {
+       Name "RowBP_EtCO2"
+       Slot LayoutSlot "{6F820000000000E6}" {
+        HorizontalAlign 3
+        Padding 0 4 0 4
+       }
+       {
+        VerticalLayoutWidgetClass "{6F820000000000E7}" {
+         Name "CellBP"
+         Slot LayoutSlot "{6F820000000000E8}" {
+          SizeMode Fill
+          FillWeight 1
+          HorizontalAlign 3
+          Padding 0 0 16 0
+         }
+         {
+          TextWidgetClass "{6F820000000000E9}" {
+           Name "LblMonBP"
+           Slot LayoutSlot "{6F820000000000EA}" {
+            HorizontalAlign 0
+           }
+           Color 0.85 0.88 0.92 1
+           Text "NIBP (mmHg)"
+           "Font Size" 13
+          }
+          TextWidgetClass "{6F820000000000EB}" {
+           Name "ValMonBP"
+           Slot LayoutSlot "{6F820000000000EC}" {
+            HorizontalAlign 0
+           }
+           Color 0.95 0.96 0.98 1
+           Text "--/--"
+           "Font Size" 28
+          }
+         }
+        }
+        VerticalLayoutWidgetClass "{6F820000000000ED}" {
+         Name "CellEtCO2"
+         Slot LayoutSlot "{6F820000000000EE}" {
+          SizeMode Fill
+          FillWeight 1
+          HorizontalAlign 3
+         }
+         {
+          TextWidgetClass "{6F820000000000EF}" {
+           Name "LblMonEtCO2"
+           Slot LayoutSlot "{6F820000000000F0}" {
+            HorizontalAlign 0
+           }
+           Color 0.98 0.88 0.20 1
+           Text "EtCO2 (mmHg)"
+           "Font Size" 13
+          }
+          HorizontalLayoutWidgetClass "{6F820000000000F1}" {
+           Name "EtCO2Values"
+           Slot LayoutSlot "{6F820000000000F2}" {
+            HorizontalAlign 3
+           }
+           {
+            TextWidgetClass "{6F820000000000F3}" {
+             Name "ValMonEtCO2"
+             Slot LayoutSlot "{6F820000000000F4}" {
+              SizeMode Fill
+              FillWeight 1
+              HorizontalAlign 0
+              Padding 0 0 10 0
+             }
+             Color 0.98 0.88 0.20 1
+             Text "--"
+             "Font Size" 28
+            }
+            TextWidgetClass "{6F820000000000F5}" {
+             Name "ValMonRR"
+             Slot LayoutSlot "{6F820000000000F6}" {
+              SizeMode Fill
+              FillWeight 1
+              HorizontalAlign 2
+              VerticalAlign 2
+             }
+             Color 0.98 0.88 0.20 1
+             Text "RR --"
+             "Font Size" 16
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+      HorizontalLayoutWidgetClass "{6F820000000000FD}" {
+       Name "MonitorButtons"
+       Slot LayoutSlot "{6F820000000000FE}" {
+        HorizontalAlign 3
+       }
+       {
+        ButtonWidgetClass "{6F820000000000FF}" {
+         Name "BtnOpenTreatmentMenu"
+         style blank
+         Slot LayoutSlot "{6F82000000000100}" {
+          SizeMode Fill
+          FillWeight 1
+          HorizontalAlign 3
+          Padding 0 6 8 0
+         }
+         {
+          OverlayWidgetClass "{6F82000000000101}" {
+           Name "BtnOpenTreatmentMenu_Overlay"
+           Slot ButtonWidgetSlot "{6F82000000000102}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           {
+            ImageWidgetClass "{6F82000000000103}" {
+             Name "BtnOpenTreatmentMenu_Bg"
+             Slot OverlayWidgetSlot "{6F82000000000104}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 0.16 0.34 0.46 1
+            }
+            TextWidgetClass "{6F82000000000105}" {
+             Name "TxtOpenTreatmentMenu"
+             Slot OverlayWidgetSlot "{6F82000000000106}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 10 8 10 8
+             }
+             Color 0.96 0.97 0.98 1
+             Text "Treatment Menu"
+             "Font Size" 16
+             "Horizontal Alignment" CENTER
+             "Vertical Alignment" CENTER
+            }
+            ImageWidgetClass "{6F8200000000042A}" {
+             Name "BtnOpenTreatmentMenu_Focus"
+             Slot OverlayWidgetSlot "{6F8200000000042B}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             "Ignore Cursor" 1
+             Opacity 0
+             Color 1 0.84 0.30 0.42
+            }
+           }
+          }
+         }
+        }
+        ButtonWidgetClass "{6F82000000000107}" {
+         Name "BtnCloseMonitor"
+         style blank
+         Slot LayoutSlot "{6F82000000000108}" {
+          SizeMode Fill
+          FillWeight 1
+          HorizontalAlign 3
+          Padding 8 6 0 0
+         }
+         {
+          OverlayWidgetClass "{6F82000000000109}" {
+           Name "BtnCloseMonitor_Overlay"
+           Slot ButtonWidgetSlot "{6F8200000000010A}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           {
+            ImageWidgetClass "{6F8200000000010B}" {
+             Name "BtnCloseMonitor_Bg"
+             Slot OverlayWidgetSlot "{6F8200000000010C}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 0.35 0.16 0.16 1
+            }
+            TextWidgetClass "{6F8200000000010D}" {
+             Name "TxtCloseMonitor"
+             Slot OverlayWidgetSlot "{6F8200000000010E}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 10 8 10 8
+             }
+             Color 0.96 0.97 0.98 1
+             Text "Close"
+             "Font Size" 16
+             "Horizontal Alignment" CENTER
+             "Vertical Alignment" CENTER
+            }
+            ImageWidgetClass "{6F8200000000042C}" {
+             Name "BtnCloseMonitor_Focus"
+             Slot OverlayWidgetSlot "{6F8200000000042D}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             "Ignore Cursor" 1
+             Opacity 0
+             Color 1 0.84 0.30 0.42
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

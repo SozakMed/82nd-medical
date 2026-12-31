@@ -1,0 +1,38 @@
+GenericEntity : "{3238FC0BDB67AA78}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01_base.et" {
+ ID "508AB2013EEE1E00"
+ components {
+  InventoryItemComponent "{5222EB4D0C73006B}" {
+   Attributes SCR_ItemAttributeCollection "{5222EB4D0A2B466B}" {
+    ItemDisplayName SCR_InventoryUIInfo "{5222EB4D07D865FA}" {
+     Name "#MED82-Item_IV16G_Name"
+     Description "#MED82-Item_IV16G_Description"
+     m_aItemHints {
+      SCR_InventoryItemHintUIInfo "{683A0289732FFEE7}" {
+       Name "#MED82-InfoWidget_IV16G"
+       Icon "{6F82A10000000003}UI/Textures/Icons/MED82_Icons.imageset"
+       IconSetName "IV_Catheter_UI"
+      }
+     }
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0.02
+    }
+   }
+  }
+  MeshObject "{59CE87DB17B6B1C5}" {
+   Object "{A32B1603BA463299}Assets/Items/Medicine/NCDKit/ACE_Medical_NCDKit_Needle.xob"
+   Materials {
+    MaterialAssignClass "{6F84000000003198}" {
+     SourceMaterial "ACE_Medical_NCDKit_NeedleHub"
+     AssignedMaterial "{6F8400000000084A}Assets/Items/Medicine/Materials/MED82_Mat_IV16G_Hub.emat"
+    }
+   }
+  }
+  SCR_ConsumableItemComponent "{59E68C74C5CEE74F}" {
+   m_ConsumableEffect MED82_ConsumableIV16G "{6BA7B06FCC038C5F}" {
+    m_fApplyToSelfDuration 4
+    m_fApplyToOtherDuration 4
+   }
+  }
+ }
+}

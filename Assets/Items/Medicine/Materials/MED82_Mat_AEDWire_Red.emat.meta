@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{6EF5C10000000422}Assets/Items/Medicine/Materials/MED82_Mat_AEDWire_Red.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

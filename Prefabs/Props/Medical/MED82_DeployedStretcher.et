@@ -1,0 +1,171 @@
+GenericEntity {
+ ID "6E90ECA2C8C7AC10"
+ components {
+  Hierarchy "{6F8B000000000001}" {
+  }
+  MeshObject "{6E901A3D28CBFC1D}" {
+   Object "{3B8A889183B63E70}Assets/Items/Medicine/Stretcher/MED82_DeployedStretcher.xob"
+   Materials {
+    MaterialAssignClass "{6F8B000000000011}" {
+     SourceMaterial "MED82_Mat_Stretcher_Buckles"
+     AssignedMaterial "{6F8400000000243B}Assets/Items/Medicine/Materials/MED82_Mat_Stretcher_Buckles.emat"
+    }
+    MaterialAssignClass "{6F8B000000000012}" {
+     SourceMaterial "MED82_Mat_Stretcher_Canvas"
+     AssignedMaterial "{6F84000000001F5F}Assets/Items/Medicine/Materials/MED82_Mat_Stretcher_Canvas.emat"
+    }
+    MaterialAssignClass "{6F8B000000000013}" {
+     SourceMaterial "MED82_Mat_Stretcher_Handles"
+     AssignedMaterial "{6F840000000021CD}Assets/Items/Medicine/Materials/MED82_Mat_Stretcher_Handles.emat"
+    }
+    MaterialAssignClass "{6F8B000000000014}" {
+     SourceMaterial "MED82_Mat_Stretcher_Rails"
+     AssignedMaterial "{6F84000000002096}Assets/Items/Medicine/Materials/MED82_Mat_Stretcher_Rails.emat"
+    }
+    MaterialAssignClass "{6F8B000000000015}" {
+     SourceMaterial "MED82_Mat_Stretcher_Straps"
+     AssignedMaterial "{6F84000000002304}Assets/Items/Medicine/Materials/MED82_Mat_Stretcher_Straps.emat"
+    }
+   }
+  }
+  RigidBody "{6E90128C1ACD4440}" {
+   ModelGeometry 1
+  }
+  MED82_StretcherComponent "{6E90DCFCBA9BF2D5}" {
+  }
+  ActionsManagerComponent "{6E9093F8C4489A94}" {
+   ActionContexts {
+    UserActionContext "{6E905362B5B2A09C}" {
+     ContextName "default"
+     Position PointInfo "{6E9056EF086121E7}" {
+      Offset 0 0.25 0
+     }
+     Radius 2.2
+    }
+   }
+   additionalActions {
+    MED82_SecurePatientUserAction "{6E90DE123F09BBCF}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{6E9035846D79FE34}" {
+      Name "#MED82-UserAction_SecurePatient"
+     }
+     Duration 2.5
+     "Sort Priority" 1
+    }
+    MED82_UnsecurePatientUserAction "{6E90784559FD189E}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{6E90F7FB688B07A8}" {
+      Name "#MED82-UserAction_UnsecurePatient"
+     }
+     Duration 1.5
+     "Sort Priority" 2
+    }
+    MED82_CarryStretcherUserAction "{6E9021BE287E809E}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{6E90423FC94F6D68}" {
+      Name "#MED82-UserAction_CarryStretcher"
+     }
+     Duration 1
+     "Sort Priority" 3
+    }
+    MED82_PlaceStretcherUserAction "{6E90756F97AF36D4}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{6E90DDBE92CAA473}" {
+      Name "#MED82-UserAction_PlaceStretcher"
+     }
+     Duration 0.5
+     "Sort Priority" 4
+    }
+    MED82_LoadPatientVehicleUserAction "{6E9010D3487059DE}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{6E90CC134F224909}" {
+      Name "#MED82-UserAction_LoadPatientVehicle"
+     }
+     Duration 2.5
+     "Sort Priority" 5
+    }
+    MED82_UnloadPatientVehicleUserAction "{6E90F80397BC8D7A}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{6E90F8C067DE944B}" {
+      Name "#MED82-UserAction_UnloadPatientVehicle"
+     }
+     Duration 2.5
+     "Sort Priority" 6
+    }
+    MED82_FoldStretcherUserAction "{6E90D9556512FFE4}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{6E9019299536D263}" {
+      Name "#MED82-UserAction_FoldStretcher"
+     }
+     Duration 2
+     "Sort Priority" 7
+    }
+   }
+  }
+  RplComponent "{6E902FF8A11A8E29}" {
+   "Rpl State Override" Runtime
+   AutoHierarchy 1
+  }
+  SCR_BaseCompartmentManagerComponent "{6F8A000000000001}" {
+   DoorInfoList {
+    CompartmentDoorInfo "{6F8A000000000002}" {
+     ContextName "default"
+     EntryPositionInfo PointInfo "{6F8A000000000003}" {
+     }
+     ExitPositionInfo PointInfo "{6F8A000000000004}" {
+     }
+     FakeDoor 1
+     AccessibilitySettings CompartmentAccessibilityContext "{6F8A000000000005}" {
+      BBHalfExtents 0 0 0
+      TraceOffset 0 0 0
+      TraceLength 0
+     }
+    }
+   }
+   CompartmentSlots {
+    CargoCompartmentSlot Patient {
+     CompartmentAction CompartmentUserAction "{6F8A000000000006}" {
+     }
+     GetOutAction CompartmentUserAction "{6F8A000000000007}" {
+     }
+     JumpOutAction CompartmentUserAction "{6F8A000000000008}" {
+     }
+     SwitchSeatAction CompartmentUserAction "{6F8A000000000009}" {
+     }
+     PassengerPositionInfo EntitySlotInfo s1 {
+      Offset 0 0.22 0
+     }
+     ForcedFreeLook 1
+     DoorInfoList {
+      0
+     }
+     CanOccupantEquipGadget 0
+    }
+   }
+  }
+  VehicleAnimationComponent "{6F8A00000000000A}" {
+   AnimGraph "{30A78C04E5385196}Assets/Helpers/Workspace/ACE_AnimationHelperCompartment.agr"
+   AnimInstance "{A0A5BCBD5629BADB}Assets/Helpers/Workspace/ACE_AnimationHelperCompartment.asi"
+   AnimInjection AnimationAttachmentInfo "{6F8A00000000000B}" {
+    AnimGraph "{30A78C04E5385196}Assets/Helpers/Workspace/ACE_AnimationHelperCompartment.agr"
+    AnimInstance "{A0A5BCBD5629BADB}Assets/Helpers/Workspace/ACE_AnimationHelperCompartment.asi"
+   }
+   AutoVariablesBind 1
+   DeactivationDelay 2
+  }
+ }
+}

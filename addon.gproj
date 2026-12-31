@@ -1,0 +1,35 @@
+GameProject {
+ ID "MED82_Medical"
+ GUID "6EF54BF0C38490F7"
+ TITLE "82nd Medical"
+ Dependencies {
+  "58D0FB3206B6F859" "65AD7D0D9941A380" "6586079789278413" "65AD7D4F994EA327" "671F73D99978B4F2"
+ }
+ Configurations {
+  GameProjectConfig PC {
+   WidgetManagerSettings WidgetManagerSettings "{AC4BE58770485E02}" {
+    StringTables {
+     StringTableDefinition "{6EDB4855B49A7AA0}" {
+      StringTableSource "{6A70819A958F56B2}Language/MED82_localization.st"
+      Languages {
+       LanguageDefinition "{6F71588555089F4D}" {
+        Code "en_us"
+        StringTableRuntime "{6EE2B9DFA1932D58}Language/MED82_localization.en_us.conf"
+       }
+      }
+     }
+    }
+   }
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+  GameProjectConfig PS4 {
+  }
+  GameProjectConfig PS5 {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}

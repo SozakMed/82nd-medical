@@ -1,0 +1,40 @@
+GenericEntity : "{4CDB9A030F685F80}Prefabs/Items/Medicine/SalineBag_01/SalineBag_US_01_base.et" {
+ ID "508AB2013EEE1E00"
+ components {
+  InventoryItemComponent "{5222EB4D0C73006B}" {
+   Attributes SCR_ItemAttributeCollection "{5222EB4D0A2B466B}" {
+    ItemDisplayName SCR_InventoryUIInfo "{5222EB4D07D865FA}" {
+     Name "#MED82-Item_BloodBag_Name"
+     Description "#MED82-Item_BloodBag_Description"
+     m_aItemHints {
+      SCR_InventoryItemHintUIInfo "{6E11A4C8210B4F01}" {
+       Name "#MED82-InfoWidget_BloodBag"
+       Icon "{6F82A10000000003}UI/Textures/Icons/MED82_Icons.imageset"
+       IconSetName "Blood_Bag_UI"
+      }
+     }
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0.02
+    }
+   }
+  }
+  MeshObject "{59CEE5702DCA6A31}" {
+   Materials {
+    MaterialAssignClass "{6F89000000002101}" {
+     SourceMaterial "SalineBag_US_01"
+     AssignedMaterial "{6F89000000002001}Assets/Items/Medicine/Materials/MED82_Mat_BloodBag.emat"
+    }
+   }
+  }
+  SCR_ConsumableItemComponent "{59E68C4DC131E9FC}" {
+   m_ConsumableEffect MED82_ConsumableFluidBag "{6E11A4C8210B4F02}" {
+    m_fApplyToSelfDuration 6
+    m_fApplyToOtherDuration 6
+    m_eBagConsumableType MED82_BLOOD_BAG
+    m_eFluidType WHOLE_BLOOD
+    m_fVolumeML 500
+   }
+  }
+ }
+}

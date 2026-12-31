@@ -1,0 +1,405 @@
+SCR_ChimeraCharacter {
+ ID "520EC961A090B1EE"
+ components {
+  MED82_AccessComponent "{6D65EA17A80D3BC3}" {
+  }
+  MED82_CardiacComponent "{6E83A7367A73AC53}" {
+  }
+  MED82_BloodComponent "{6E11A4C8210B4F80}" {
+  }
+  MED82_SurgeryComponent "{6E11A60020000001}" {
+  }
+  ActionsManagerComponent "{520EA1D2F659CE02}" {
+   additionalActions {
+    MED82_EstablishAccessUserAction "{6F32977AEAB0311F}" {
+     ParentContextList {
+      "LeftArm"
+     }
+     UIInfo SCR_ActionUIInfo "{6E42A76A91299FFE}" {
+      Name "#MED82-UserAction_EstablishIV"
+      m_sInteractionIcon "{B9199157B90D6216}UI/Textures/InventoryIcons/Medical/Medical-icons.imageset"
+      m_sInteractionGlowIcon "{E4B841462701A4D7}UI/Textures/InventoryIcons/Medical/Medical-icons-glow.imageset"
+      m_sIconName "Saline_UI"
+     }
+     ActionTitle "Establish 16G IV (Left Arm)"
+     m_eHitZoneGroup LEFTARM
+     m_eConsumableType MED82_IV_16G
+    }
+    MED82_EstablishAccessUserAction "{6A9B90641AE9E58D}" {
+     ParentContextList {
+      "RightArm"
+     }
+     UIInfo SCR_ActionUIInfo "{6F6AFD8277C43FBA}" {
+      Name "#MED82-UserAction_EstablishIV"
+      m_sInteractionIcon "{B9199157B90D6216}UI/Textures/InventoryIcons/Medical/Medical-icons.imageset"
+      m_sInteractionGlowIcon "{E4B841462701A4D7}UI/Textures/InventoryIcons/Medical/Medical-icons-glow.imageset"
+      m_sIconName "Saline_UI"
+     }
+     ActionTitle "Establish 16G IV (Right Arm)"
+     m_eHitZoneGroup RIGHTARM
+     m_eConsumableType MED82_IV_16G
+    }
+    MED82_EstablishAccessUserAction "{69BDF4028156E011}" {
+     ParentContextList {
+      "LeftLeg"
+     }
+     UIInfo SCR_ActionUIInfo "{6D1497E4E9E80BF6}" {
+      Name "#MED82-UserAction_EstablishIV"
+      m_sInteractionIcon "{B9199157B90D6216}UI/Textures/InventoryIcons/Medical/Medical-icons.imageset"
+      m_sInteractionGlowIcon "{E4B841462701A4D7}UI/Textures/InventoryIcons/Medical/Medical-icons-glow.imageset"
+      m_sIconName "Saline_UI"
+     }
+     ActionTitle "Establish 16G IV (Left Leg)"
+     m_eHitZoneGroup LEFTLEG
+     m_eConsumableType MED82_IV_16G
+    }
+    MED82_EstablishAccessUserAction "{6B0484EC01BB4AB2}" {
+     ParentContextList {
+      "RightLeg"
+     }
+     UIInfo SCR_ActionUIInfo "{692D67162D521913}" {
+      Name "#MED82-UserAction_EstablishIV"
+      m_sInteractionIcon "{B9199157B90D6216}UI/Textures/InventoryIcons/Medical/Medical-icons.imageset"
+      m_sInteractionGlowIcon "{E4B841462701A4D7}UI/Textures/InventoryIcons/Medical/Medical-icons-glow.imageset"
+      m_sIconName "Saline_UI"
+     }
+     ActionTitle "Establish 16G IV (Right Leg)"
+     m_eHitZoneGroup RIGHTLEG
+     m_eConsumableType MED82_IV_16G
+    }
+    MED82_EstablishAccessUserAction "{6F88000000006001}" {
+     ParentContextList {
+      "LeftArm"
+     }
+     UIInfo SCR_ActionUIInfo "{6F88000000006002}" {
+      Name "#MED82-UserAction_EstablishIV20G"
+      m_sInteractionIcon "{B9199157B90D6216}UI/Textures/InventoryIcons/Medical/Medical-icons.imageset"
+      m_sInteractionGlowIcon "{E4B841462701A4D7}UI/Textures/InventoryIcons/Medical/Medical-icons-glow.imageset"
+      m_sIconName "Saline_UI"
+     }
+     ActionTitle "Establish 20G IV (Left Arm)"
+     m_eHitZoneGroup LEFTARM
+     m_eConsumableType MED82_IV_20G
+    }
+    MED82_EstablishAccessUserAction "{6F88000000006003}" {
+     ParentContextList {
+      "RightArm"
+     }
+     UIInfo SCR_ActionUIInfo "{6F88000000006004}" {
+      Name "#MED82-UserAction_EstablishIV20G"
+      m_sInteractionIcon "{B9199157B90D6216}UI/Textures/InventoryIcons/Medical/Medical-icons.imageset"
+      m_sInteractionGlowIcon "{E4B841462701A4D7}UI/Textures/InventoryIcons/Medical/Medical-icons-glow.imageset"
+      m_sIconName "Saline_UI"
+     }
+     ActionTitle "Establish 20G IV (Right Arm)"
+     m_eHitZoneGroup RIGHTARM
+     m_eConsumableType MED82_IV_20G
+    }
+    MED82_EstablishAccessUserAction "{6F88000000006005}" {
+     ParentContextList {
+      "LeftLeg"
+     }
+     UIInfo SCR_ActionUIInfo "{6F88000000006006}" {
+      Name "#MED82-UserAction_EstablishIV20G"
+      m_sInteractionIcon "{B9199157B90D6216}UI/Textures/InventoryIcons/Medical/Medical-icons.imageset"
+      m_sInteractionGlowIcon "{E4B841462701A4D7}UI/Textures/InventoryIcons/Medical/Medical-icons-glow.imageset"
+      m_sIconName "Saline_UI"
+     }
+     ActionTitle "Establish 20G IV (Left Leg)"
+     m_eHitZoneGroup LEFTLEG
+     m_eConsumableType MED82_IV_20G
+    }
+    MED82_EstablishAccessUserAction "{6F88000000006007}" {
+     ParentContextList {
+      "RightLeg"
+     }
+     UIInfo SCR_ActionUIInfo "{6F88000000006008}" {
+      Name "#MED82-UserAction_EstablishIV20G"
+      m_sInteractionIcon "{B9199157B90D6216}UI/Textures/InventoryIcons/Medical/Medical-icons.imageset"
+      m_sInteractionGlowIcon "{E4B841462701A4D7}UI/Textures/InventoryIcons/Medical/Medical-icons-glow.imageset"
+      m_sIconName "Saline_UI"
+     }
+     ActionTitle "Establish 20G IV (Right Leg)"
+     m_eHitZoneGroup RIGHTLEG
+     m_eConsumableType MED82_IV_20G
+    }
+    MED82_EstablishAccessUserAction "{6DEB6CE262B17609}" {
+     ParentContextList {
+      "Chest"
+     }
+     UIInfo SCR_ActionUIInfo "{6960A412D89D4A2B}" {
+      Name "#MED82-UserAction_EstablishIO"
+      m_sInteractionIcon "{B9199157B90D6216}UI/Textures/InventoryIcons/Medical/Medical-icons.imageset"
+      m_sInteractionGlowIcon "{E4B841462701A4D7}UI/Textures/InventoryIcons/Medical/Medical-icons-glow.imageset"
+      m_sIconName "Morphine_UI"
+     }
+     ActionTitle "Establish IO Access (Sternum)"
+     m_eHitZoneGroup UPPERTORSO
+     m_eConsumableType MED82_IO_FAST1
+    }
+    MED82_CheckAccessUserAction "{6A3870231A53E4C5}" {
+     ParentContextList {
+      "Chest" "LeftArm" "RightArm" "LeftLeg" "RightLeg"
+     }
+     UIInfo UIInfo "{69165485DEDAC103}" {
+      Name "#MED82-UserAction_CheckVascularAccess"
+     }
+     ActionTitle "Check Vascular Access"
+     VisibilityRange 2
+     Duration 1.5
+     "Sort Priority" 13
+     m_eNotificationType MED82_VASCULAR_ACCESS_STATUS
+    }
+    MED82_AttachAEDPadsUserAction "{6D710FA194B6956A}" {
+     ParentContextList {
+      "Chest"
+     }
+     UIInfo SCR_ActionUIInfo "{6E1BFA9C9D54AFB1}" {
+      Name "#MED82-UserAction_AttachAEDPads"
+     }
+     ActionTitle "Attach AED Pads"
+     VisibilityRange 2
+     Duration 2
+     "Sort Priority" 20
+    }
+    MED82_DetachAEDPadsUserAction "{6F331BB410C9C9E6}" {
+     ParentContextList {
+      "Chest"
+     }
+     UIInfo SCR_ActionUIInfo "{6D53E2706DF38B71}" {
+      Name "#MED82-UserAction_DetachAEDPads"
+     }
+     ActionTitle "Remove AED Pads"
+     VisibilityRange 2
+     Duration 1.5
+     "Sort Priority" 26
+    }
+    MED82_AnalyzeRhythmUserAction "{6C7007F6CC38BD75}" {
+     ParentContextList {
+      "Chest"
+     }
+     UIInfo UIInfo "{6FEE6F249ADB29E1}" {
+      Name "#MED82-UserAction_AnalyzeRhythm"
+     }
+     ActionTitle "Analyze Cardiac Rhythm (AED)"
+     VisibilityRange 2
+     Duration 3
+     "Sort Priority" 6
+    }
+    MED82_DeliverShockUserAction "{6E685EEBB160EC32}" {
+     ParentContextList {
+      "Chest"
+     }
+     UIInfo SCR_ActionUIInfo "{69F6C3D0213706B1}" {
+      Name "#MED82-UserAction_DeliverShock"
+     }
+     ActionTitle "Deliver AED Shock"
+     VisibilityRange 2
+     Duration 2
+     "Sort Priority" 5
+    }
+    MED82_AdministerIVItemUserAction "{6E11A4C8210B4FA1}" {
+     ParentContextList {
+      "LeftArm" "RightArm" "LeftLeg" "RightLeg" "Chest"
+     }
+     UIInfo SCR_ActionUIInfo "{6E11A4C8210B4FA2}" {
+      Name "#MED82-UserAction_InfuseBlood"
+      m_sInteractionIcon "{B9199157B90D6216}UI/Textures/InventoryIcons/Medical/Medical-icons.imageset"
+      m_sInteractionGlowIcon "{E4B841462701A4D7}UI/Textures/InventoryIcons/Medical/Medical-icons-glow.imageset"
+      m_sIconName "Saline_UI"
+     }
+     ActionTitle "Infuse Whole Blood"
+     m_eConsumableType MED82_BLOOD_BAG
+    }
+    MED82_AdministerIVItemUserAction "{6E11A4C8210B4FA3}" {
+     ParentContextList {
+      "LeftArm" "RightArm" "LeftLeg" "RightLeg" "Chest"
+     }
+     UIInfo SCR_ActionUIInfo "{6E11A4C8210B4FA4}" {
+      Name "#MED82-UserAction_InfusePlasma"
+      m_sInteractionIcon "{B9199157B90D6216}UI/Textures/InventoryIcons/Medical/Medical-icons.imageset"
+      m_sInteractionGlowIcon "{E4B841462701A4D7}UI/Textures/InventoryIcons/Medical/Medical-icons-glow.imageset"
+      m_sIconName "Saline_UI"
+     }
+     ActionTitle "Infuse Plasma (500 mL)"
+     m_eConsumableType MED82_PLASMA_BAG
+    }
+    MED82_AdministerIVItemUserAction "{6E11A4C8210B4FA7}" {
+     ParentContextList {
+      "LeftArm" "RightArm" "LeftLeg" "RightLeg" "Chest"
+     }
+     UIInfo SCR_ActionUIInfo "{6E11A4C8210B4FA8}" {
+      Name "#MED82-UserAction_AdministerTXA"
+      m_sInteractionIcon "{B9199157B90D6216}UI/Textures/InventoryIcons/Medical/Medical-icons.imageset"
+      m_sInteractionGlowIcon "{E4B841462701A4D7}UI/Textures/InventoryIcons/Medical/Medical-icons-glow.imageset"
+      m_sIconName "Morphine_UI"
+     }
+     ActionTitle "Administer TXA (IV)"
+     m_eConsumableType MED82_TXA
+    }
+    MED82_AdministerIVItemUserAction "{6E11A4C8210B4FAB}" {
+     ParentContextList {
+      "LeftArm" "RightArm" "LeftLeg" "RightLeg" "Chest"
+     }
+     UIInfo SCR_ActionUIInfo "{6E11A4C8210B4FAC}" {
+      Name "#MED82-UserAction_AdministerFentanyl"
+      m_sInteractionIcon "{B9199157B90D6216}UI/Textures/InventoryIcons/Medical/Medical-icons.imageset"
+      m_sInteractionGlowIcon "{E4B841462701A4D7}UI/Textures/InventoryIcons/Medical/Medical-icons-glow.imageset"
+      m_sIconName "Morphine_UI"
+     }
+     ActionTitle "Administer Fentanyl (IV)"
+     m_eConsumableType MED82_FENTANYL
+    }
+    MED82_AdministerIVItemUserAction "{6E11A4C8210B4FAD}" {
+     ParentContextList {
+      "LeftArm" "RightArm" "LeftLeg" "RightLeg" "Chest"
+     }
+     UIInfo SCR_ActionUIInfo "{6E11A4C8210B4FAE}" {
+      Name "#MED82-UserAction_AdministerAmiodarone"
+      m_sInteractionIcon "{B9199157B90D6216}UI/Textures/InventoryIcons/Medical/Medical-icons.imageset"
+      m_sInteractionGlowIcon "{E4B841462701A4D7}UI/Textures/InventoryIcons/Medical/Medical-icons-glow.imageset"
+      m_sIconName "Morphine_UI"
+     }
+     ActionTitle "Administer Amiodarone (IV)"
+     m_eConsumableType MED82_AMIODARONE
+    }
+    MED82_AdministerIVItemUserAction "{6F88000000006101}" {
+     ParentContextList {
+      "LeftArm" "RightArm" "LeftLeg" "RightLeg" "Chest"
+     }
+     UIInfo SCR_ActionUIInfo "{6F88000000006102}" {
+      Name "#MED82-UserAction_AdministerLidocaine"
+      m_sInteractionIcon "{B9199157B90D6216}UI/Textures/InventoryIcons/Medical/Medical-icons.imageset"
+      m_sInteractionGlowIcon "{E4B841462701A4D7}UI/Textures/InventoryIcons/Medical/Medical-icons-glow.imageset"
+      m_sIconName "Morphine_UI"
+     }
+     ActionTitle "Administer Lidocaine"
+     m_eConsumableType MED82_LIDOCAINE
+    }
+    MED82_AdministerIVItemUserAction "{6F88000000006103}" {
+     ParentContextList {
+      "LeftArm" "RightArm" "LeftLeg" "RightLeg" "Chest"
+     }
+     UIInfo SCR_ActionUIInfo "{6F88000000006104}" {
+      Name "#MED82-UserAction_AdministerOndansetron"
+      m_sInteractionIcon "{B9199157B90D6216}UI/Textures/InventoryIcons/Medical/Medical-icons.imageset"
+      m_sInteractionGlowIcon "{E4B841462701A4D7}UI/Textures/InventoryIcons/Medical/Medical-icons-glow.imageset"
+      m_sIconName "Morphine_UI"
+     }
+     ActionTitle "Administer Ondansetron (IV)"
+     m_eConsumableType MED82_ONDANSETRON
+    }
+    MED82_AdministerIVItemUserAction "{6F88000000006105}" {
+     ParentContextList {
+      "LeftArm" "RightArm" "LeftLeg" "RightLeg" "Chest"
+     }
+     UIInfo SCR_ActionUIInfo "{6F88000000006106}" {
+      Name "#MED82-UserAction_AdministerNorepinephrine"
+      m_sInteractionIcon "{B9199157B90D6216}UI/Textures/InventoryIcons/Medical/Medical-icons.imageset"
+      m_sInteractionGlowIcon "{E4B841462701A4D7}UI/Textures/InventoryIcons/Medical/Medical-icons-glow.imageset"
+      m_sIconName "Morphine_UI"
+     }
+     ActionTitle "Administer Norepinephrine (IV)"
+     m_eConsumableType MED82_NOREPINEPHRINE
+    }
+    SCR_HealingUserAction "{6F88000000006109}" {
+     ParentContextList {
+      "Head" "Chest"
+     }
+     UIInfo SCR_ActionUIInfo "{6F88000000006110}" {
+      Name "#MED82-UserAction_AdministerNaloxone"
+      m_sInteractionIcon "{B9199157B90D6216}UI/Textures/InventoryIcons/Medical/Medical-icons.imageset"
+      m_sInteractionGlowIcon "{E4B841462701A4D7}UI/Textures/InventoryIcons/Medical/Medical-icons-glow.imageset"
+      m_sIconName "Morphine_UI"
+     }
+     ActionTitle "Administer Naloxone Nasal Spray"
+     m_eHitZoneGroup HEAD
+     m_eConsumableType MED82_NALOXONE_NASAL_SPRAY
+    }
+    MED82_OpenMedicalMenuUserAction "{6F82B10000000001}" {
+     ParentContextList {
+      "Chest"
+      "Head"
+     }
+     UIInfo UIInfo "{6F82B10000000002}" {
+      Name "#MED82-Action_OpenMedicalMenu"
+     }
+     Duration 0
+     "Sort Priority" 10
+    }
+    MED82_SurgeryConsumableUserAction "{6E11A6002001000F}" {
+     ParentContextList {
+      "Chest" "LowerTorso"
+     }
+     UIInfo SCR_ActionUIInfo "{6E11A60020010010}" {
+      Name "#MED82-UserAction_SutureSevereInjury"
+      m_sInteractionIcon "{B9199157B90D6216}UI/Textures/InventoryIcons/Medical/Medical-icons.imageset"
+      m_sInteractionGlowIcon "{E4B841462701A4D7}UI/Textures/InventoryIcons/Medical/Medical-icons-glow.imageset"
+      m_sIconName "Bandage_UI"
+     }
+     ActionTitle "Suture Severe Injury"
+     m_eHitZoneGroup UPPERTORSO
+     m_eConsumableType MED82_SURGICAL_KIT
+    }
+    MED82_ResetBrokenBoneUserAction "{6E11A60020010013}" {
+     ParentContextList {
+      "LeftArm"
+     }
+     UIInfo SCR_ActionUIInfo "{6E11A60020010014}" {
+      Name "#MED82-UserAction_ResetBrokenBone"
+     }
+     ActionTitle "Reset Broken Bone (Left Arm)"
+     Duration 4
+     m_eHitZoneGroup LEFTARM
+    }
+    MED82_ResetBrokenBoneUserAction "{6E11A60020010015}" {
+     ParentContextList {
+      "RightArm"
+     }
+     UIInfo SCR_ActionUIInfo "{6E11A60020010016}" {
+      Name "#MED82-UserAction_ResetBrokenBone"
+     }
+     ActionTitle "Reset Broken Bone (Right Arm)"
+     Duration 4
+     m_eHitZoneGroup RIGHTARM
+    }
+    MED82_ResetBrokenBoneUserAction "{6E11A60020010017}" {
+     ParentContextList {
+      "LeftLeg"
+     }
+     UIInfo SCR_ActionUIInfo "{6E11A60020010018}" {
+      Name "#MED82-UserAction_ResetBrokenBone"
+     }
+     ActionTitle "Reset Broken Bone (Left Leg)"
+     Duration 4
+     m_eHitZoneGroup LEFTLEG
+    }
+    MED82_ResetBrokenBoneUserAction "{6E11A60020010019}" {
+     ParentContextList {
+      "RightLeg"
+     }
+     UIInfo SCR_ActionUIInfo "{6E11A6002001001A}" {
+      Name "#MED82-UserAction_ResetBrokenBone"
+     }
+     ActionTitle "Reset Broken Bone (Right Leg)"
+     Duration 4
+     m_eHitZoneGroup RIGHTLEG
+    }
+    MED82_AdministerAtropineUserAction "{6E11A80800005004}" {
+     ParentContextList {
+      "LeftArm"
+      "RightArm"
+      "LeftLeg"
+      "RightLeg"
+     }
+     UIInfo SCR_ActionUIInfo "{6E11A80800005005}" {
+      Name "#MED82-UserAction_AdministerAtropine"
+     }
+     Duration 2.5
+     m_eConsumableType MED82_ATROPINE_AUTOINJECTOR
+     m_eHitZoneGroup LEFTLEG
+    }
+   }
+  }
+ }
+}

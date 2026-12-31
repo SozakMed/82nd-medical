@@ -1,0 +1,9 @@
+MatPBRBasic {
+ Color 0.92 0.14 0.10 1
+ SpecularIBL 0.479 0.479 0.479 1
+ Specular 0.913 0.879 0.865 1
+ SpecularMul 0.821
+ RoughnessScale 0.35
+ MetalnessScale 0
+ DielectricReflectance 0.16
+}

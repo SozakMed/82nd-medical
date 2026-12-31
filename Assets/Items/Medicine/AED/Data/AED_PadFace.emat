@@ -1,0 +1,6 @@
+MatPBRBasic {
+ Color 1 1 1 1
+ RoughnessScale 1
+ MetalnessScale 0
+ BCRMap "{0D75B555FCD10ECA}Assets/Items/Medicine/AED/Data/MED82_AED_Pad_BCR.edds"
+}

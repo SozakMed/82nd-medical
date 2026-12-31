@@ -1,0 +1,7 @@
+MatPBRBasic {
+ Color 1 1 1 1
+ RoughnessScale 1
+ MetalnessScale 0
+ BCRMap "{2320CD6FE8F986DC}Assets/Items/Medicine/SurgicalKit/Data/MED82_SK_Label_BCR.edds"
+ NMOMap "{3F35CC337BDE5E4B}Assets/Items/Medicine/SurgicalKit/Data/MED82_SK_Cordura_NMO.edds"
+}

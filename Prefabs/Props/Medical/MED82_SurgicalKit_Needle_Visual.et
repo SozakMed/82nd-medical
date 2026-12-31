@@ -1,0 +1,8 @@
+GenericEntity {
+ ID "6EF5C10000000452"
+ components {
+  MeshObject "{6EF5C10000000453}" {
+   Object "{460417184A65A030}Assets/Items/Medicine/SurgicalKit/MED82_SurgicalKit_Needle.xob"
+  }
+ }
+}

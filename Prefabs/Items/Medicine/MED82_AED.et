@@ -1,0 +1,61 @@
+GenericEntity : "{C95E11C60810F432}Prefabs/Items/Core/Item_Base.et" {
+ ID "508AB2013EEE1E00"
+ components {
+  InventoryItemComponent "{5222EB4D0C73006B}" {
+   Attributes SCR_ItemAttributeCollection "{5222EB4D0A2B466B}" {
+    ItemDisplayName SCR_InventoryUIInfo "{5222EB4D07D865FA}" {
+     Name "#MED82-Item_AED_Name"
+     Description "#MED82-Item_AED_Description"
+     m_aItemHints {
+      SCR_InventoryItemHintUIInfo "{6CAA9B7411ED4089}" {
+       Name "#MED82-InfoWidget_AED"
+       Icon "{6F82A10000000003}UI/Textures/Icons/MED82_Icons.imageset"
+       IconSetName "AED_UI"
+      }
+     }
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 1.5
+     SizeSetupStrategy Manual
+     ItemDimensions 8 4 10
+     ItemVolume 40
+    }
+    ItemAnimationAttributes ItemAnimationAttributes "{6EF5D40000000001}" {
+     AnimationInstance "{4FCBEA45CAEBC9C0}anims/workspaces/player/player_main_1h.asi"
+     AnimationIKPose "{ED23E85A78B4A2C0}Assets/Helpers/Workspace/p_erc_med82_aed_equip.anm"
+    }
+    CustomAttributes {
+     ItemActionAnimAttributes "{6EF5D40000000003}" {
+      AnimationGraphTemplate "{DFFC0A34A77ADCB4}anims/workspaces/player/player_main.agr"
+      ActionAnimationCommandName "CMD_HealSelf"
+      ActionAnimDuration 9
+      AllowMovementDuringAction 1
+     }
+     PreviewRenderAttributes "{6F8400000000AFF0}" {
+      CameraPreset Top
+      CameraOrbitAngles 0 0 0
+      CameraDistanceToItem 0.28
+      LodModel 1
+     }
+     CharacterModifierAttributes "{6EF5D40000000004}" {
+      SpeedLimit 4
+      ADSSpeedLimit 4
+      SpeedLimitItemPrimaryAction 4
+      SpeedLimitHighready 4
+     }
+    }
+    CommonItemType "BANDAGE"
+   }
+  }
+  MeshObject "{6E995455909E34EC}" {
+   Object "{8ADE93ACFE3E9503}Assets/Items/Medicine/AED/MED82_AED.xob"
+  }
+  RigidBody "{685FE99B84FBC0CF}" {
+  }
+  SCR_GadgetComponent "{6EF5D40000000005}" {
+   m_eAnimVariable ADRIANOV
+  }
+  MED82_AEDComponent "{6F7950E9CDE5D47E}" {
+  }
+ }
+}

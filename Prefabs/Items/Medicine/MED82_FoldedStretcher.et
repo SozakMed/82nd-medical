@@ -1,0 +1,114 @@
+GenericEntity : "{C95E11C60810F432}Prefabs/Items/Core/Item_Base.et" {
+ ID "508AB2013EEE1E00"
+ components {
+  InventoryItemComponent "{5222EB4D0C73006B}" {
+   Attributes SCR_ItemAttributeCollection "{5222EB4D0A2B466B}" {
+    ItemDisplayName SCR_InventoryUIInfo "{5222EB4D07D865FA}" {
+     Name "#MED82-Item_FoldedStretcher_Name"
+     Description "#MED82-Item_FoldedStretcher_Description"
+     m_aItemHints {
+      SCR_InventoryItemHintUIInfo "{6E9011A17F082C84}" {
+       Name "#MED82-InfoWidget_FoldedStretcher"
+       Icon "{6F82A10000000003}UI/Textures/Icons/MED82_Icons.imageset"
+       IconSetName "Stretcher_UI"
+      }
+     }
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0.02
+     SizeSetupStrategy Manual
+     ItemDimensions 8 4 10
+     ItemVolume 60
+    }
+    ItemAnimationAttributes ItemAnimationAttributes "{6F89000000009101}" {
+     AnimationInstance "{4FCBEA45CAEBC9C0}anims/workspaces/player/player_main_1h.asi"
+     AnimationIKPose "{3E5C93E85F05C6B5}Assets/Weapons/Grenades/RGD5/anims/anm/p_rgd5_ik.anm"
+     AnimationAttachments {
+      AnimationAttachmentInfo "{6F89000000009102}" {
+       AnimGraph "{883777E45A6C4DA1}Assets/Items/Medicine/Workspaces/Gauze_01.agr"
+       AnimInstance "{79BD98038DD60F88}Assets/Items/Medicine/Workspaces/Gauze_01_player.asi"
+       BindingName "Gadget"
+      }
+     }
+    }
+    CommonItemType "NONE"
+    CustomAttributes {
+     ItemActionAnimAttributes "{6F89000000009103}" {
+      AnimationGraphTemplate "{DFFC0A34A77ADCB4}anims/workspaces/player/player_main.agr"
+      ActionAnimationCommandName "CMD_HealSelf"
+      ActionAnimDuration 2
+      ActionIntParam 2
+      AllowMovementDuringAction 0
+     }
+     PreviewRenderAttributes "{6F8400000000CF86}" {
+      CameraPreset Top
+      CameraOrbitAngles 25 35 0
+      CameraDistanceToItem 0.7
+      LodModel 1
+     }
+     CharacterModifierAttributes "{6F89000000009104}" {
+      SpeedLimit 4
+      ADSSpeedLimit 4
+      SpeedLimitItemPrimaryAction 4
+      SpeedLimitHighready 4
+     }
+    }
+   }
+  }
+  MeshObject "{6E907C061AD7D9EE}" {
+   Object "{4429CA4428167509}Assets/Items/Medicine/Stretcher/MED82_FoldedStretcher.xob"
+   Materials {
+    MaterialAssignClass "{6F89000000009201}" {
+     SourceMaterial "MED82_Mat_Stretcher_Buckles"
+     AssignedMaterial "{6F8400000000243B}Assets/Items/Medicine/Materials/MED82_Mat_Stretcher_Buckles.emat"
+    }
+    MaterialAssignClass "{6F89000000009202}" {
+     SourceMaterial "MED82_Mat_Stretcher_Canvas"
+     AssignedMaterial "{6F84000000001F5F}Assets/Items/Medicine/Materials/MED82_Mat_Stretcher_Canvas.emat"
+    }
+    MaterialAssignClass "{6F89000000009203}" {
+     SourceMaterial "MED82_Mat_Stretcher_Handles"
+     AssignedMaterial "{6F840000000021CD}Assets/Items/Medicine/Materials/MED82_Mat_Stretcher_Handles.emat"
+    }
+    MaterialAssignClass "{6F89000000009204}" {
+     SourceMaterial "MED82_Mat_Stretcher_Rails"
+     AssignedMaterial "{6F84000000002096}Assets/Items/Medicine/Materials/MED82_Mat_Stretcher_Rails.emat"
+    }
+    MaterialAssignClass "{6F89000000009205}" {
+     SourceMaterial "MED82_Mat_Stretcher_Straps"
+     AssignedMaterial "{6F84000000002304}Assets/Items/Medicine/Materials/MED82_Mat_Stretcher_Straps.emat"
+    }
+   }
+  }
+  RigidBody "{6E90A9F6F08469EB}" {
+   ModelGeometry 1
+  }
+  MED82_StretcherItemComponent "{6E90A485D4C68706}" {
+   m_sDeployedStretcherPrefab "{6E90E930D0AC1132}Prefabs/Props/Medical/MED82_DeployedStretcher.et"
+   m_fDeployForwardDistanceM 1.35
+  }
+  SCR_ConsumableItemComponent "{59E68C74C5CEE74F}" {
+   m_eAnimVariable ADRIANOV
+   m_eUseMask 7
+   m_ConsumableEffect MED82_ConsumableStretcher "{6E90A485D4C68707}" {
+    m_bDeleteOnUse 0
+    m_fApplyToSelfDuration 2
+    m_fApplyToOtherDuration 2
+   }
+  }
+  ActionsManagerComponent "{508AB5952B584B2E}" {
+   additionalActions {
+    MED82_DeployStretcherUserAction "{6E900BC1B28B305E}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{6E900B52BEC21695}" {
+      Name "#MED82-UserAction_DeployStretcher"
+     }
+     Duration 2
+     "Sort Priority" 1
+    }
+   }
+  }
+ }
+}
