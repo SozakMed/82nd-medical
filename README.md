@@ -22,7 +22,7 @@ Addon GUID: `6EF54BF0C38490F7`
 ## What it adds
 
 - AED and cardiac arrest. Shockable and non-shockable rhythms, charge and shock sounds, and chest pads that stay on the patient.
-- Surgical kit. Black pouch with pull-out, open, and suture animations for closing bandaged wounds.
+- Surgical kit. Black pouch with pull-out, open, and suture animations for closing severe injuries.
 - Vascular access and fluids. 16G and 20G IV catheters, sternal IO, blood bags, plasma bags, and saline.
 - Drugs. TXA, fentanyl, amiodarone, lidocaine, norepinephrine, ondansetron, atropine autoinjector, and naloxone nasal spray.
 - Stretcher. Foldable litter that can be carried, with patient securing and vehicle loading.
