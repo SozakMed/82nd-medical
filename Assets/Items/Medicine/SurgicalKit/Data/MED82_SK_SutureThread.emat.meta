@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{94A9DDABCC2E9E77}Assets/Items/Medicine/SurgicalKit/Data/MED82_SK_SutureThread.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

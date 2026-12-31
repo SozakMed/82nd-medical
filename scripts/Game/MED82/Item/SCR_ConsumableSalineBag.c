@@ -27,6 +27,9 @@ modded class SCR_ConsumableSalineBag : SCR_ConsumableEffectHealthItems
 
 	override bool CanApplyEffectToHZ(notnull IEntity target, notnull IEntity user, ECharacterHitZoneGroup group, out SCR_EConsumableFailReason failReason = SCR_EConsumableFailReason.NONE)
 	{
+		if (!super.CanApplyEffectToHZ(target, user, group, failReason))
+			return false;
+
 		return CanApplyEffect(target, user, failReason);
 	}
 

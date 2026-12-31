@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{FE3CBFCB1411B6DA}Assets/Items/Medicine/AED/Data/MED82_AED_Open_BtnGreen.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}
